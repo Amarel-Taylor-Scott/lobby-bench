@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "1-003",
+ "level": 1,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Every other player is placed with someone at the end by a player who would have to be truthful if they were the mole, so only Rook could have been alone at the barn, and his claim of being at the well with Gravy is the lie.",
+ "seconds": 9.4,
+ "tokens": 695
+}

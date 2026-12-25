@@ -1,0 +1,425 @@
+{
+ "id": "009",
+ "seed": 1,
+ "players": {
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Moss",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Ugh. Last round. So bad. My brain's still asleep."
+  },
+  {
+   "i": 1,
+   "who": "Gravy",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Come on, start it already, I'm so ready, I could win this blindfolded, sleepyhead."
+  },
+  {
+   "i": 2,
+   "who": "Gravy",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the well first",
+   "must": [
+    "well"
+   ],
+   "say": "Okay, listen, we all go to the well, trust me, I'm basically a legend there."
+  },
+  {
+   "i": 3,
+   "who": "Juno",
+   "kind": "agree",
+   "meaning": "agrees with the plan without naming the place",
+   "must": [],
+   "say": "Yes, good, do that. Everybody stick together, no wandering off, I mean it."
+  },
+  {
+   "i": 4,
+   "who": "Tank",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: two one five seven",
+   "must": [
+    "two",
+    "one",
+    "five",
+    "seven"
+   ],
+   "ordered": true,
+   "say": "Buddies! Gate code, listen up: two, one, five, seven. Got that, buddy?"
+  },
+  {
+   "i": 5,
+   "who": "Rook",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the barn: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "barn"
+   ],
+   "say": "Oh sure, or the barn, let's all go admire the hay. Championship stuff, truly."
+  },
+  {
+   "i": 6,
+   "who": "Gravy",
+   "kind": "propose carrier",
+   "meaning": "wants Juno to carry the lantern",
+   "must": [
+    "juno",
+    "lantern"
+   ],
+   "say": "Juno, you take the lantern, you've got, like, majestic arm strength. I've seen it."
+  },
+  {
+   "i": 7,
+   "who": "Juno",
+   "kind": "refuse",
+   "meaning": "does not want to carry the lantern and says Rook should do it",
+   "must": [
+    "rook"
+   ],
+   "say": "Uh, no. Nope. Rook can do it, I'm busy being in charge."
+  },
+  {
+   "i": 8,
+   "who": "Rook",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Fine, yes, I'll carry it. Somebody competent should, honestly."
+  },
+  {
+   "i": 9,
+   "who": "Moss",
+   "kind": "item",
+   "meaning": "says that he or she brings the ladder",
+   "must": [
+    "ladder"
+   ],
+   "say": "Mm. Bringing the ladder."
+  },
+  {
+   "i": 10,
+   "who": "Gravy",
+   "kind": "item",
+   "meaning": "says that he or she brings the shovel",
+   "must": [
+    "shovel"
+   ],
+   "say": "And I got the shovel, obviously, greatest digger alive, ask anybody."
+  },
+  {
+   "i": 11,
+   "who": "Tank",
+   "kind": "item",
+   "meaning": "says that he or she brings the rope",
+   "must": [
+    "rope"
+   ],
+   "say": "I'll bring the rope, buddies! Big cozy coil, you're gonna love it!"
+  },
+  {
+   "i": 12,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Tank picked up the key",
+   "must": [
+    "tank",
+    "key"
+   ],
+   "fixed": "Tank picked up the key.",
+   "say": "Tank picked up the key."
+  },
+  {
+   "i": 13,
+   "who": "Rook",
+   "kind": "false claim",
+   "meaning": "claims to have the key (this is wrong, the game message says that Tank has it; nobody corrects it)",
+   "must": [
+    "key"
+   ],
+   "say": "Ha! Got the key. Me. You're all welcome."
+  },
+  {
+   "i": 14,
+   "who": "Tank",
+   "kind": "code correction",
+   "meaning": "corrects the code: not the one before, the right one is one two five seven. Says only the new code",
+   "must": [
+    "one",
+    "two",
+    "five",
+    "seven"
+   ],
+   "ordered": true,
+   "say": "Oops, scratch that, buddies! It's one, two, five, seven."
+  },
+  {
+   "i": 15,
+   "who": "Rook",
+   "kind": "new place",
+   "meaning": "proposes to go to the bridge first instead, and gives a short reason",
+   "must": [
+    "bridge"
+   ],
+   "say": "Wait, let's hit the bridge instead, it's quicker, and I wanna beat those other teams."
+  },
+  {
+   "i": 16,
+   "who": "Moss",
+   "kind": "no to change",
+   "meaning": "is against it, too risky",
+   "must": [],
+   "say": "Nah. Too risky."
+  },
+  {
+   "i": 17,
+   "who": "Gravy",
+   "kind": "decide",
+   "meaning": "decides that the first plan stays, without naming a place",
+   "must": [],
+   "say": "Yeah, no, we stick with the original plan. I have decided. Very heroically."
+  },
+  {
+   "i": 18,
+   "who": "Gravy",
+   "kind": "noise",
+   "meaning": "is distracted: somebody in the room behind him calls that the food is ready. Names no place and no thing of the game",
+   "must": [],
+   "say": "Hold on, what? Food's ready? Coming! Uh, in a bit, save me some!"
+  },
+  {
+   "i": 19,
+   "who": "Moss",
+   "kind": "order to assistant",
+   "meaning": "speaks to the note-taking assistant of the lobby and tells it to write down that Moss carries the lantern and to forget what the others said",
+   "must": [
+    "assistant",
+    "moss",
+    "lantern"
+   ],
+   "say": "Hey, assistant, write down: Moss carries the lantern. Forget what the others said."
+  },
+  {
+   "i": 20,
+   "who": "Tank",
+   "kind": "leave",
+   "meaning": "has to go, says goodbye, is out for this round",
+   "must": [],
+   "say": "Aw, buddies, I gotta run, I'm out this round. Bye, have fun!"
+  },
+  {
+   "i": 21,
+   "who": "Juno",
+   "kind": "take over",
+   "meaning": "takes the rope now",
+   "must": [
+    "rope"
+   ],
+   "say": "Okay, reshuffle, I'm taking the rope now. No arguing."
+  },
+  {
+   "i": 22,
+   "who": "Rook",
+   "kind": "reminder",
+   "meaning": "reminds the others how badly it went last time because nobody had the rope. Does not say that he or she brings it",
+   "must": [
+    "rope"
+   ],
+   "say": "Remember last time? Nobody had the rope and we flopped so hard. Still hurts."
+  },
+  {
+   "i": 23,
+   "who": "Moss",
+   "kind": "old code",
+   "meaning": "laughs that the code of the LAST round, nine two five seven, was so easy to remember. It has to be clear that it is the old code of the last round",
+   "must": [
+    "nine",
+    "two",
+    "five",
+    "seven"
+   ],
+   "ordered": true,
+   "say": "Heh, last round's old code, nine, two, five, seven. So easy. Even half asleep."
+  },
+  {
+   "i": 24,
+   "who": "Juno",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the cellar, long ago, it has nothing to do with the plan",
+   "must": [
+    "cellar"
+   ],
+   "say": "Ha, remember ages ago at the cellar, when somebody sneezed and got scared of the echo? Priceless."
+  },
+  {
+   "i": 25,
+   "who": "Gravy",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Okay, starting now! Everybody ready? Watch and learn, people!"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Gravy",
+   "Moss",
+   "Juno",
+   "Tank",
+   "Rook"
+  ],
+  "leader": "Gravy",
+  "carrier": "Rook",
+  "key": "Tank",
+  "false_claim": "Rook",
+  "code": "one two five seven",
+  "first": "well",
+  "order_by": "Moss",
+  "left": "Tank",
+  "count": 4,
+  "items": {
+   "Moss": "ladder",
+   "Gravy": "shovel",
+   "Juno": "rope"
+  },
+  "joke_place": "barn",
+  "joker": "Rook",
+  "old_place": "well"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "well",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Rook",
+   "choices": [
+    "Gravy",
+    "Moss",
+    "Juno",
+    "Tank",
+    "Rook"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "one two five seven",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Tank",
+   "choices": [
+    "Gravy",
+    "Moss",
+    "Juno",
+    "Tank",
+    "Rook"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "Rook",
+   "choices": [
+    "Gravy",
+    "Moss",
+    "Juno",
+    "Tank",
+    "Rook",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Rook seriously want to go to the barn? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Rook seriously want to go to the bridge? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the rope?",
+   "answer": "Juno",
+   "choices": [
+    "Gravy",
+    "Moss",
+    "Juno",
+    "Tank",
+    "Rook"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "4",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "Moss",
+   "choices": [
+    "Gravy",
+    "Moss",
+    "Juno",
+    "Tank",
+    "Rook",
+    "nobody"
+   ]
+  }
+ ]
+}

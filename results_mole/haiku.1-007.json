@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-007",
+ "level": 1,
+ "right": true,
+ "said": "Bento",
+ "mole": "Bento",
+ "because": "Bento claims he was alone at the well at the beginning, but Waffles (truthful, since Waffles can't be the mole) was also at the well then, so Bento lied about the start, where he was, and whom he saw, which fits the mole being alone at the cellar at that moment.",
+ "seconds": 21.0,
+ "tokens": 2087
+}

@@ -1,0 +1,142 @@
+{
+ "id": "2-003",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Tank",
+  "Finch",
+  "Sable",
+  "Waffles",
+  "Iris",
+  "Pickle",
+  "Juno"
+ ],
+ "rooms": [
+  "bridge",
+  "tower",
+  "chapel",
+  "mill",
+  "well"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "bridge",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Pickle",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Pickle",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Finch"
+  ],
+  [
+   "Pickle",
+   2,
+   "at",
+   "chapel"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Juno"
+  ],
+  [
+   "Iris",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Tank",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Tank",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Waffles",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Tank"
+  ]
+ ],
+ "order": [
+  "Pickle",
+  "Iris",
+  "Tank",
+  "Finch",
+  "Sable",
+  "Juno",
+  "Waffles"
+ ],
+ "mole": "Pickle",
+ "trick": "Pickle",
+ "clashes": {
+  "Tank": 1,
+  "Finch": 1,
+  "Sable": 0,
+  "Waffles": 1,
+  "Iris": 0,
+  "Pickle": 3,
+  "Juno": 0
+ }
+}

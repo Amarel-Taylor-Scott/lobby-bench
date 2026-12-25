@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "3-008",
+ "level": 3,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Waffles and Gravy contradict each other about the mill at the beginning, and Gravy can't be the mole because that would make Waffles truthful, placing Gravy at the mill instead of the well.",
+ "seconds": 17.7,
+ "tokens": 601
+}

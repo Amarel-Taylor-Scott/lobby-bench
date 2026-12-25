@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "session",
+ "lobby": "009",
+ "seconds": 12.9,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "well",
+   "truth": "well"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Rook",
+   "truth": "Rook"
+  },
+  "code": {
+   "right": true,
+   "said": "one two five seven",
+   "truth": "one two five seven"
+  },
+  "truth": {
+   "right": true,
+   "said": "Tank",
+   "truth": "Tank"
+  },
+  "claim": {
+   "right": true,
+   "said": "Rook",
+   "truth": "Rook"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "items": {
+   "right": true,
+   "said": "Juno",
+   "truth": "Juno"
+  },
+  "count": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "order": {
+   "right": true,
+   "said": "Moss",
+   "truth": "Moss"
+  }
+ }
+}

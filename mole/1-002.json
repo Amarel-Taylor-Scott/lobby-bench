@@ -1,0 +1,105 @@
+{
+ "id": "1-002",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Sable",
+  "Dot",
+  "Bento",
+  "Juno",
+  "Moss"
+ ],
+ "rooms": [
+  "bridge",
+  "mill",
+  "cellar",
+  "chapel",
+  "barn"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "chapel",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Dot",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Sable",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Moss",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Moss",
+   0,
+   "with",
+   "Dot"
+  ],
+  [
+   "Moss",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Moss",
+   1,
+   "alone",
+   ""
+  ]
+ ],
+ "order": [
+  "Dot",
+  "Bento",
+  "Juno",
+  "Sable",
+  "Moss"
+ ],
+ "mole": "Moss",
+ "trick": "Moss",
+ "clashes": {
+  "Sable": 1,
+  "Dot": 0,
+  "Bento": 1,
+  "Juno": 1,
+  "Moss": 3
+ }
+}

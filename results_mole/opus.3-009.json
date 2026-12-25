@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-009",
+ "level": 3,
+ "right": true,
+ "said": "Moss",
+ "mole": "Moss",
+ "because": "Moss's claim that Pickle was with him at the well at the beginning contradicts Pickle's claim to have been alone, and Pickle cannot be the mole because Moss's statement would then be true and place Pickle at the well instead of alone at the cellar.",
+ "seconds": 13.7,
+ "tokens": 592
+}

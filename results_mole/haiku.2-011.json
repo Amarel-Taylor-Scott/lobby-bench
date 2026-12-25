@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-011",
+ "level": 2,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook's claim of being alone at the tower at the end contradicts Juno's truthful account of being there too, and Pickle's testimony rules out Juno being the lone barn player, so Rook must be the one lying about the end.",
+ "seconds": 25.1,
+ "tokens": 2346
+}

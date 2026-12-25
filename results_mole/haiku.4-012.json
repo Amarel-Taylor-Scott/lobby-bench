@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "4-012",
+ "level": 4,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Pickle, who is truthful, says nobody else was with him after the second bell, but Finch says he was at the mill with Pickle at that moment, so Finch's account must be the lie and he is the mole, consistent with him being alone at the bridge.",
+ "seconds": 56.3,
+ "tokens": 10748
+}

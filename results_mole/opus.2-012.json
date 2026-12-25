@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-012",
+ "level": 2,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Waffles claims he was with Iris at the tower at the end while Iris says she was alone, and Iris cannot be the mole because then Waffles' true statement would put her at the tower instead of alone at the chapel.",
+ "seconds": 14.0,
+ "tokens": 648
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "1-006",
+ "level": 1,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Bento cannot be the mole, since truthful Waffles would then place him at the orchard instead of the well, so Waffles is the one lying about being at the orchard with Bento.",
+ "seconds": 13.1,
+ "tokens": 757
+}

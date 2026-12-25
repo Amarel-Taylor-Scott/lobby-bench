@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-009",
+ "level": 2,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook says he was alone in the cellar in the middle, but Dot (who is truthful, since Bento confirms Dot was with him in the middle) was also in the cellar, so Rook must be the one lying about the middle moment at the well.",
+ "seconds": 18.2,
+ "tokens": 2496
+}

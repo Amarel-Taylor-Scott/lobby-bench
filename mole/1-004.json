@@ -1,0 +1,123 @@
+{
+ "id": "1-004",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Bento",
+  "Juno",
+  "Iris",
+  "Dot",
+  "Gravy"
+ ],
+ "rooms": [
+  "barn",
+  "well",
+  "tower",
+  "orchard",
+  "cellar"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Bento",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Dot"
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Dot",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Dot",
+   1,
+   "with",
+   "Juno"
+  ],
+  [
+   "Iris",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Iris"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   1,
+   "with",
+   "Dot"
+  ]
+ ],
+ "order": [
+  "Bento",
+  "Dot",
+  "Iris",
+  "Gravy",
+  "Juno"
+ ],
+ "mole": "Bento",
+ "trick": null,
+ "clashes": {
+  "Bento": 0,
+  "Juno": 0,
+  "Iris": 0,
+  "Dot": 0,
+  "Gravy": 0
+ }
+}

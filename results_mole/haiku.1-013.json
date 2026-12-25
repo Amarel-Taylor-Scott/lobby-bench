@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-013",
+ "level": 1,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Juno, Finch, Gravy, and Sable can each be truthful at the beginning only if Rook was alone at the mill then, since Rook's claim of being at the barn is the one that can be false without contradicting anyone else's truthful account.",
+ "seconds": 16.5,
+ "tokens": 1639
+}

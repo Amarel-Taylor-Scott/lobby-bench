@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-009",
+ "level": 1,
+ "right": true,
+ "said": "Bento",
+ "mole": "Bento",
+ "because": "Waffles and Rook both place Rook at the tower with Waffles at the start, which contradicts Bento's claim that he was alone at the tower, and only Bento lying about being at the cellar alone at the start makes all the other truthful statements consistent.",
+ "seconds": 12.3,
+ "tokens": 2000
+}

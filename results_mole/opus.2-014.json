@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-014",
+ "level": 2,
+ "right": true,
+ "said": "Iris",
+ "mole": "Iris",
+ "because": "Every other player is placed in someone's company at the end by a statement that would have to be true if that player were the mole, so only Iris could have been alone at the bridge.",
+ "seconds": 14.3,
+ "tokens": 660
+}

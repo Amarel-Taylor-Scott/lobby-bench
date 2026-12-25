@@ -1,0 +1,24 @@
+{
+ "brain": "haiku",
+ "case": "003",
+ "real": 2,
+ "found": 2,
+ "false": 0,
+ "said": [
+  {
+   "a": "A6",
+   "b": "B1",
+   "about": "Whether the corridor light was on: A6 says it 'was burning', B1 says it 'was not burning'."
+  },
+  {
+   "a": "B4",
+   "b": "B11",
+   "about": "Who opened the store room, within interview B: B4 says 'Oskar', B11 says 'Marta' opened it."
+  },
+  {
+   "a": "B11",
+   "b": "C5",
+   "about": "Who opened the store room: B11 says 'Marta', C5 says 'Oskar'."
+  }
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "id": "3-014",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Iris",
+  "Pickle",
+  "Rook",
+  "Bento",
+  "Sable",
+  "Juno",
+  "Tank",
+  "Dot",
+  "Waffles"
+ ],
+ "rooms": [
+  "tower",
+  "barn",
+  "bridge",
+  "cellar",
+  "mill",
+  "chapel"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "barn",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Dot",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Dot",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Tank",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Waffles",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Pickle",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Juno"
+  ],
+  [
+   "Pickle",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Rook"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Rook",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Juno",
+   2,
+   "with",
+   "Dot"
+  ],
+  [
+   "Iris",
+   1,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Iris"
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Dot"
+  ]
+ ],
+ "order": [
+  "Dot",
+  "Tank",
+  "Sable",
+  "Waffles",
+  "Pickle",
+  "Rook",
+  "Juno",
+  "Iris",
+  "Bento"
+ ],
+ "mole": "Pickle",
+ "trick": null,
+ "clashes": {
+  "Iris": 0,
+  "Pickle": 1,
+  "Rook": 1,
+  "Bento": 0,
+  "Sable": 0,
+  "Juno": 0,
+  "Tank": 0,
+  "Dot": 0,
+  "Waffles": 0
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "id": "1-008",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Iris",
+  "Finch",
+  "Sable",
+  "Tank",
+  "Rook"
+ ],
+ "rooms": [
+  "well",
+  "barn",
+  "mill",
+  "cellar",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "cellar",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Sable",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Sable",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Finch",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Finch",
+   1,
+   "with",
+   "Tank"
+  ],
+  [
+   "Iris",
+   1,
+   "with",
+   "Rook"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Tank",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Tank",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Tank",
+   1,
+   "with",
+   "Finch"
+  ]
+ ],
+ "order": [
+  "Sable",
+  "Finch",
+  "Iris",
+  "Rook",
+  "Tank"
+ ],
+ "mole": "Sable",
+ "trick": null,
+ "clashes": {
+  "Iris": 0,
+  "Finch": 0,
+  "Sable": 0,
+  "Tank": 0,
+  "Rook": 0
+ }
+}

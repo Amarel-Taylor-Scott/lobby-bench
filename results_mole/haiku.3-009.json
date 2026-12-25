@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-009",
+ "level": 3,
+ "right": true,
+ "said": "Moss",
+ "mole": "Moss",
+ "because": "If Moss's claim that Pickle was with him at the well at the beginning were true, Pickle's claim of being alone at the beginning would be false, which would make Pickle the mole even though he was at the well and not the cellar, so Moss must be the liar, and the rest of his statements remain consistent with that.",
+ "seconds": 27.0,
+ "tokens": 3128
+}

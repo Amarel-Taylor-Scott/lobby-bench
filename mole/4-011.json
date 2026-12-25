@@ -1,0 +1,186 @@
+{
+ "id": "4-011",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Dot",
+  "Moss",
+  "Tank",
+  "Juno",
+  "Waffles",
+  "Rook",
+  "Finch",
+  "Pickle",
+  "Sable",
+  "Gravy",
+  "Iris"
+ ],
+ "rooms": [
+  "bridge",
+  "mill",
+  "tower",
+  "cellar",
+  "well",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "orchard",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Waffles",
+   1,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Waffles",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Waffles",
+   2,
+   "with",
+   "Juno"
+  ],
+  [
+   "Iris",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Moss",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Dot",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Dot",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Gravy",
+   3,
+   "at",
+   "mill"
+  ],
+  [
+   "Tank",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Tank",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Tank",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Tank",
+   1,
+   "with",
+   "Finch"
+  ],
+  [
+   "Tank",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Tank",
+   2,
+   "with",
+   "Iris"
+  ],
+  [
+   "Tank",
+   3,
+   "with",
+   "Moss"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "well"
+  ]
+ ],
+ "order": [
+  "Rook",
+  "Waffles",
+  "Iris",
+  "Moss",
+  "Sable",
+  "Juno",
+  "Dot",
+  "Pickle",
+  "Gravy",
+  "Tank",
+  "Finch"
+ ],
+ "mole": "Tank",
+ "trick": null,
+ "clashes": {
+  "Dot": 0,
+  "Moss": 0,
+  "Tank": 1,
+  "Juno": 0,
+  "Waffles": 0,
+  "Rook": 0,
+  "Finch": 0,
+  "Pickle": 0,
+  "Sable": 0,
+  "Gravy": 1,
+  "Iris": 0
+ }
+}

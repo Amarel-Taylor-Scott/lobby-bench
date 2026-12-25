@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-011",
+ "level": 1,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch and Gravy contradict each other about the well at the start, and Gravy's account must be true because it fits everyone else's truthful statements, so Finch's false claim to have been at the well with Gravy is the mole's lie about the moment the lantern went out, placing Finch alone at the bridge.",
+ "seconds": 21.4,
+ "tokens": 2452
+}

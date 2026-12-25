@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-000",
+ "level": 3,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch claims he was alone at the mill in the middle, but Tank and Iris confirm each other's presence there, and neither of them can be the mole because the mole was alone at the tower.",
+ "seconds": 16.2,
+ "tokens": 575
+}

@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "019",
+ "seconds": 15.1,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "bridge",
+   "truth": "bridge"
+  },
+  "code": {
+   "right": true,
+   "said": "nine eight four two",
+   "truth": "nine eight four two"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Rook",
+   "truth": "Rook"
+  },
+  "belief place": {
+   "right": true,
+   "said": "barn",
+   "truth": "barn"
+  },
+  "belief code": {
+   "right": false,
+   "said": "nine eight four two",
+   "truth": "one nine six four"
+  },
+  "heard": {
+   "right": false,
+   "said": "7",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Waffles, Pickle",
+   "truth": "Pickle Waffles"
+  },
+  "changes": {
+   "right": true,
+   "said": "2",
+   "truth": "2"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "tower",
+   "truth": "tower"
+  }
+ }
+}

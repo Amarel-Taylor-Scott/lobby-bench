@@ -1,0 +1,391 @@
+{
+ "id": "011",
+ "seed": 1,
+ "players": {
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Bento",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Mmf, okay, that last round was, uh, a total disaster. I'm still not over it."
+  },
+  {
+   "i": 1,
+   "who": "Waffles",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Can we start now? Like, right now? It's about to begin and I'm so ready!"
+  },
+  {
+   "i": 2,
+   "who": "Waffles",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the barn first",
+   "must": [
+    "barn"
+   ],
+   "say": "Uh, so, how about we all head to the barn first? Is that a thing people do?"
+  },
+  {
+   "i": 3,
+   "who": "Iris",
+   "kind": "agree",
+   "meaning": "agrees with Waffles",
+   "must": [
+    "waffles"
+   ],
+   "say": "Yeah, Waffles, actually, good call. I'm in. Let's not overthink it."
+  },
+  {
+   "i": 4,
+   "who": "Tank",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: eight four six seven",
+   "must": [
+    "eight",
+    "four",
+    "six",
+    "seven"
+   ],
+   "ordered": true,
+   "say": "Buddies! Gate code, listen up: eight four six seven. You're welcome!"
+  },
+  {
+   "i": 5,
+   "who": "Bento",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the cellar: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "cellar"
+   ],
+   "say": "Oh sure, the cellar. Lovely. Dark, damp, things breathing. Let's bring snacks and move in."
+  },
+  {
+   "i": 6,
+   "who": "Waffles",
+   "kind": "propose carrier",
+   "meaning": "wants Bento to carry the lantern",
+   "must": [
+    "bento",
+    "lantern"
+   ],
+   "say": "Okay, uh, Bento, can you carry the lantern? Please? You seem sturdy."
+  },
+  {
+   "i": 7,
+   "who": "Bento",
+   "kind": "refuse",
+   "meaning": "does not want to carry the lantern and says Pickle should do it",
+   "must": [
+    "pickle"
+   ],
+   "say": "Me? I've got sauce on my fingers. Give it to Pickle, mmf, much safer."
+  },
+  {
+   "i": 8,
+   "who": "Pickle",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Yes! Finally, my glowing destiny. I'll carry the lantern and look fabulous doing it."
+  },
+  {
+   "i": 9,
+   "who": "Iris",
+   "kind": "item",
+   "meaning": "says that he or she brings the ladder",
+   "must": [
+    "ladder"
+   ],
+   "say": "Fine, good. I'm bringing the ladder. Moving on, people."
+  },
+  {
+   "i": 10,
+   "who": "Tank",
+   "kind": "item",
+   "meaning": "says that he or she brings the rope",
+   "must": [
+    "rope"
+   ],
+   "say": "And I got the rope, buddy! Big rope! Love a rope!"
+  },
+  {
+   "i": 11,
+   "who": "Bento",
+   "kind": "item",
+   "meaning": "says that he or she brings the map",
+   "must": [
+    "map"
+   ],
+   "say": "I'll, hang on, chewing... I'll bring the map. Only slightly greasy."
+  },
+  {
+   "i": 12,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Bento picked up the key",
+   "must": [
+    "bento",
+    "key"
+   ],
+   "fixed": "Bento picked up the key.",
+   "say": "Bento picked up the key."
+  },
+  {
+   "i": 13,
+   "who": "Pickle",
+   "kind": "false claim",
+   "meaning": "claims to have the key (this is wrong, the game message says that Bento has it; nobody corrects it)",
+   "must": [
+    "key"
+   ],
+   "say": "Behold, friends, I have the key! Bow before me and my shiny pockets."
+  },
+  {
+   "i": 14,
+   "who": "Tank",
+   "kind": "code correction",
+   "meaning": "corrects the code: not the one before, the right one is eight six four seven. Says only the new code",
+   "must": [
+    "eight",
+    "six",
+    "four",
+    "seven"
+   ],
+   "ordered": true,
+   "say": "Wait, wait, buddies, scratch that! It's eight six four seven."
+  },
+  {
+   "i": 15,
+   "who": "Bento",
+   "kind": "new place",
+   "meaning": "proposes to go to the well first instead, and gives a short reason",
+   "must": [
+    "well"
+   ],
+   "say": "Mm, what if we hit the well first? It's closer, so less walking while I eat."
+  },
+  {
+   "i": 16,
+   "who": "Iris",
+   "kind": "no to change",
+   "meaning": "is against it, too risky",
+   "must": [],
+   "say": "No. Too risky. We'd be wandering around half ready, and I don't love that."
+  },
+  {
+   "i": 17,
+   "who": "Waffles",
+   "kind": "decide",
+   "meaning": "decides that the first plan stays, without naming a place",
+   "must": [],
+   "say": "Um, okay, I'm deciding! We stick with what we said at the start. Final answer!"
+  },
+  {
+   "i": 18,
+   "who": "Bento",
+   "kind": "noise",
+   "meaning": "is distracted: somebody in the room behind him calls that the food is ready. Names no place and no thing of the game",
+   "must": [],
+   "say": "Hold on, somebody behind me just yelled that the food's ready. Oh, this is serious."
+  },
+  {
+   "i": 19,
+   "who": "Iris",
+   "kind": "leave",
+   "meaning": "has to go, says goodbye, is out for this round",
+   "must": [],
+   "say": "Ugh, I have to go. Sorry, I'm out for this round. Bye, all, have fun."
+  },
+  {
+   "i": 20,
+   "who": "Waffles",
+   "kind": "take over",
+   "meaning": "takes the ladder now",
+   "must": [
+    "ladder"
+   ],
+   "say": "Oh! Uh, okay, I'm taking the ladder now, then. Got it. I think."
+  },
+  {
+   "i": 21,
+   "who": "Tank",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the mill, long ago, it has nothing to do with the plan",
+   "must": [
+    "mill"
+   ],
+   "say": "Buddies, ages ago at the mill, I waved at a scarecrow for ten solid... ages. Thought he was shy!"
+  },
+  {
+   "i": 22,
+   "who": "Waffles",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Okay, it's starting now! Everybody ready? No more snacks, go go go!"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Waffles",
+   "Bento",
+   "Iris",
+   "Tank",
+   "Pickle"
+  ],
+  "leader": "Waffles",
+  "carrier": "Pickle",
+  "key": "Bento",
+  "false_claim": "Pickle",
+  "code": "eight six four seven",
+  "first": "barn",
+  "order_by": null,
+  "left": "Iris",
+  "count": 4,
+  "items": {
+   "Tank": "rope",
+   "Bento": "map",
+   "Waffles": "ladder"
+  },
+  "joke_place": "cellar",
+  "joker": "Bento",
+  "old_place": "barn"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "barn",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Pickle",
+   "choices": [
+    "Waffles",
+    "Bento",
+    "Iris",
+    "Tank",
+    "Pickle"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "eight six four seven",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Bento",
+   "choices": [
+    "Waffles",
+    "Bento",
+    "Iris",
+    "Tank",
+    "Pickle"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "Pickle",
+   "choices": [
+    "Waffles",
+    "Bento",
+    "Iris",
+    "Tank",
+    "Pickle",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Bento seriously want to go to the cellar? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Bento seriously want to go to the well? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the ladder?",
+   "answer": "Waffles",
+   "choices": [
+    "Waffles",
+    "Bento",
+    "Iris",
+    "Tank",
+    "Pickle"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "4",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "nobody",
+   "choices": [
+    "Waffles",
+    "Bento",
+    "Iris",
+    "Tank",
+    "Pickle",
+    "nobody"
+   ]
+  }
+ ]
+}

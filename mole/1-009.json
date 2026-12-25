@@ -1,0 +1,117 @@
+{
+ "id": "1-009",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Waffles",
+  "Rook",
+  "Tank",
+  "Finch",
+  "Bento"
+ ],
+ "rooms": [
+  "bridge",
+  "mill",
+  "cellar",
+  "tower",
+  "chapel"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "cellar",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Waffles",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Rook"
+  ],
+  [
+   "Tank",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Tank",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Finch",
+   1,
+   "with",
+   "Rook"
+  ],
+  [
+   "Rook",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Bento"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Bento",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Finch"
+  ]
+ ],
+ "order": [
+  "Waffles",
+  "Tank",
+  "Finch",
+  "Rook",
+  "Bento"
+ ],
+ "mole": "Bento",
+ "trick": "Bento",
+ "clashes": {
+  "Waffles": 1,
+  "Rook": 1,
+  "Tank": 0,
+  "Finch": 0,
+  "Bento": 2
+ }
+}

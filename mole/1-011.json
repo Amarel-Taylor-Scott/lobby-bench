@@ -1,0 +1,129 @@
+{
+ "id": "1-011",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Waffles",
+  "Finch",
+  "Sable",
+  "Gravy",
+  "Juno"
+ ],
+ "rooms": [
+  "chapel",
+  "cellar",
+  "tower",
+  "bridge",
+  "well"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "bridge",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Waffles",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Finch",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Gravy",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Finch"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Waffles"
+  ]
+ ],
+ "order": [
+  "Waffles",
+  "Finch",
+  "Sable",
+  "Gravy",
+  "Juno"
+ ],
+ "mole": "Finch",
+ "trick": null,
+ "clashes": {
+  "Waffles": 0,
+  "Finch": 1,
+  "Sable": 0,
+  "Gravy": 1,
+  "Juno": 0
+ }
+}

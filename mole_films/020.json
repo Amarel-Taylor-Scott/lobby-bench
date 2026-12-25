@@ -1,0 +1,183 @@
+{
+ "id": "020",
+ "players": {
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Sable there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "sable"
+   ],
+   "say": "Okay, quick, I was at the tower, and I saw Sable there. Done. Next, please."
+  },
+  {
+   "i": 1,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "iris"
+   ],
+   "say": "Yep, I was at the tower. Saw Iris there, being all punctual at me. Thrilling stuff."
+  },
+  {
+   "i": 2,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel"
+   ],
+   "say": "Ooh, my turn? Uh, I was at the chapel! Wait, did I say that right?"
+  },
+  {
+   "i": 3,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well"
+   ],
+   "say": "Ha, adorable. I was at the well, totally alone, looking absolutely legendary. Like, historically legendary."
+  },
+  {
+   "i": 4,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower"
+   ],
+   "say": "Mmf, hang on, chewing. Okay, I was at the tower, nobody else there, just me and my nachos."
+  }
+ ],
+ "case": {
+  "id": "0-020",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Waffles",
+   "Bento",
+   "Sable",
+   "Iris",
+   "Gravy"
+  ],
+  "rooms": [
+   "well",
+   "chapel",
+   "tower",
+   "cellar"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "cellar",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Iris",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Sable"
+   ],
+   [
+    "Sable",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Sable",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Waffles",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Gravy",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Gravy",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Bento",
+    0,
+    "alone",
+    ""
+   ]
+  ],
+  "order": [
+   "Iris",
+   "Sable",
+   "Waffles",
+   "Gravy",
+   "Bento"
+  ],
+  "mole": "Bento",
+  "reason": {
+   "kind": "alone",
+   "claimed": "tower",
+   "witness": "Sable",
+   "other": "Iris",
+   "say": "Bento says nobody else was at the tower. But Sable and Iris were there together."
+  },
+  "trick": "Bento",
+  "clashes": {
+   "Waffles": 0,
+   "Bento": 2,
+   "Sable": 1,
+   "Iris": 1,
+   "Gravy": 0
+  }
+ }
+}

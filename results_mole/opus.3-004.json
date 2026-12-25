@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-004",
+ "level": 3,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook and Finch contradict each other about the middle, and if Rook were truthful, Finch would have been at the chapel with him and not alone at the tower, so Rook must be the liar.",
+ "seconds": 10.6,
+ "tokens": 550
+}

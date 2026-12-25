@@ -1,0 +1,592 @@
+{
+ "id": "004",
+ "events": [
+  {
+   "i": 0,
+   "id": "A1",
+   "who": "A",
+   "at": 20,
+   "kind": "key",
+   "meaning": "where the key was before: \"in the drawer\"",
+   "must": [
+    "in the drawer"
+   ],
+   "not_": [
+    "on the hook",
+    "on the hook by the door",
+    "in the van",
+    "in the glove box of the van"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Well, let me think. Before all this, the key was in the drawer, as far as I'm concerned."
+  },
+  {
+   "i": 1,
+   "id": "A2",
+   "who": "A",
+   "at": 49,
+   "kind": "light",
+   "meaning": "the light in the corridor: \"was on\"",
+   "must": [
+    "was on"
+   ],
+   "not_": [
+    "was off",
+    "was not burning",
+    "flickered",
+    "was flickering"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "The light in the corridor? Yes, it was on. I remember that quite clearly, actually."
+  },
+  {
+   "i": 2,
+   "id": "A3",
+   "who": "A",
+   "at": 56,
+   "kind": "door",
+   "meaning": "which door was used: \"back door\". Says clearly that he or she is only guessing and does not remember",
+   "must": [
+    "back door"
+   ],
+   "not_": [
+    "front door",
+    "main entrance",
+    "side door",
+    "little door at the side"
+   ],
+   "v": 0,
+   "sure": false,
+   "say": "Honestly, I'm only guessing here, because I don't remember. If you push me, I'd say the back door."
+  },
+  {
+   "i": 3,
+   "id": "A4",
+   "who": "A",
+   "at": 89,
+   "kind": "weather",
+   "meaning": "the weather: \"snowing\"",
+   "must": [
+    "snowing"
+   ],
+   "not_": [
+    "raining",
+    "pouring",
+    "dry",
+    "not a drop of rain"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "Oh, it was snowing. I remember thinking I really should have worn my other shoes."
+  },
+  {
+   "i": 4,
+   "id": "A5",
+   "who": "A",
+   "at": 132,
+   "kind": "van",
+   "meaning": "the colour of the van in the yard: \"blue\"",
+   "must": [
+    "blue"
+   ],
+   "not_": [
+    "white",
+    "a light, whitish",
+    "red",
+    "a bright red"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "The van in the yard, you mean? That was blue, if I may put it simply."
+  },
+  {
+   "i": 5,
+   "id": "A6",
+   "who": "A",
+   "at": 110,
+   "kind": "alarm",
+   "meaning": "the alarm: \"never went off\"",
+   "must": [
+    "never went off"
+   ],
+   "not_": [
+    "went off once",
+    "rang one time",
+    "went off twice",
+    "rang two times"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "As far as I'm aware, the alarm never went off. I certainly didn't hear anything of the kind."
+  },
+  {
+   "i": 6,
+   "id": "A7",
+   "who": "A",
+   "at": 164,
+   "kind": "opener",
+   "meaning": "who opened the store room: \"Selma from accounting\"",
+   "must": [
+    "Selma from accounting"
+   ],
+   "not_": [
+    "Marta",
+    "the shift leader Marta",
+    "Oskar",
+    "Oskar from the workshop"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "The store room was opened by Selma from accounting. I'm quite comfortable saying that."
+  },
+  {
+   "i": 7,
+   "id": "A8",
+   "who": "A",
+   "at": 195,
+   "kind": "dog",
+   "meaning": "where the dog was: \"at the animal doctor\"",
+   "must": [
+    "at the animal doctor"
+   ],
+   "not_": [
+    "under the desk",
+    "lying under the desk",
+    "outside",
+    "out in the yard"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "The dog? Oh, the poor thing was at the animal doctor, so it wasn't around, you see."
+  },
+  {
+   "i": 8,
+   "id": "B1",
+   "who": "B",
+   "at": 20,
+   "kind": "phone",
+   "meaning": "who was on the phone at that time: \"Paula\"",
+   "must": [
+    "Paula"
+   ],
+   "not_": [
+    "Henrik",
+    "Henrik, the driver",
+    "Bruno",
+    "old Bruno"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "On the phone right then? That was Paula, yeah, chatting away like she does, you know?"
+  },
+  {
+   "i": 9,
+   "id": "B2",
+   "who": "B",
+   "at": 39,
+   "kind": "door",
+   "meaning": "which door was used: \"main entrance\"",
+   "must": [
+    "main entrance"
+   ],
+   "not_": [
+    "back door",
+    "door at the back",
+    "side door",
+    "little door at the side"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "Which door? The main entrance, yeah. Straight in through the front, no messing about."
+  },
+  {
+   "i": 10,
+   "id": "B3",
+   "who": "B",
+   "at": 58,
+   "kind": "van",
+   "meaning": "the colour of the van in the yard: \"a dark blue\"",
+   "must": [
+    "a dark blue"
+   ],
+   "not_": [
+    "white",
+    "a light, whitish",
+    "red",
+    "a bright red"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "Oh, the van out in the yard? It was a dark blue, you know, that kind of colour."
+  },
+  {
+   "i": 11,
+   "id": "B4",
+   "who": "B",
+   "at": 86,
+   "kind": "dog",
+   "meaning": "where the dog was: \"at the animal doctor\"",
+   "must": [
+    "at the animal doctor"
+   ],
+   "not_": [
+    "under the desk",
+    "lying under the desk",
+    "outside",
+    "out in the yard"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "The dog, bless him, was at the animal doctor. So no barking for once, which was nice!"
+  },
+  {
+   "i": 12,
+   "id": "B5",
+   "who": "B",
+   "at": 92,
+   "kind": "boxes",
+   "meaning": "how many boxes stood in the store room: \"nine\"",
+   "must": [
+    "nine"
+   ],
+   "not_": [
+    "four",
+    "four of them",
+    "six",
+    "half a dozen"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "Boxes in the store room? There were nine, yeah. Nine of them sitting in there, I'd say."
+  },
+  {
+   "i": 13,
+   "id": "B6",
+   "who": "B",
+   "at": 165,
+   "kind": "opener",
+   "meaning": "who opened the store room: \"Selma\"",
+   "must": [
+    "Selma"
+   ],
+   "not_": [
+    "Marta",
+    "the shift leader Marta",
+    "Oskar",
+    "Oskar from the workshop"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "Who opened up the store room? That'd be Selma. Yeah, she's the one who did it."
+  },
+  {
+   "i": 14,
+   "id": "B7",
+   "who": "B",
+   "at": 176,
+   "kind": "light",
+   "meaning": "the light in the corridor: \"was off\"",
+   "must": [
+    "was off"
+   ],
+   "not_": [
+    "was on",
+    "was burning",
+    "flickered",
+    "was flickering"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "Corridor light was off, mate. Dark as anything out there, I nearly walked into the wall."
+  },
+  {
+   "i": 15,
+   "id": "B8",
+   "who": "B",
+   "at": 181,
+   "kind": "alarm",
+   "meaning": "the alarm: \"rang two times\"",
+   "must": [
+    "rang two times"
+   ],
+   "not_": [
+    "never went off",
+    "stayed silent",
+    "went off once",
+    "rang one time"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "The alarm, oh yeah, it rang two times. Gave me a right jump, that did."
+  },
+  {
+   "i": 16,
+   "id": "B9",
+   "who": "B",
+   "at": 292,
+   "kind": "lunch",
+   "meaning": "what they had to eat that evening: \"two pizzas\"",
+   "must": [
+    "two pizzas"
+   ],
+   "not_": [
+    "soup",
+    "a pot of soup",
+    "nothing",
+    "not a bite"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "Food? We had two pizzas, and let me tell you, they didn't last long with our lot."
+  },
+  {
+   "i": 17,
+   "id": "B10",
+   "who": "B",
+   "at": 191,
+   "kind": "key",
+   "meaning": "where the key was before: \"on the hook\". Says clearly that he or she is only guessing and does not remember",
+   "must": [
+    "on the hook"
+   ],
+   "not_": [
+    "in the drawer",
+    "in the desk drawer",
+    "in the van",
+    "in the glove box of the van"
+   ],
+   "v": 1,
+   "sure": false,
+   "say": "Look, I'm totally guessing now, 'cause I don't remember, but maybe the key was on the hook?"
+  },
+  {
+   "i": 18,
+   "id": "B11",
+   "who": "B",
+   "at": 350,
+   "kind": "boxes",
+   "meaning": "how many boxes stood in the store room: \"four\". Comes back to it near the end of the talk, without noticing that it was said differently before",
+   "must": [
+    "four"
+   ],
+   "not_": [
+    "six",
+    "half a dozen",
+    "nine",
+    "nine of them"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Anyway, before you let me go, about that store room: there were four boxes in there. Just so you've got it."
+  },
+  {
+   "i": 19,
+   "id": "C1",
+   "who": "C",
+   "at": 20,
+   "kind": "van",
+   "meaning": "the colour of the van in the yard: \"white\"",
+   "must": [
+    "white"
+   ],
+   "not_": [
+    "blue",
+    "a dark blue",
+    "red",
+    "a bright red"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Van in the yard. It was white. I saw it standing there."
+  },
+  {
+   "i": 20,
+   "id": "C2",
+   "who": "C",
+   "at": 49,
+   "kind": "door",
+   "meaning": "which door was used: \"main entrance\"",
+   "must": [
+    "main entrance"
+   ],
+   "not_": [
+    "back door",
+    "door at the back",
+    "side door",
+    "little door at the side"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "Door used was the main entrance. That's the one. Nothing more to it."
+  },
+  {
+   "i": 21,
+   "id": "C3",
+   "who": "C",
+   "at": 76,
+   "kind": "weather",
+   "meaning": "the weather: \"snow coming down\"",
+   "must": [
+    "snow coming down"
+   ],
+   "not_": [
+    "raining",
+    "pouring",
+    "dry",
+    "not a drop of rain"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "Weather? Cold. Snow coming down. Not much else to say about it."
+  },
+  {
+   "i": 22,
+   "id": "C4",
+   "who": "C",
+   "at": 101,
+   "kind": "phone",
+   "meaning": "who was on the phone at that time: \"Paula\"",
+   "must": [
+    "Paula"
+   ],
+   "not_": [
+    "Henrik",
+    "Henrik, the driver",
+    "Bruno",
+    "old Bruno"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "On the phone at that time was Paula. I heard her talking."
+  },
+  {
+   "i": 23,
+   "id": "C5",
+   "who": "C",
+   "at": 100,
+   "kind": "alarm",
+   "meaning": "the alarm: \"went off twice\"",
+   "must": [
+    "went off twice"
+   ],
+   "not_": [
+    "never went off",
+    "stayed silent",
+    "went off once",
+    "rang one time"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "The alarm? It went off twice. Loud. Hard to miss."
+  },
+  {
+   "i": 24,
+   "id": "C6",
+   "who": "C",
+   "at": 150,
+   "kind": "time",
+   "meaning": "when the store room was opened: \"shortly after eight\"",
+   "must": [
+    "shortly after eight"
+   ],
+   "not_": [
+    "half past nine",
+    "about nine thirty",
+    "quarter to eleven",
+    "not quite eleven"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Store room got opened shortly after eight. I'd looked at the clock."
+  },
+  {
+   "i": 25,
+   "id": "C7",
+   "who": "C",
+   "at": 164,
+   "kind": "key",
+   "meaning": "where the key was before: \"in the desk drawer\"",
+   "must": [
+    "in the desk drawer"
+   ],
+   "not_": [
+    "on the hook",
+    "on the hook by the door",
+    "in the van",
+    "in the glove box of the van"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Key was in the desk drawer before. That's where I knew it to be."
+  },
+  {
+   "i": 26,
+   "id": "C8",
+   "who": "C",
+   "at": 188,
+   "kind": "dog",
+   "meaning": "where the dog was: \"outside\"",
+   "must": [
+    "outside"
+   ],
+   "not_": [
+    "under the desk",
+    "lying under the desk",
+    "at the vet",
+    "at the animal doctor"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "The dog was outside. Out of the way, as far as I saw."
+  },
+  {
+   "i": 27,
+   "id": "C9",
+   "who": "C",
+   "at": 276,
+   "kind": "lunch",
+   "meaning": "what they had to eat that evening: \"pizza\"",
+   "must": [
+    "pizza"
+   ],
+   "not_": [
+    "soup",
+    "a pot of soup",
+    "nothing",
+    "not a bite"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "We ate pizza. Plain and simple. That was the food that evening."
+  }
+ ],
+ "real": [
+  {
+   "fact": "van",
+   "kind": "between",
+   "who": "C"
+  },
+  {
+   "fact": "light",
+   "kind": "between",
+   "who": "A"
+  },
+  {
+   "fact": "alarm",
+   "kind": "between",
+   "who": "A"
+  },
+  {
+   "fact": "dog",
+   "kind": "between",
+   "who": "C"
+  },
+  {
+   "fact": "boxes",
+   "kind": "self",
+   "who": "B"
+  }
+ ]
+}

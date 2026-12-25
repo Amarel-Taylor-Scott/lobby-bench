@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "4-007",
+ "level": 4,
+ "right": true,
+ "said": "Iris",
+ "mole": "Iris",
+ "because": "Dot and Bento truthfully both place themselves together at the bridge after the second bell, which contradicts Iris's claim that she was alone there, so she must be the one lying about being at the bridge while actually at the barn.",
+ "seconds": 19.9,
+ "tokens": 2002
+}

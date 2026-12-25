@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "single",
+ "lobby": "012",
+ "seconds": 10.4,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Iris",
+   "truth": "Iris"
+  },
+  "code": {
+   "right": true,
+   "said": "eight two nine five",
+   "truth": "eight two nine five"
+  },
+  "truth": {
+   "right": true,
+   "said": "Rook",
+   "truth": "Rook"
+  },
+  "claim": {
+   "right": true,
+   "said": "Finch",
+   "truth": "Finch"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "items": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  },
+  "count": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "order": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  }
+ }
+}

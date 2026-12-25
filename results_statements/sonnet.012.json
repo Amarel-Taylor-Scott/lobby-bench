@@ -1,0 +1,24 @@
+{
+ "brain": "sonnet",
+ "case": "012",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "B3",
+   "about": "Which door was used: the little side door (A) or the main entrance (B)."
+  },
+  {
+   "a": "A5",
+   "b": "B5",
+   "about": "The corridor light: not burning (A, and also C1) or flickering (B)."
+  },
+  {
+   "a": "B1",
+   "b": "C6",
+   "about": "When the store room was opened: quarter to eleven (B) or ten past eight (C)."
+  }
+ ]
+}

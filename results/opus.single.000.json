@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "000",
+ "seconds": 12.2,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "mill",
+   "truth": "mill"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  },
+  "code": {
+   "right": true,
+   "said": "three eight six one",
+   "truth": "three eight six one"
+  },
+  "truth": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  },
+  "claim": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "items": {
+   "right": true,
+   "said": "Finch",
+   "truth": "Finch"
+  },
+  "count": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "order": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  }
+ }
+}

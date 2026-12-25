@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-013",
+ "level": 2,
+ "right": true,
+ "said": "Dot",
+ "mole": "Dot",
+ "because": "Every other player's end-of-round claim is pinned down by a truthful partner's claim (Bento and Pickle vouch for each other, Finch and Waffles for each other, and Moss and Tank both place themselves at the bridge), so Dot's bridge claim is the only one that can be false while leaving the orchard-alone mole consistent with everyone else.",
+ "seconds": 25.8,
+ "tokens": 4048
+}

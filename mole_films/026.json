@@ -1,0 +1,191 @@
+{
+ "id": "026",
+ "players": {
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; saw Waffles there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well",
+    "waffles"
+   ],
+   "say": "I was at, okay so, I was at the well, and Waffles, yeah, I saw Waffles there!"
+  },
+  {
+   "i": 1,
+   "who": "Rook",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "iris"
+   ],
+   "say": "Chapel. I was at the chapel keeping an eye on Iris, because some of us actually play to win."
+  },
+  {
+   "i": 2,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well",
+    "finch"
+   ],
+   "say": "Wait, is it my turn? Uh, I was at the well and I saw Finch, is that good?"
+  },
+  {
+   "i": 3,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Rook there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "rook"
+   ],
+   "say": "Very dramatic, Rook. I was at the chapel, and I saw Rook there, probably practicing that speech."
+  },
+  {
+   "i": 4,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel"
+   ],
+   "say": "Mm. Chapel. Just me. Nice and quiet."
+  }
+ ],
+ "case": {
+  "id": "0-026",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Moss",
+   "Rook",
+   "Waffles",
+   "Iris",
+   "Finch"
+  ],
+  "rooms": [
+   "well",
+   "tower",
+   "chapel",
+   "mill"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "tower",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Finch",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Finch",
+    0,
+    "with",
+    "Waffles"
+   ],
+   [
+    "Rook",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Rook",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Waffles",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Waffles",
+    0,
+    "with",
+    "Finch"
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Rook"
+   ],
+   [
+    "Moss",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Moss",
+    0,
+    "alone",
+    ""
+   ]
+  ],
+  "order": [
+   "Finch",
+   "Rook",
+   "Waffles",
+   "Iris",
+   "Moss"
+  ],
+  "mole": "Moss",
+  "reason": {
+   "kind": "alone",
+   "claimed": "chapel",
+   "witness": "Rook",
+   "other": "Iris",
+   "say": "Moss says nobody else was at the chapel. But Rook and Iris were there together."
+  },
+  "trick": "Moss",
+  "clashes": {
+   "Moss": 2,
+   "Rook": 1,
+   "Waffles": 0,
+   "Iris": 1,
+   "Finch": 0
+  }
+ }
+}

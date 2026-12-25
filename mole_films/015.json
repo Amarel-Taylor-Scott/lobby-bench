@@ -1,0 +1,186 @@
+{
+ "id": "015",
+ "players": {
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Waffles there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "waffles"
+   ],
+   "say": "Okay, listen up, I was at the bridge, and I saw Waffles there. Write that down, people."
+  },
+  {
+   "i": 1,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: does not remember the place, but saw Gravy there. As a clear statement",
+   "must": [
+    "gravy"
+   ],
+   "say": "Uh, the spot's completely gone from my head. But I saw Gravy, that part I'm sure of."
+  },
+  {
+   "i": 2,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "juno"
+   ],
+   "say": "Mm. Barn. Me, being quiet. Saw Juno there, being... not quiet."
+  },
+  {
+   "i": 3,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "juno"
+   ],
+   "say": "Ooh, is it my turn? I was at the bridge! I saw Juno there! Did I do it right?"
+  },
+  {
+   "i": 4,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well",
+    "iris"
+   ],
+   "say": "Picture me, majestic, legendary, posing at the well. And who do I see? Iris, probably admiring me."
+  }
+ ],
+ "case": {
+  "id": "0-015",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Iris",
+   "Gravy",
+   "Dot",
+   "Waffles",
+   "Juno"
+  ],
+  "rooms": [
+   "barn",
+   "tower",
+   "bridge",
+   "well"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "tower",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Juno",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Waffles"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Gravy"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Dot",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Waffles",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Waffles",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Gravy",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Gravy",
+    0,
+    "with",
+    "Iris"
+   ]
+  ],
+  "order": [
+   "Juno",
+   "Iris",
+   "Dot",
+   "Waffles",
+   "Gravy"
+  ],
+  "mole": "Dot",
+  "reason": {
+   "kind": "with",
+   "who": "Juno",
+   "claimed": "barn",
+   "really": "bridge",
+   "witness": "Waffles",
+   "say": "Dot says Juno was at the barn. But Waffles saw Juno at the bridge."
+  },
+  "trick": null,
+  "clashes": {
+   "Iris": 0,
+   "Gravy": 0,
+   "Dot": 1,
+   "Waffles": 0,
+   "Juno": 1
+  }
+ }
+}

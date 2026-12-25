@@ -1,0 +1,155 @@
+{
+ "id": "3-009",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Sable",
+  "Moss",
+  "Juno",
+  "Rook",
+  "Bento",
+  "Dot",
+  "Gravy",
+  "Pickle",
+  "Iris"
+ ],
+ "rooms": [
+  "chapel",
+  "cellar",
+  "bridge",
+  "mill",
+  "well",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "cellar",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Moss",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Moss",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Moss",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Rook",
+   2,
+   "at",
+   "well"
+  ],
+  [
+   "Dot",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Dot",
+   2,
+   "with",
+   "Moss"
+  ],
+  [
+   "Pickle",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Rook"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Iris",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Iris",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Bento",
+   2,
+   "with",
+   "Sable"
+  ]
+ ],
+ "order": [
+  "Moss",
+  "Sable",
+  "Juno",
+  "Rook",
+  "Dot",
+  "Pickle",
+  "Gravy",
+  "Iris",
+  "Bento"
+ ],
+ "mole": "Moss",
+ "trick": null,
+ "clashes": {
+  "Sable": 0,
+  "Moss": 0,
+  "Juno": 0,
+  "Rook": 0,
+  "Bento": 0,
+  "Dot": 0,
+  "Gravy": 0,
+  "Pickle": 0,
+  "Iris": 0
+ }
+}

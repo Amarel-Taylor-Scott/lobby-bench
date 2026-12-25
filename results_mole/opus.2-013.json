@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-013",
+ "level": 2,
+ "right": true,
+ "said": "Dot",
+ "mole": "Dot",
+ "because": "Every other player is placed with someone at the end by a player who would have to be truthful if they were the mole, so only Dot, whom nobody saw, could have been alone at the orchard.",
+ "seconds": 14.4,
+ "tokens": 814
+}

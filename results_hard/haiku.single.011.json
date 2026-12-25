@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "single",
+ "lobby": "011",
+ "seconds": 21.9,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  },
+  "code": {
+   "right": true,
+   "said": "two six five nine",
+   "truth": "two six five nine"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  },
+  "belief place": {
+   "right": true,
+   "said": "well",
+   "truth": "well"
+  },
+  "belief code": {
+   "right": true,
+   "said": "one six eight three",
+   "truth": "one six eight three"
+  },
+  "heard": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "away": {
+   "right": true,
+   "said": "Juno, Dot, Waffles",
+   "truth": "Dot Juno Waffles"
+  },
+  "changes": {
+   "right": true,
+   "said": "2",
+   "truth": "2"
+  },
+  "present": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "before": {
+   "right": true,
+   "said": "well",
+   "truth": "well"
+  }
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "id": "003",
+ "players": {
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well",
+    "tank"
+   ],
+   "say": "Mm. Was at the well. Saw Tank... he was loud."
+  },
+  {
+   "i": 1,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Waffles there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "waffles"
+   ],
+   "say": "Okay so I was, I was at the orchard, and Waffles, I saw Waffles there, hi!"
+  },
+  {
+   "i": 2,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well"
+   ],
+   "say": "Buddy! I was at the well, just hanging out, having a great time, buddy!"
+  },
+  {
+   "i": 3,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "tank"
+   ],
+   "say": "Oh, I was at the bridge. So was Tank. Lucky, lucky me."
+  },
+  {
+   "i": 4,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "finch"
+   ],
+   "say": "Uh, wait, do I just say it? I was at the orchard, and I saw Finch there!"
+  }
+ ],
+ "case": {
+  "id": "0-003",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Waffles",
+   "Moss",
+   "Sable",
+   "Finch",
+   "Tank"
+  ],
+  "rooms": [
+   "well",
+   "orchard",
+   "bridge",
+   "chapel"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "chapel",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Moss",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Moss",
+    0,
+    "with",
+    "Tank"
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Finch",
+    0,
+    "with",
+    "Waffles"
+   ],
+   [
+    "Tank",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Sable",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Sable",
+    0,
+    "with",
+    "Tank"
+   ],
+   [
+    "Waffles",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Waffles",
+    0,
+    "with",
+    "Finch"
+   ]
+  ],
+  "order": [
+   "Moss",
+   "Finch",
+   "Tank",
+   "Sable",
+   "Waffles"
+  ],
+  "mole": "Sable",
+  "reason": {
+   "kind": "with",
+   "who": "Tank",
+   "claimed": "bridge",
+   "really": "well",
+   "witness": "Moss",
+   "say": "Sable says Tank was at the bridge. But Moss saw Tank at the well."
+  },
+  "trick": null,
+  "clashes": {
+   "Waffles": 0,
+   "Moss": 0,
+   "Sable": 1,
+   "Finch": 0,
+   "Tank": 1
+  }
+ }
+}

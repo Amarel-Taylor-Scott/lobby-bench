@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-010",
+ "level": 1,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook claims to have been alone at the chapel at the end, but Finch and Sable both say they were together at the chapel then, and both are truthful, so Rook's end statement must be the lie about the tower.",
+ "seconds": 16.0,
+ "tokens": 1339
+}

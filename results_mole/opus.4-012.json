@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "4-012",
+ "level": 4,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch claims Pickle was with him at the mill after the second bell, but Pickle says he was alone, and Pickle cannot be the mole because Finch's statement would then have to be true and place Pickle at the mill instead of alone at the bridge.",
+ "seconds": 18.7,
+ "tokens": 758
+}

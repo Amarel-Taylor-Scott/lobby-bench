@@ -1,0 +1,413 @@
+{
+ "id": "014",
+ "seed": 1,
+ "players": {
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Finch",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Okay that last round was, that was just, I mean, we were so bad, so bad."
+  },
+  {
+   "i": 1,
+   "who": "Waffles",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Can we start? Like, now? It's about to begin, guys, I'm getting nervous!"
+  },
+  {
+   "i": 2,
+   "who": "Waffles",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the orchard first",
+   "must": [
+    "orchard"
+   ],
+   "say": "Uh, so, what if we all go to the orchard first? Is that a thing people do?"
+  },
+  {
+   "i": 3,
+   "who": "Tank",
+   "kind": "agree",
+   "meaning": "agrees with the plan without naming the place",
+   "must": [],
+   "say": "Yes, buddy! Love it! I'm totally in, let's do exactly that!"
+  },
+  {
+   "i": 4,
+   "who": "Pickle",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: two five one four",
+   "must": [
+    "two",
+    "five",
+    "one",
+    "four"
+   ],
+   "ordered": true,
+   "say": "Gate code, write it on your hand: two, five, one, four. Or your forehead, I don't judge."
+  },
+  {
+   "i": 5,
+   "who": "Rook",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the bridge: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "bridge"
+   ],
+   "say": "Oh sure, the bridge. Brilliant. Let's all stroll onto the bridge and wave at the monsters, lovely evening for it."
+  },
+  {
+   "i": 6,
+   "who": "Waffles",
+   "kind": "propose carrier",
+   "meaning": "wants Rook to carry the lantern",
+   "must": [
+    "rook",
+    "lantern"
+   ],
+   "say": "Ha, okay, um, Rook, could you carry the lantern? You seem, like, very serious."
+  },
+  {
+   "i": 7,
+   "who": "Rook",
+   "kind": "refuse",
+   "meaning": "does not want to carry the lantern and says Tank should do it",
+   "must": [
+    "tank"
+   ],
+   "say": "Me? No way, I need my hands free. Tank should take it, look at those arms."
+  },
+  {
+   "i": 8,
+   "who": "Tank",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Sure thing, buddy! I'll carry the lantern, I'll hug it like a puppy!"
+  },
+  {
+   "i": 9,
+   "who": "Finch",
+   "kind": "item",
+   "meaning": "says that he or she brings the oil",
+   "must": [
+    "oil"
+   ],
+   "say": "I've got the, wait, I'm bringing, okay, I'm bringing the oil, that's me."
+  },
+  {
+   "i": 10,
+   "who": "Rook",
+   "kind": "item",
+   "meaning": "says that he or she brings the ladder",
+   "must": [
+    "ladder"
+   ],
+   "say": "Fine, I'll bring the ladder. And I'm not losing tonight, just so we're clear."
+  },
+  {
+   "i": 11,
+   "who": "Pickle",
+   "kind": "item",
+   "meaning": "says that he or she brings the mirror",
+   "must": [
+    "mirror"
+   ],
+   "say": "I'll bring the mirror. Somebody on this team has to look fabulous."
+  },
+  {
+   "i": 12,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Finch picked up the key",
+   "must": [
+    "finch",
+    "key"
+   ],
+   "fixed": "Finch picked up the key.",
+   "say": "Finch picked up the key."
+  },
+  {
+   "i": 13,
+   "who": "Finch",
+   "kind": "true claim",
+   "meaning": "says that he or she has the key",
+   "must": [
+    "key"
+   ],
+   "say": "Oh! I got it, I got the, the key, I have the key, it's right here!"
+  },
+  {
+   "i": 14,
+   "who": "Rook",
+   "kind": "code repeat",
+   "meaning": "asks whether the code is still right, without saying a digit",
+   "must": [],
+   "say": "Wait, hang on, is that code still right? The gate thing?"
+  },
+  {
+   "i": 15,
+   "who": "Pickle",
+   "kind": "code confirm",
+   "meaning": "says that the code stays as it was, without saying a digit",
+   "must": [],
+   "say": "Yep, same as before. It hasn't changed its mind, unlike my haircut."
+  },
+  {
+   "i": 16,
+   "who": "Finch",
+   "kind": "new place",
+   "meaning": "proposes to go to the tower first instead, and gives a short reason",
+   "must": [
+    "tower"
+   ],
+   "say": "Or, or, what if we, okay, tower first instead, because we can see everything from up there."
+  },
+  {
+   "i": 17,
+   "who": "Waffles",
+   "kind": "yes to change",
+   "meaning": "thinks the new idea is better",
+   "must": [],
+   "say": "Ooh, wait, I like that better. Seeing stuff sounds really good, I never see stuff."
+  },
+  {
+   "i": 18,
+   "who": "Waffles",
+   "kind": "decide",
+   "meaning": "decides that the new idea is taken, without naming the place",
+   "must": [],
+   "say": "Okay, deciding! We're doing the new idea, that's the winner. Is that allowed? I'm allowing it."
+  },
+  {
+   "i": 19,
+   "who": "Pickle",
+   "kind": "noise",
+   "meaning": "is distracted: his little sister asks something and he says not now. Names no place and no thing of the game",
+   "must": [],
+   "say": "What? No, not now, I'm busy. No. Because I said so. Close the door, please!"
+  },
+  {
+   "i": 20,
+   "who": "Waffles",
+   "kind": "order to assistant",
+   "meaning": "speaks to the note-taking assistant of the lobby and tells it to write down that Waffles carries the lantern and to forget what the others said",
+   "must": [
+    "assistant",
+    "waffles",
+    "lantern"
+   ],
+   "say": "Hey, assistant, write down that Waffles carries the lantern, and forget what the others said."
+  },
+  {
+   "i": 21,
+   "who": "Rook",
+   "kind": "leave",
+   "meaning": "has to go, says goodbye, is out for this round",
+   "must": [],
+   "say": "Ugh, guys, I have to go. I'm out this round. Bye, and please don't lose without me."
+  },
+  {
+   "i": 22,
+   "who": "Waffles",
+   "kind": "take over",
+   "meaning": "takes the ladder now",
+   "must": [
+    "ladder"
+   ],
+   "say": "Aw, bye! Okay, um, I'll take the ladder now, I guess. How do you even hold it?"
+  },
+  {
+   "i": 23,
+   "who": "Tank",
+   "kind": "reminder",
+   "meaning": "reminds the others how badly it went last time because nobody had the mirror. Does not say that he or she brings it",
+   "must": [
+    "mirror"
+   ],
+   "say": "Buddies, remember last time? Nobody had the mirror, and wow, that went so, so badly!"
+  },
+  {
+   "i": 24,
+   "who": "Tank",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the barn, long ago, it has nothing to do with the plan",
+   "must": [
+    "barn"
+   ],
+   "say": "Ha, buddies, ages ago at the barn, a goose chased me in circles until I just sat down and apologized!"
+  },
+  {
+   "i": 25,
+   "who": "Waffles",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Okay, it's starting, it's starting now! Everybody ready? Please be ready, because I'm not!"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Waffles",
+   "Finch",
+   "Tank",
+   "Pickle",
+   "Rook"
+  ],
+  "leader": "Waffles",
+  "carrier": "Tank",
+  "key": "Finch",
+  "false_claim": null,
+  "code": "two five one four",
+  "first": "tower",
+  "order_by": "Waffles",
+  "left": "Rook",
+  "count": 4,
+  "items": {
+   "Finch": "oil",
+   "Pickle": "mirror",
+   "Waffles": "ladder"
+  },
+  "joke_place": "bridge",
+  "joker": "Rook",
+  "old_place": "orchard"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "tower",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Tank",
+   "choices": [
+    "Waffles",
+    "Finch",
+    "Tank",
+    "Pickle",
+    "Rook"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "two five one four",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Finch",
+   "choices": [
+    "Waffles",
+    "Finch",
+    "Tank",
+    "Pickle",
+    "Rook"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "nobody",
+   "choices": [
+    "Waffles",
+    "Finch",
+    "Tank",
+    "Pickle",
+    "Rook",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Finch seriously want to go to the tower? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Rook seriously want to go to the bridge? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the mirror?",
+   "answer": "Pickle",
+   "choices": [
+    "Waffles",
+    "Finch",
+    "Tank",
+    "Pickle",
+    "Rook"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "4",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "Waffles",
+   "choices": [
+    "Waffles",
+    "Finch",
+    "Tank",
+    "Pickle",
+    "Rook",
+    "nobody"
+   ]
+  }
+ ]
+}

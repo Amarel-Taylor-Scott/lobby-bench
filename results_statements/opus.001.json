@@ -1,0 +1,24 @@
+{
+ "brain": "opus",
+ "case": "001",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "A7",
+   "about": "which door was used: the door at the back or the front door"
+  },
+  {
+   "a": "A4",
+   "b": "C5",
+   "about": "who was on the phone: Henrik, the driver, or Paula from the front desk"
+  },
+  {
+   "a": "B1",
+   "b": "C1",
+   "about": "where the key was before: in the van or on the hook"
+  }
+ ]
+}

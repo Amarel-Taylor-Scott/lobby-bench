@@ -1,0 +1,191 @@
+{
+ "id": "027",
+ "players": {
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "juno"
+   ],
+   "say": "I was at the chapel, and I saw Juno there. Clearly. Next question, please."
+  },
+  {
+   "i": 1,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "finch"
+   ],
+   "say": "Okay, listen up, I was at the barn, saw Finch there, write that down, people."
+  },
+  {
+   "i": 2,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "juno"
+   ],
+   "say": "I was, I was at the barn, I saw, okay, I saw Juno there, yes, hi, hello!"
+  },
+  {
+   "i": 3,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well"
+   ],
+   "say": "Um. I was at the well. Just me. Very peaceful, actually."
+  },
+  {
+   "i": 4,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel"
+   ],
+   "say": "Mmf, hang on, chewing... I was at the chapel, all by myself, just me and my crackers."
+  }
+ ],
+ "case": {
+  "id": "0-027",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Finch",
+   "Dot",
+   "Iris",
+   "Bento",
+   "Juno"
+  ],
+  "rooms": [
+   "well",
+   "chapel",
+   "orchard",
+   "barn"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "orchard",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Iris",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Finch"
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Finch",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Dot",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Bento",
+    0,
+    "alone",
+    ""
+   ]
+  ],
+  "order": [
+   "Iris",
+   "Juno",
+   "Finch",
+   "Dot",
+   "Bento"
+  ],
+  "mole": "Iris",
+  "reason": {
+   "kind": "with",
+   "who": "Juno",
+   "claimed": "chapel",
+   "really": "barn",
+   "witness": "Finch",
+   "say": "Iris says Juno was at the chapel. But Finch saw Juno at the barn."
+  },
+  "trick": "Iris",
+  "clashes": {
+   "Finch": 0,
+   "Dot": 0,
+   "Iris": 2,
+   "Bento": 1,
+   "Juno": 1
+  }
+ }
+}

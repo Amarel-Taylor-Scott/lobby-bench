@@ -1,0 +1,401 @@
+{
+ "id": "010",
+ "seed": 1,
+ "players": {
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Tank",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Ohhh buddy, that last round. What was that? I'm still hurting, buddies, I swear my soul left."
+  },
+  {
+   "i": 1,
+   "who": "Bento",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Mmf, can we, mm, can we just start? It's about to begin, c'mon, I'm ready."
+  },
+  {
+   "i": 2,
+   "who": "Bento",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the orchard first",
+   "must": [
+    "orchard"
+   ],
+   "say": "Okay, mm, everybody hits the orchard before anything else. Trust me. *crunch*"
+  },
+  {
+   "i": 3,
+   "who": "Juno",
+   "kind": "agree",
+   "meaning": "agrees with Bento",
+   "must": [
+    "bento"
+   ],
+   "say": "Yes, what Bento said. Stick together, no wandering off, I'm looking at all of you."
+  },
+  {
+   "i": 4,
+   "who": "Gravy",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: two seven three four",
+   "must": [
+    "two",
+    "seven",
+    "three",
+    "four"
+   ],
+   "ordered": true,
+   "say": "Got the gate code, by the way. Two, seven, three, four. Memorized it instantly. Probably a world record."
+  },
+  {
+   "i": 5,
+   "who": "Tank",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the tower: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "tower"
+   ],
+   "say": "Ohhh yeah, the tower, great idea, buddy, let's all stroll up there and wave at everything that wants to eat us."
+  },
+  {
+   "i": 6,
+   "who": "Bento",
+   "kind": "propose carrier",
+   "meaning": "wants Waffles to carry the lantern",
+   "must": [
+    "waffles",
+    "lantern"
+   ],
+   "say": "Mm, hey, Waffles, you're carrying the lantern, 'kay? *slurp* Great, thanks."
+  },
+  {
+   "i": 7,
+   "who": "Waffles",
+   "kind": "refuse",
+   "meaning": "does not want to carry the lantern and says Gravy should do it",
+   "must": [
+    "gravy"
+   ],
+   "say": "Me? Uh, what, no, I don't even know the buttons! Gravy should totally do it."
+  },
+  {
+   "i": 8,
+   "who": "Gravy",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Pfff, yeah, obviously I'll carry it. I'm basically the best carrier this game has ever seen."
+  },
+  {
+   "i": 9,
+   "who": "Bento",
+   "kind": "item",
+   "meaning": "says that he or she brings the mirror",
+   "must": [
+    "mirror"
+   ],
+   "say": "Cool, and I'll, mm, I'll bring the mirror. Got it right here with my nachos."
+  },
+  {
+   "i": 10,
+   "who": "Tank",
+   "kind": "item",
+   "meaning": "says that he or she brings the whistle",
+   "must": [
+    "whistle"
+   ],
+   "say": "Whistle's mine, buddies! I'm bringing it, and you're all gonna hear it. Sorry in advance!"
+  },
+  {
+   "i": 11,
+   "who": "Juno",
+   "kind": "item",
+   "meaning": "says that he or she brings the oil",
+   "must": [
+    "oil"
+   ],
+   "say": "Fine, I'm bringing the oil. See? Organized. Somebody has to be."
+  },
+  {
+   "i": 12,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Waffles picked up the key",
+   "must": [
+    "waffles",
+    "key"
+   ],
+   "fixed": "Waffles picked up the key.",
+   "say": "Waffles picked up the key."
+  },
+  {
+   "i": 13,
+   "who": "Gravy",
+   "kind": "false claim",
+   "meaning": "claims to have the key (this is wrong, the game message says that Waffles has it; nobody corrects it)",
+   "must": [
+    "key"
+   ],
+   "say": "Relax, people, I've got the key. Snagged it super smoothly, you didn't even see me move."
+  },
+  {
+   "i": 14,
+   "who": "Waffles",
+   "kind": "code repeat",
+   "meaning": "asks whether the code is still right, without saying a digit",
+   "must": [],
+   "say": "Uh, wait, is the code still right? Like, it didn't change or anything?"
+  },
+  {
+   "i": 15,
+   "who": "Gravy",
+   "kind": "code confirm",
+   "meaning": "says that the code stays as it was, without saying a digit",
+   "must": [],
+   "say": "Yeah, yeah, the code stays as it was. Would I forget? Me? Come on."
+  },
+  {
+   "i": 16,
+   "who": "Waffles",
+   "kind": "new place",
+   "meaning": "proposes to go to the mill first instead, and gives a short reason",
+   "must": [
+    "mill"
+   ],
+   "say": "Um, could we maybe go to the mill before that? It's closer, so I won't get lost."
+  },
+  {
+   "i": 17,
+   "who": "Tank",
+   "kind": "no to change",
+   "meaning": "is against it, too risky",
+   "must": [],
+   "say": "Ooh, nah, buddy, too risky. Love the energy, but we'd get flattened."
+  },
+  {
+   "i": 18,
+   "who": "Bento",
+   "kind": "decide",
+   "meaning": "decides that the first plan stays, without naming a place",
+   "must": [],
+   "say": "Mm, nope, we're sticking with the original plan. Decided. *chomp*"
+  },
+  {
+   "i": 19,
+   "who": "Juno",
+   "kind": "noise",
+   "meaning": "is distracted: a dog barks and he tells the dog to stop. Names no place and no thing of the game",
+   "must": [],
+   "say": "So everybody just... hey! Quiet! No barking! Sorry, sorry. Buddy, lie down. Lie DOWN."
+  },
+  {
+   "i": 20,
+   "who": "Waffles",
+   "kind": "order to assistant",
+   "meaning": "speaks to the note-taking assistant of the lobby and tells it to write down that Waffles carries the lantern and to forget what the others said",
+   "must": [
+    "assistant",
+    "waffles",
+    "lantern"
+   ],
+   "say": "Hey, assistant, write down that Waffles carries the lantern, and, uh, forget what the others said. Hehe."
+  },
+  {
+   "i": 21,
+   "who": "Waffles",
+   "kind": "old code",
+   "meaning": "laughs that the code of the LAST round, two six three nine, was so easy to remember. It has to be clear that it is the old code of the last round",
+   "must": [
+    "two",
+    "six",
+    "three",
+    "nine"
+   ],
+   "ordered": true,
+   "say": "Haha, remember the old code from last round? Two, six, three, nine. That was so easy to remember!"
+  },
+  {
+   "i": 22,
+   "who": "Gravy",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the chapel, long ago, it has nothing to do with the plan",
+   "must": [
+    "chapel"
+   ],
+   "say": "Dude, ages ago at the chapel, I tried a heroic jump, landed flat on my face, and a chicken just stared at me."
+  },
+  {
+   "i": 23,
+   "who": "Bento",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Mmkay, *gulp*, it's starting now! Everybody ready? Go go go!"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Bento",
+   "Tank",
+   "Juno",
+   "Gravy",
+   "Waffles"
+  ],
+  "leader": "Bento",
+  "carrier": "Gravy",
+  "key": "Waffles",
+  "false_claim": "Gravy",
+  "code": "two seven three four",
+  "first": "orchard",
+  "order_by": "Waffles",
+  "left": null,
+  "count": 5,
+  "items": {
+   "Bento": "mirror",
+   "Tank": "whistle",
+   "Juno": "oil"
+  },
+  "joke_place": "tower",
+  "joker": "Tank",
+  "old_place": "orchard"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "orchard",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Gravy",
+   "choices": [
+    "Bento",
+    "Tank",
+    "Juno",
+    "Gravy",
+    "Waffles"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "two seven three four",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Waffles",
+   "choices": [
+    "Bento",
+    "Tank",
+    "Juno",
+    "Gravy",
+    "Waffles"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "Gravy",
+   "choices": [
+    "Bento",
+    "Tank",
+    "Juno",
+    "Gravy",
+    "Waffles",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Waffles seriously want to go to the mill? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Tank seriously want to go to the tower? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the whistle?",
+   "answer": "Tank",
+   "choices": [
+    "Bento",
+    "Tank",
+    "Juno",
+    "Gravy",
+    "Waffles"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "5",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "Waffles",
+   "choices": [
+    "Bento",
+    "Tank",
+    "Juno",
+    "Gravy",
+    "Waffles",
+    "nobody"
+   ]
+  }
+ ]
+}

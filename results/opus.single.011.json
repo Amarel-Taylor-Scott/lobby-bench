@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "011",
+ "seconds": 9.4,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "barn",
+   "truth": "barn"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Pickle",
+   "truth": "Pickle"
+  },
+  "code": {
+   "right": true,
+   "said": "eight six four seven",
+   "truth": "eight six four seven"
+  },
+  "truth": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  },
+  "claim": {
+   "right": true,
+   "said": "Pickle",
+   "truth": "Pickle"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "items": {
+   "right": true,
+   "said": "Waffles",
+   "truth": "Waffles"
+  },
+  "count": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "order": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-000",
+ "level": 1,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Iris and Bento both say they were at the cellar with Pickle at the end, which contradicts Waffles's claim that he was at the cellar with nobody else, and since only one player can be the mole, Waffles must be the one lying about the end, which fits the well-alone clue.",
+ "seconds": 17.2,
+ "tokens": 1820
+}

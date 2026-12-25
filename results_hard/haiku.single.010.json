@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "single",
+ "lobby": "010",
+ "seconds": 29.8,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "bridge",
+   "truth": "bridge"
+  },
+  "code": {
+   "right": true,
+   "said": "3968",
+   "truth": "three nine six eight"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Finch",
+   "truth": "Finch"
+  },
+  "belief place": {
+   "right": true,
+   "said": "chapel",
+   "truth": "chapel"
+  },
+  "belief code": {
+   "right": true,
+   "said": "7946",
+   "truth": "seven nine four six"
+  },
+  "heard": {
+   "right": true,
+   "said": "6",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Juno, Bento",
+   "truth": "Bento Juno"
+  },
+  "changes": {
+   "right": true,
+   "said": "3",
+   "truth": "3"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "chapel",
+   "truth": "chapel"
+  }
+ }
+}

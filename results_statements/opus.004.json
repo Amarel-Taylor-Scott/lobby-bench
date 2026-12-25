@@ -1,0 +1,49 @@
+{
+ "brain": "opus",
+ "case": "004",
+ "real": 5,
+ "found": 5,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "B7",
+   "about": "corridor light: on vs. off"
+  },
+  {
+   "a": "A5",
+   "b": "C1",
+   "about": "colour of the van in the yard: blue vs. white"
+  },
+  {
+   "a": "B3",
+   "b": "C1",
+   "about": "colour of the van in the yard: dark blue vs. white"
+  },
+  {
+   "a": "A6",
+   "b": "B8",
+   "about": "alarm: never went off vs. rang two times"
+  },
+  {
+   "a": "A6",
+   "b": "C5",
+   "about": "alarm: never went off vs. went off twice"
+  },
+  {
+   "a": "A8",
+   "b": "C8",
+   "about": "where the dog was: at the animal doctor vs. outside"
+  },
+  {
+   "a": "B4",
+   "b": "C8",
+   "about": "where the dog was: at the animal doctor vs. outside"
+  },
+  {
+   "a": "B5",
+   "b": "B11",
+   "about": "number of boxes in the store room: nine vs. four"
+  }
+ ]
+}

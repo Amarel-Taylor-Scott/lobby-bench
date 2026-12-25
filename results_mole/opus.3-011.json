@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-011",
+ "level": 3,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Waffles' claim to have been alone at the orchard contradicts Pickle, who was there, and Pickle can't be the mole because truthful Iris was with him in the middle while the mole was alone.",
+ "seconds": 9.4,
+ "tokens": 521
+}

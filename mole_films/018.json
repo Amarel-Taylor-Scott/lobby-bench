@@ -1,0 +1,184 @@
+{
+ "id": "018",
+ "players": {
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Moss there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "moss"
+   ],
+   "say": "Buddy! I was at the bridge, saw Moss there, looking real cozy, buddy!"
+  },
+  {
+   "i": 1,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Waffles there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "waffles"
+   ],
+   "say": "Mmf, hang on, chewing. Uh, I was at the barn, saw Waffles there. Mm, crunchy."
+  },
+  {
+   "i": 2,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "tank"
+   ],
+   "say": "Bridge. Saw Tank. Loud. Very loud."
+  },
+  {
+   "i": 3,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn"
+   ],
+   "say": "Wait, do I just say it? Uh, I was at the barn when it went dark, is that right?"
+  },
+  {
+   "i": 4,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn"
+   ],
+   "say": "Barn. Just me, totally solo, bravest solo barn visit in gaming history, you're welcome."
+  }
+ ],
+ "case": {
+  "id": "0-018",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Moss",
+   "Bento",
+   "Waffles",
+   "Tank",
+   "Gravy"
+  ],
+  "rooms": [
+   "mill",
+   "barn",
+   "cellar",
+   "bridge"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "mill",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Tank",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Tank",
+    0,
+    "with",
+    "Moss"
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Bento",
+    0,
+    "with",
+    "Waffles"
+   ],
+   [
+    "Moss",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Moss",
+    0,
+    "with",
+    "Tank"
+   ],
+   [
+    "Waffles",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Gravy",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Gravy",
+    0,
+    "alone",
+    ""
+   ]
+  ],
+  "order": [
+   "Tank",
+   "Bento",
+   "Moss",
+   "Waffles",
+   "Gravy"
+  ],
+  "mole": "Gravy",
+  "reason": {
+   "kind": "alone",
+   "claimed": "barn",
+   "witness": "Bento",
+   "other": "Waffles",
+   "say": "Gravy says nobody else was at the barn. But Bento and Waffles were there together."
+  },
+  "trick": "Gravy",
+  "clashes": {
+   "Moss": 0,
+   "Bento": 1,
+   "Waffles": 1,
+   "Tank": 0,
+   "Gravy": 2
+  }
+ }
+}

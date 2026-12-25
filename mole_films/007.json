@@ -1,0 +1,193 @@
+{
+ "id": "007",
+ "players": {
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Pickle there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "pickle"
+   ],
+   "say": "Buddy, I was in the cellar! And there's Pickle down there with me, hey buddy, great times!"
+  },
+  {
+   "i": 1,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; saw Moss there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well",
+    "moss"
+   ],
+   "say": "Uh, cozy. I was at the well with Moss, who was, like, this close to napping on it."
+  },
+  {
+   "i": 2,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; saw Pickle there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well",
+    "pickle"
+   ],
+   "say": "Mm. At the well. Saw Pickle. Still telling jokes."
+  },
+  {
+   "i": 3,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Dot there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "dot"
+   ],
+   "say": "Okay, so I was at the tower, top top top, basically touching the moon, and Dot saw it. I saw Dot seeing it."
+  },
+  {
+   "i": 4,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Gravy there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "gravy"
+   ],
+   "say": "I was at the tower. I saw Gravy there, uh, talking the whole time."
+  }
+ ],
+ "case": {
+  "id": "0-007",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Moss",
+   "Tank",
+   "Gravy",
+   "Dot",
+   "Pickle"
+  ],
+  "rooms": [
+   "chapel",
+   "well",
+   "cellar",
+   "tower"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "chapel",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Tank",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Tank",
+    0,
+    "with",
+    "Pickle"
+   ],
+   [
+    "Pickle",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Pickle",
+    0,
+    "with",
+    "Moss"
+   ],
+   [
+    "Moss",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Moss",
+    0,
+    "with",
+    "Pickle"
+   ],
+   [
+    "Gravy",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Gravy",
+    0,
+    "with",
+    "Dot"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Dot",
+    0,
+    "with",
+    "Gravy"
+   ]
+  ],
+  "order": [
+   "Tank",
+   "Pickle",
+   "Moss",
+   "Gravy",
+   "Dot"
+  ],
+  "mole": "Tank",
+  "reason": {
+   "kind": "with",
+   "who": "Pickle",
+   "claimed": "cellar",
+   "really": "well",
+   "witness": "Moss",
+   "say": "Tank says Pickle was at the cellar. But Moss saw Pickle at the well."
+  },
+  "trick": null,
+  "clashes": {
+   "Moss": 0,
+   "Tank": 1,
+   "Gravy": 0,
+   "Dot": 0,
+   "Pickle": 1
+  }
+ }
+}

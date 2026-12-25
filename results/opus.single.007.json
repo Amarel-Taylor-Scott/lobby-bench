@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "007",
+ "seconds": 10.0,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "chapel",
+   "truth": "chapel"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  },
+  "code": {
+   "right": true,
+   "said": "eight one four six",
+   "truth": "eight one four six"
+  },
+  "truth": {
+   "right": true,
+   "said": "Juno",
+   "truth": "Juno"
+  },
+  "claim": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "items": {
+   "right": true,
+   "said": "Gravy",
+   "truth": "Gravy"
+  },
+  "count": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "order": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  }
+ }
+}

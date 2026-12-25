@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-008",
+ "level": 2,
+ "right": true,
+ "said": "Dot",
+ "mole": "Dot",
+ "because": "Rook and Sable both place Rook at the barn in the middle, which contradicts Dot's claim that she was alone at the barn then, and Rook being the mole would force Sable to be lying too, so Dot is the only consistent mole, lying about being at the barn while actually alone at the bridge.",
+ "seconds": 11.7,
+ "tokens": 1919
+}

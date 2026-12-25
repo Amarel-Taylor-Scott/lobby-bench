@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-012",
+ "level": 2,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Waffles and Iris cannot both be truthful, since Waffles says he was at the tower with Iris at the end while Iris says she was alone, and Iris being the mole would put her at the chapel instead of the tower, so Waffles must be the one lying about the end.",
+ "seconds": 23.6,
+ "tokens": 3164
+}

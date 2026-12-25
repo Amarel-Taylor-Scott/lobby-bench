@@ -1,0 +1,24 @@
+{
+ "brain": "haiku",
+ "case": "015",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "B2",
+   "b": "C8",
+   "about": "Whether the alarm sounded: B says it never went off, while C says it rang twice."
+  },
+  {
+   "a": "B5",
+   "b": "C10",
+   "about": "Where the dog was: B says it was outside, while C says it was under the desk."
+  },
+  {
+   "a": "A6",
+   "b": "A9",
+   "about": "Whether A ate that evening: A6 says they had soup, while A9 says A had nothing to eat at all."
+  }
+ ]
+}

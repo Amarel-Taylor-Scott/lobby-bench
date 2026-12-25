@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-014",
+ "level": 3,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "Pickle's claim to be at the bridge with Rook at the end contradicts Rook's claim to be alone, and Rook can't be the mole because a truthful Pickle would place him at the bridge instead of the barn.",
+ "seconds": 7.3,
+ "tokens": 615
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "1-012",
+ "level": 1,
+ "right": true,
+ "said": "Gravy",
+ "mole": "Gravy",
+ "because": "Every other player is placed with a companion at the end by someone who would be truthful if that player were the mole, so only Gravy could have been alone at the orchard and lied about being at the barn.",
+ "seconds": 17.9,
+ "tokens": 574
+}

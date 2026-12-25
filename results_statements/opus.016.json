@@ -1,0 +1,24 @@
+{
+ "brain": "opus",
+ "case": "016",
+ "real": 4,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "C7",
+   "about": "Colour of the van in the yard: bright red according to A, white according to C (B2 also describes it as whitish)"
+  },
+  {
+   "a": "B3",
+   "b": "C4",
+   "about": "Where the key was beforehand: in the van according to B, in the drawer according to C"
+  },
+  {
+   "a": "B5",
+   "b": "B9",
+   "about": "Who opened the store room: B first says Selma, then says Marta (A5 also says Selma)"
+  }
+ ]
+}

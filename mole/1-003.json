@@ -1,0 +1,111 @@
+{
+ "id": "1-003",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Rook",
+  "Dot",
+  "Gravy",
+  "Bento",
+  "Waffles"
+ ],
+ "rooms": [
+  "barn",
+  "bridge",
+  "orchard",
+  "well",
+  "chapel"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "barn",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Waffles",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Waffles",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Rook",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Dot",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Dot",
+   1,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Gravy",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Bento"
+  ]
+ ],
+ "order": [
+  "Waffles",
+  "Rook",
+  "Dot",
+  "Bento",
+  "Gravy"
+ ],
+ "mole": "Rook",
+ "trick": null,
+ "clashes": {
+  "Rook": 0,
+  "Dot": 0,
+  "Gravy": 0,
+  "Bento": 0,
+  "Waffles": 0
+ }
+}

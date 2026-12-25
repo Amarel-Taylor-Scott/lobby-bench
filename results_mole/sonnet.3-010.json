@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "3-010",
+ "level": 3,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch's end-of-round claim clashes with Iris's, and Iris can't be the mole because a truthful Finch would place her at the mill instead of alone at the tower.",
+ "seconds": 11.5,
+ "tokens": 610
+}

@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "single",
+ "lobby": "015",
+ "seconds": 18.8,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "bridge",
+   "truth": "bridge"
+  },
+  "code": {
+   "right": true,
+   "said": "seven five two nine",
+   "truth": "seven five two nine"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Moss",
+   "truth": "Moss"
+  },
+  "belief place": {
+   "right": true,
+   "said": "orchard",
+   "truth": "orchard"
+  },
+  "belief code": {
+   "right": true,
+   "said": "three four six seven",
+   "truth": "three four six seven"
+  },
+  "heard": {
+   "right": true,
+   "said": "6",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Moss",
+   "truth": "Moss"
+  },
+  "changes": {
+   "right": true,
+   "said": "6",
+   "truth": "6"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "orchard",
+   "truth": "orchard"
+  }
+ }
+}

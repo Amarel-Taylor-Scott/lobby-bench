@@ -1,0 +1,161 @@
+{
+ "id": "3-012",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Waffles",
+  "Finch",
+  "Sable",
+  "Dot",
+  "Bento",
+  "Gravy",
+  "Juno",
+  "Moss",
+  "Rook"
+ ],
+ "rooms": [
+  "mill",
+  "tower",
+  "bridge",
+  "barn",
+  "cellar",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "barn",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Rook",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Rook",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Finch"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Finch",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Finch",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Sable"
+  ],
+  [
+   "Gravy",
+   2,
+   "at",
+   "cellar"
+  ],
+  [
+   "Gravy",
+   2,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Dot",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Dot",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Sable",
+   1,
+   "with",
+   "Gravy"
+  ]
+ ],
+ "order": [
+  "Juno",
+  "Rook",
+  "Waffles",
+  "Bento",
+  "Moss",
+  "Finch",
+  "Gravy",
+  "Dot",
+  "Sable"
+ ],
+ "mole": "Rook",
+ "trick": null,
+ "clashes": {
+  "Waffles": 0,
+  "Finch": 1,
+  "Sable": 0,
+  "Dot": 0,
+  "Bento": 0,
+  "Gravy": 0,
+  "Juno": 0,
+  "Moss": 0,
+  "Rook": 1
+ }
+}

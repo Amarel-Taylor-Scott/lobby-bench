@@ -1,0 +1,29 @@
+{
+ "brain": "haiku",
+ "case": "005",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A5",
+   "b": "A7",
+   "about": "Within interview A: A5 says they ate nothing that evening ('Not a crumb'), but A7 says they had pizza that evening and were still tasting it at bedtime."
+  },
+  {
+   "a": "A7",
+   "b": "B5",
+   "about": "Food that evening: A7 says they had pizza, while B5 says 'we had nothing.'"
+  },
+  {
+   "a": "B6",
+   "b": "C2",
+   "about": "Colour of the van in the yard: B6 says light whitish, C2 says red."
+  },
+  {
+   "a": "B9",
+   "b": "C9",
+   "about": "Number of boxes in the store room: B9 says nine, C9 says half a dozen (six)."
+  }
+ ]
+}

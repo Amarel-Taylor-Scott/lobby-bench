@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-006",
+ "level": 3,
+ "right": true,
+ "said": "Tank",
+ "mole": "Tank",
+ "because": "Tank's end-of-round claim (at the chapel with Rook) conflicts with Rook's truthful statement that nobody was with him at the end, so Tank must be the one lying, and Rook cannot be the mole because Tank's and Rook's claims would then contradict the mole being alone at the well.",
+ "seconds": 27.9,
+ "tokens": 3019
+}

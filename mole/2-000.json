@@ -1,0 +1,154 @@
+{
+ "id": "2-000",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Tank",
+  "Finch",
+  "Moss",
+  "Juno",
+  "Waffles",
+  "Dot",
+  "Bento"
+ ],
+ "rooms": [
+  "bridge",
+  "barn",
+  "well",
+  "tower",
+  "cellar"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Bento",
+   0,
+   "with",
+   "Moss"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Tank"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Juno",
+   2,
+   "with",
+   "Moss"
+  ],
+  [
+   "Moss",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Finch",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Finch",
+   2,
+   "at",
+   "cellar"
+  ],
+  [
+   "Finch",
+   2,
+   "with",
+   "Dot"
+  ],
+  [
+   "Dot",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Dot",
+   1,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Waffles",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Tank",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Tank",
+   1,
+   "with",
+   "Juno"
+  ],
+  [
+   "Tank",
+   2,
+   "with",
+   "Bento"
+  ]
+ ],
+ "order": [
+  "Bento",
+  "Juno",
+  "Moss",
+  "Finch",
+  "Dot",
+  "Waffles",
+  "Tank"
+ ],
+ "mole": "Juno",
+ "trick": null,
+ "clashes": {
+  "Tank": 0,
+  "Finch": 0,
+  "Moss": 0,
+  "Juno": 0,
+  "Waffles": 0,
+  "Dot": 0,
+  "Bento": 0
+ }
+}

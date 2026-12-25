@@ -1,0 +1,186 @@
+{
+ "id": "011",
+ "players": {
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "iris"
+   ],
+   "say": "Mm, hang on, chewing. Okay, I was at the bridge, saw Iris there, and, mmf, dropped half my sandwich."
+  },
+  {
+   "i": 1,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "iris"
+   ],
+   "say": "Wait, is it my turn? Uh, I was at the tower! I saw Iris there, I think that's how this works?"
+  },
+  {
+   "i": 2,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Dot there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "dot"
+   ],
+   "say": "Buddy, I was at the tower! Saw Dot there, being all quiet and sneaky. Hi, buddy!"
+  },
+  {
+   "i": 3,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "tank"
+   ],
+   "say": "Tower. I was there, saw Tank. Heard him too. Very much heard him."
+  },
+  {
+   "i": 4,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge"
+   ],
+   "say": "Okay, focus, people. I was at the bridge. Me. The bridge. Can we please keep up?"
+  }
+ ],
+ "case": {
+  "id": "0-011",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Iris",
+   "Waffles",
+   "Dot",
+   "Bento",
+   "Tank"
+  ],
+  "rooms": [
+   "chapel",
+   "tower",
+   "well",
+   "bridge"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "chapel",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Bento",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Bento",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Waffles",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Waffles",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Tank",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Tank",
+    0,
+    "with",
+    "Dot"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Dot",
+    0,
+    "with",
+    "Tank"
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "bridge"
+   ]
+  ],
+  "order": [
+   "Bento",
+   "Waffles",
+   "Tank",
+   "Dot",
+   "Iris"
+  ],
+  "mole": "Waffles",
+  "reason": {
+   "kind": "with",
+   "who": "Iris",
+   "claimed": "tower",
+   "really": "bridge",
+   "witness": "Bento",
+   "say": "Waffles says Iris was at the tower. But Bento saw Iris at the bridge."
+  },
+  "trick": null,
+  "clashes": {
+   "Iris": 1,
+   "Waffles": 1,
+   "Dot": 0,
+   "Bento": 0,
+   "Tank": 0
+  }
+ }
+}

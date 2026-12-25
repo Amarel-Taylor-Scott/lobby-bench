@@ -1,0 +1,215 @@
+{
+ "id": "3-003",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Pickle",
+  "Gravy",
+  "Iris",
+  "Bento",
+  "Sable",
+  "Rook",
+  "Juno",
+  "Moss",
+  "Finch"
+ ],
+ "rooms": [
+  "barn",
+  "cellar",
+  "chapel",
+  "bridge",
+  "mill",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "orchard",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Juno",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Gravy",
+   2,
+   "at",
+   "chapel"
+  ],
+  [
+   "Gravy",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Rook"
+  ],
+  [
+   "Sable",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Sable",
+   1,
+   "with",
+   "Finch"
+  ],
+  [
+   "Sable",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Moss",
+   1,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Finch"
+  ],
+  [
+   "Rook",
+   0,
+   "with",
+   "Moss"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Iris"
+  ],
+  [
+   "Iris",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Moss"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Moss"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Finch",
+   1,
+   "with",
+   "Sable"
+  ],
+  [
+   "Finch",
+   2,
+   "at",
+   "chapel"
+  ],
+  [
+   "Finch",
+   2,
+   "with",
+   "Pickle"
+  ]
+ ],
+ "order": [
+  "Juno",
+  "Gravy",
+  "Bento",
+  "Sable",
+  "Moss",
+  "Rook",
+  "Iris",
+  "Pickle",
+  "Finch"
+ ],
+ "mole": "Gravy",
+ "trick": "Gravy",
+ "clashes": {
+  "Pickle": 1,
+  "Gravy": 2,
+  "Iris": 0,
+  "Bento": 0,
+  "Sable": 0,
+  "Rook": 0,
+  "Juno": 0,
+  "Moss": 0,
+  "Finch": 1
+ }
+}

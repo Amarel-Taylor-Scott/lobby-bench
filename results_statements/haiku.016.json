@@ -1,0 +1,39 @@
+{
+ "brain": "haiku",
+ "case": "016",
+ "real": 4,
+ "found": 4,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "C7",
+   "about": "Van colour: A2 says the van was bright red, while C7 says it was white."
+  },
+  {
+   "a": "A2",
+   "b": "B2",
+   "about": "Van colour: A2 says bright red, while B2 says a light, whitish colour."
+  },
+  {
+   "a": "B3",
+   "b": "C4",
+   "about": "Key location before the events: B3 says the key was in the van, while C4 says it was in the drawer."
+  },
+  {
+   "a": "A5",
+   "b": "B9",
+   "about": "Who opened the store room: A5 says Selma, while B9 says Marta."
+  },
+  {
+   "a": "B5",
+   "b": "B9",
+   "about": "Who opened the store room (within Interview B): B5 says Selma, while B9 says Marta."
+  },
+  {
+   "a": "A1",
+   "b": "C6",
+   "about": "Food that evening: A1 says 'we had soup', while C6 says C ate nothing that evening."
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "016",
+ "players": {
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge"
+   ],
+   "say": "Buddy, I was at the bridge! Just me, big empty bridge, nobody else, I was singing and everything."
+  },
+  {
+   "i": 1,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Sable there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "sable"
+   ],
+   "say": "Uh, singing, wow. Okay, I was at the bridge, saw Sable there, looking super thrilled to be alive."
+  },
+  {
+   "i": 2,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn"
+   ],
+   "say": "I was, I was at the barn, okay, wait, I was at the barn, totally alone, just me being spooked by hay."
+  },
+  {
+   "i": 3,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Dot there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "dot"
+   ],
+   "say": "Bridge. I saw Dot there. Truly the party of the century, try to contain your jealousy."
+  },
+  {
+   "i": 4,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Pickle there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "pickle"
+   ],
+   "say": "I was at the bridge. Saw Pickle there."
+  }
+ ],
+ "case": {
+  "id": "0-016",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Sable",
+   "Pickle",
+   "Dot",
+   "Tank",
+   "Finch"
+  ],
+  "rooms": [
+   "bridge",
+   "well",
+   "barn",
+   "cellar"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "cellar",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Tank",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Tank",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Pickle",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Pickle",
+    0,
+    "with",
+    "Sable"
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Finch",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Sable",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Sable",
+    0,
+    "with",
+    "Dot"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Dot",
+    0,
+    "with",
+    "Pickle"
+   ]
+  ],
+  "order": [
+   "Tank",
+   "Pickle",
+   "Finch",
+   "Sable",
+   "Dot"
+  ],
+  "mole": "Tank",
+  "reason": {
+   "kind": "alone",
+   "claimed": "bridge",
+   "witness": "Sable",
+   "other": "Dot",
+   "say": "Tank says nobody else was at the bridge. But Sable and Dot were there together."
+  },
+  "trick": "Tank",
+  "clashes": {
+   "Sable": 1,
+   "Pickle": 1,
+   "Dot": 1,
+   "Tank": 3,
+   "Finch": 0
+  }
+ }
+}

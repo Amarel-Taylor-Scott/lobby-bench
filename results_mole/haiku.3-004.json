@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-004",
+ "level": 3,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook says he was at the chapel with Finch in the middle, but Finch says nobody else was with him, so one of them is lying; if Finch were the mole, Rook's truthful chapel claim would put Finch at the chapel and not alone at the tower, so Rook must be the mole, lying about being at the chapel and actually alone at the tower.",
+ "seconds": 19.7,
+ "tokens": 3435
+}

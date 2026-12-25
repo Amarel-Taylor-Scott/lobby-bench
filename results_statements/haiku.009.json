@@ -1,0 +1,14 @@
+{
+ "brain": "haiku",
+ "case": "009",
+ "real": 1,
+ "found": 1,
+ "false": 0,
+ "said": [
+  {
+   "a": "B2",
+   "b": "C4",
+   "about": "Who opened the store room: B2 says shift leader Marta did it, while C4 says Oskar did."
+  }
+ ]
+}

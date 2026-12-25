@@ -1,0 +1,34 @@
+{
+ "brain": "opus",
+ "case": "002",
+ "real": 4,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A3",
+   "b": "A7",
+   "about": "Within interview A, the corridor light is first said to be not burning, then said to be on."
+  },
+  {
+   "a": "A7",
+   "b": "B9",
+   "about": "A says the corridor light was on; B says it was not burning."
+  },
+  {
+   "a": "A7",
+   "b": "C2",
+   "about": "A says the corridor light was on; C says it was off."
+  },
+  {
+   "a": "A6",
+   "b": "C6",
+   "about": "A says the van in the yard was a light, whitish colour; C says it was bright red."
+  },
+  {
+   "a": "B2",
+   "b": "C8",
+   "about": "B says Selma opened the store room; C says the shift leader Marta did."
+  }
+ ]
+}

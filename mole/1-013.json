@@ -1,0 +1,129 @@
+{
+ "id": "1-013",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Sable",
+  "Finch",
+  "Juno",
+  "Rook",
+  "Gravy"
+ ],
+ "rooms": [
+  "tower",
+  "barn",
+  "cellar",
+  "mill",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "mill",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Juno",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Gravy",
+   0,
+   "with",
+   "Sable"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Gravy",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Juno"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Finch",
+   1,
+   "with",
+   "Sable"
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Sable",
+   0,
+   "with",
+   "Gravy"
+  ]
+ ],
+ "order": [
+  "Juno",
+  "Gravy",
+  "Rook",
+  "Finch",
+  "Sable"
+ ],
+ "mole": "Rook",
+ "trick": null,
+ "clashes": {
+  "Sable": 0,
+  "Finch": 0,
+  "Juno": 0,
+  "Rook": 0,
+  "Gravy": 0
+ }
+}

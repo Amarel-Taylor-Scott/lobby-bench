@@ -1,0 +1,29 @@
+{
+ "brain": "opus",
+ "case": "005",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A5",
+   "b": "A7",
+   "about": "A says they ate nothing that evening, but later says they had a greasy pizza that evening"
+  },
+  {
+   "a": "A7",
+   "b": "B5",
+   "about": "A says they had pizza that evening, B says they had nothing to eat"
+  },
+  {
+   "a": "B6",
+   "b": "C2",
+   "about": "Colour of the van in the yard: light, whitish versus red"
+  },
+  {
+   "a": "B9",
+   "b": "C9",
+   "about": "Number of boxes in the store room: nine versus half a dozen"
+  }
+ ]
+}

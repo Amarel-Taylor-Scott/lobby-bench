@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "4-002",
+ "level": 4,
+ "right": true,
+ "said": "Bento",
+ "mole": "Bento",
+ "because": "Bento claims he was at the cellar with Sable at the beginning, but Sable says he was alone, and Sable cannot be the mole because a truthful Bento would place Sable at the cellar rather than alone at the bridge.",
+ "seconds": 17.2,
+ "tokens": 840
+}

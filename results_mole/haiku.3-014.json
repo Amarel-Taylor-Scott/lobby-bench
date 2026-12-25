@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-014",
+ "level": 3,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "If Pickle's end-of-round claim of being at the bridge with Rook were true, Rook's claim of being alone would be false, making Rook the liar, but Rook cannot be the mole since the mole was alone at the barn, so Pickle must be the one lying about the end.",
+ "seconds": 15.8,
+ "tokens": 2936
+}

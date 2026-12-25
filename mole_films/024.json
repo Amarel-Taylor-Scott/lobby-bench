@@ -1,0 +1,191 @@
+{
+ "id": "024",
+ "players": {
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "finch"
+   ],
+   "say": "Uh, me? I was at the cellar, and I saw Finch there! Is that good? Do I get points for that?"
+  },
+  {
+   "i": 1,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "juno"
+   ],
+   "say": "Haha, points! Buddy, I love you. I was at the mill, big as life, and I saw Juno there!"
+  },
+  {
+   "i": 2,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar"
+   ],
+   "say": "Cellar. Just me. Very quiet. Lovely."
+  },
+  {
+   "i": 3,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Waffles there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "waffles"
+   ],
+   "say": "Wait, what, no, I was, okay, I was at the cellar, and I saw, I saw Waffles there, hi Waffles!"
+  },
+  {
+   "i": 4,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "tank"
+   ],
+   "say": "Okay, people, focus, eyes on me. I was at the mill, I saw Tank there, loudly. Extremely loudly."
+  }
+ ],
+ "case": {
+  "id": "0-024",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Waffles",
+   "Tank",
+   "Juno",
+   "Finch",
+   "Dot"
+  ],
+  "rooms": [
+   "cellar",
+   "mill",
+   "bridge",
+   "chapel"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "bridge",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Waffles",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Waffles",
+    0,
+    "with",
+    "Finch"
+   ],
+   [
+    "Tank",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Tank",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Dot",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Finch",
+    0,
+    "with",
+    "Waffles"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Tank"
+   ]
+  ],
+  "order": [
+   "Waffles",
+   "Tank",
+   "Dot",
+   "Finch",
+   "Juno"
+  ],
+  "mole": "Dot",
+  "reason": {
+   "kind": "alone",
+   "claimed": "cellar",
+   "witness": "Waffles",
+   "other": "Finch",
+   "say": "Dot says nobody else was at the cellar. But Waffles and Finch were there together."
+  },
+  "trick": "Dot",
+  "clashes": {
+   "Waffles": 1,
+   "Tank": 0,
+   "Juno": 0,
+   "Finch": 1,
+   "Dot": 2
+  }
+ }
+}

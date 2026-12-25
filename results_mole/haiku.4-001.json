@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "4-001",
+ "level": 4,
+ "right": true,
+ "said": "Sable",
+ "mole": "Sable",
+ "because": "Sable says she was at the well with Juno after the first bell, but Juno (truthful, since Juno can't be the mole) says she was at the well alone, so Sable is the one lying about that moment.",
+ "seconds": 16.7,
+ "tokens": 2685
+}

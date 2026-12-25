@@ -1,0 +1,216 @@
+{
+ "id": "4-006",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Rook",
+  "Moss",
+  "Gravy",
+  "Juno",
+  "Iris",
+  "Bento",
+  "Dot",
+  "Sable",
+  "Waffles",
+  "Tank",
+  "Pickle"
+ ],
+ "rooms": [
+  "chapel",
+  "cellar",
+  "well",
+  "bridge",
+  "barn",
+  "tower"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "cellar",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Juno",
+   0,
+   "with",
+   "Sable"
+  ],
+  [
+   "Juno",
+   3,
+   "at",
+   "barn"
+  ],
+  [
+   "Juno",
+   3,
+   "with",
+   "Iris"
+  ],
+  [
+   "Tank",
+   0,
+   "with",
+   "Dot"
+  ],
+  [
+   "Tank",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Pickle",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Pickle",
+   2,
+   "at",
+   "well"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Rook"
+  ],
+  [
+   "Pickle",
+   3,
+   "with",
+   "Tank"
+  ],
+  [
+   "Iris",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Rook",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Dot",
+   2,
+   "with",
+   "Iris"
+  ],
+  [
+   "Dot",
+   3,
+   "at",
+   "well"
+  ],
+  [
+   "Dot",
+   3,
+   "with",
+   "Bento"
+  ],
+  [
+   "Moss",
+   1,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Iris"
+  ],
+  [
+   "Moss",
+   3,
+   "at",
+   "chapel"
+  ],
+  [
+   "Waffles",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Waffles",
+   2,
+   "with",
+   "Sable"
+  ]
+ ],
+ "order": [
+  "Juno",
+  "Tank",
+  "Pickle",
+  "Iris",
+  "Rook",
+  "Gravy",
+  "Dot",
+  "Bento",
+  "Moss",
+  "Sable",
+  "Waffles"
+ ],
+ "mole": "Pickle",
+ "trick": null,
+ "clashes": {
+  "Rook": 0,
+  "Moss": 0,
+  "Gravy": 0,
+  "Juno": 0,
+  "Iris": 0,
+  "Bento": 0,
+  "Dot": 0,
+  "Sable": 0,
+  "Waffles": 0,
+  "Tank": 0,
+  "Pickle": 0
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "session",
+ "lobby": "018",
+ "seconds": 7.2,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "tower",
+   "truth": "tower"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Pickle",
+   "truth": "Pickle"
+  },
+  "code": {
+   "right": true,
+   "said": "five two six seven",
+   "truth": "five two six seven"
+  },
+  "truth": {
+   "right": true,
+   "said": "Juno",
+   "truth": "Juno"
+  },
+  "claim": {
+   "right": true,
+   "said": "Dot",
+   "truth": "Dot"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "items": {
+   "right": true,
+   "said": "Rook",
+   "truth": "Rook"
+  },
+  "count": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "order": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  }
+ }
+}

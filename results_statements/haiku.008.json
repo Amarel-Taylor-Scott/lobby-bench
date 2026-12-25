@@ -1,0 +1,39 @@
+{
+ "brain": "haiku",
+ "case": "008",
+ "real": 5,
+ "found": 5,
+ "false": 0,
+ "said": [
+  {
+   "a": "A4",
+   "b": "C8",
+   "about": "Time the store room was opened: ten past eight (A4) versus quarter to eleven (C8)."
+  },
+  {
+   "a": "A9",
+   "b": "C2",
+   "about": "Where the key was kept: on the hook by the door (A9) versus in the drawer (C2)."
+  },
+  {
+   "a": "B4",
+   "b": "C2",
+   "about": "Where the key was kept: on the hook by the door (B4) versus in the drawer (C2)."
+  },
+  {
+   "a": "A6",
+   "b": "B1",
+   "about": "Which door was used: the side door (A6) versus the back door (B1)."
+  },
+  {
+   "a": "A5",
+   "b": "C6",
+   "about": "Colour of the van: red (A5) versus white (C6)."
+  },
+  {
+   "a": "A8",
+   "b": "A11",
+   "about": "Whether they ate that evening: they had nothing (A8) versus they had pizza (A11), within Interview A."
+  }
+ ]
+}

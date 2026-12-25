@@ -1,0 +1,203 @@
+{
+ "id": "3-000",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Moss",
+  "Rook",
+  "Finch",
+  "Juno",
+  "Dot",
+  "Gravy",
+  "Iris",
+  "Tank",
+  "Pickle"
+ ],
+ "rooms": [
+  "well",
+  "mill",
+  "orchard",
+  "cellar",
+  "tower",
+  "barn"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "tower",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Juno",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Juno",
+   2,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Tank",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Tank",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Tank",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Tank",
+   2,
+   "at",
+   "well"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Moss",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Tank"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Finch",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Iris",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Iris",
+   1,
+   "with",
+   "Tank"
+  ],
+  [
+   "Iris",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Dot",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Rook"
+  ]
+ ],
+ "order": [
+  "Juno",
+  "Tank",
+  "Gravy",
+  "Moss",
+  "Rook",
+  "Finch",
+  "Iris",
+  "Dot",
+  "Pickle"
+ ],
+ "mole": "Finch",
+ "trick": null,
+ "clashes": {
+  "Moss": 0,
+  "Rook": 0,
+  "Finch": 1,
+  "Juno": 0,
+  "Dot": 0,
+  "Gravy": 0,
+  "Iris": 0,
+  "Tank": 1,
+  "Pickle": 0
+ }
+}

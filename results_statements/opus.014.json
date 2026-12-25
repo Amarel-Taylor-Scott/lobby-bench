@@ -1,0 +1,39 @@
+{
+ "brain": "opus",
+ "case": "014",
+ "real": 5,
+ "found": 5,
+ "false": 0,
+ "said": [
+  {
+   "a": "A4",
+   "b": "B5",
+   "about": "When the store room was opened: about 9:30 vs. ten past eight"
+  },
+  {
+   "a": "A6",
+   "b": "B3",
+   "about": "Weather: dry vs. snow coming down"
+  },
+  {
+   "a": "A6",
+   "b": "C1",
+   "about": "Weather: dry vs. snow coming down"
+  },
+  {
+   "a": "A8",
+   "b": "A12",
+   "about": "Where the dog was: at the animal doctor vs. outside"
+  },
+  {
+   "a": "A9",
+   "b": "B8",
+   "about": "Number of boxes in the store room: four vs. six"
+  },
+  {
+   "a": "B6",
+   "b": "C7",
+   "about": "Which door they used: the side door vs. the back door"
+  }
+ ]
+}

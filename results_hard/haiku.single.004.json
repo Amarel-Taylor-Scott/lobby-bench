@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "single",
+ "lobby": "004",
+ "seconds": 19.7,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "well",
+   "truth": "well"
+  },
+  "code": {
+   "right": true,
+   "said": "five nine six two",
+   "truth": "five nine six two"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Iris",
+   "truth": "Iris"
+  },
+  "belief place": {
+   "right": true,
+   "said": "orchard",
+   "truth": "orchard"
+  },
+  "belief code": {
+   "right": true,
+   "said": "three five four one",
+   "truth": "three five four one"
+  },
+  "heard": {
+   "right": true,
+   "said": "6",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Waffles, Finch",
+   "truth": "Finch Waffles"
+  },
+  "changes": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "bridge",
+   "truth": "bridge"
+  }
+ }
+}

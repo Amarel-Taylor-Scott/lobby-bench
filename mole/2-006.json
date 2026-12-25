@@ -1,0 +1,142 @@
+{
+ "id": "2-006",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Pickle",
+  "Dot",
+  "Sable",
+  "Rook",
+  "Bento",
+  "Gravy",
+  "Iris"
+ ],
+ "rooms": [
+  "bridge",
+  "mill",
+  "barn",
+  "well",
+  "chapel"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Pickle",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Pickle",
+   0,
+   "with",
+   "Dot"
+  ],
+  [
+   "Pickle",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Iris",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Sable",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Sable",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Sable",
+   2,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Bento",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Iris"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Pickle"
+  ]
+ ],
+ "order": [
+  "Pickle",
+  "Iris",
+  "Sable",
+  "Dot",
+  "Bento",
+  "Rook",
+  "Gravy"
+ ],
+ "mole": "Sable",
+ "trick": null,
+ "clashes": {
+  "Pickle": 0,
+  "Dot": 0,
+  "Sable": 0,
+  "Rook": 0,
+  "Bento": 0,
+  "Gravy": 0,
+  "Iris": 0
+ }
+}

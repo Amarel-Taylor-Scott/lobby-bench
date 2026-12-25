@@ -1,0 +1,526 @@
+{
+ "id": "017",
+ "events": [
+  {
+   "i": 0,
+   "id": "A1",
+   "who": "A",
+   "at": 20,
+   "kind": "van",
+   "meaning": "the colour of the van in the yard: \"red\"",
+   "must": [
+    "red"
+   ],
+   "not_": [
+    "white",
+    "a light, whitish",
+    "blue",
+    "a dark blue"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "Oh, the van? Well, it was \"red\", I'm fairly sure of that, you couldn't really miss it out there."
+  },
+  {
+   "i": 1,
+   "id": "A2",
+   "who": "A",
+   "at": 40,
+   "kind": "weather",
+   "meaning": "the weather: \"snowing\"",
+   "must": [
+    "snowing"
+   ],
+   "not_": [
+    "raining",
+    "pouring",
+    "dry",
+    "not a drop of rain"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "Um, the weather, let me think. It was \"snowing\", yes, I remember looking out and seeing it."
+  },
+  {
+   "i": 2,
+   "id": "A3",
+   "who": "A",
+   "at": 78,
+   "kind": "light",
+   "meaning": "the light in the corridor: \"was on\"",
+   "must": [
+    "was on"
+   ],
+   "not_": [
+    "was off",
+    "was not burning",
+    "flickered",
+    "was flickering"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "The corridor light? Oh, it \"was on\", I'm pretty sure, because I didn't have to feel about for anything."
+  },
+  {
+   "i": 3,
+   "id": "A4",
+   "who": "A",
+   "at": 95,
+   "kind": "lunch",
+   "meaning": "what they had to eat that evening: \"soup\"",
+   "must": [
+    "soup"
+   ],
+   "not_": [
+    "pizza",
+    "two pizzas",
+    "nothing",
+    "not a bite"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "We had \"soup\", just a simple bite, you know, but it was warm and I was glad of it."
+  },
+  {
+   "i": 4,
+   "id": "A5",
+   "who": "A",
+   "at": 116,
+   "kind": "opener",
+   "meaning": "who opened the store room: \"Marta\"",
+   "must": [
+    "Marta"
+   ],
+   "not_": [
+    "Oskar",
+    "Oskar from the workshop",
+    "Selma",
+    "Selma from accounting"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "That was \"Marta\", as far as I know. Yes, she's the one who opened up the store room."
+  },
+  {
+   "i": 5,
+   "id": "A6",
+   "who": "A",
+   "at": 135,
+   "kind": "time",
+   "meaning": "when the store room was opened: \"ten past eight\"",
+   "must": [
+    "ten past eight"
+   ],
+   "not_": [
+    "half past nine",
+    "about nine thirty",
+    "quarter to eleven",
+    "not quite eleven"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Well, I did glance at the clock, and it was \"ten past eight\" when the store room was opened."
+  },
+  {
+   "i": 6,
+   "id": "A7",
+   "who": "A",
+   "at": 206,
+   "kind": "door",
+   "meaning": "which door was used: \"main entrance\"",
+   "must": [
+    "main entrance"
+   ],
+   "not_": [
+    "back door",
+    "door at the back",
+    "side door",
+    "little door at the side"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "Oh, it was the \"main entrance\" that got used, I'm fairly certain, that's the one I mean."
+  },
+  {
+   "i": 7,
+   "id": "A8",
+   "who": "A",
+   "at": 209,
+   "kind": "phone",
+   "meaning": "who was on the phone at that time: \"Paula from the front desk\"",
+   "must": [
+    "Paula from the front desk"
+   ],
+   "not_": [
+    "Henrik",
+    "Henrik, the driver",
+    "Bruno",
+    "old Bruno"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "On the phone? That would've been \"Paula from the front desk\", I could hear her chatting away."
+  },
+  {
+   "i": 8,
+   "id": "A9",
+   "who": "A",
+   "at": 228,
+   "kind": "alarm",
+   "meaning": "the alarm: \"went off once\"",
+   "must": [
+    "went off once"
+   ],
+   "not_": [
+    "never went off",
+    "stayed silent",
+    "went off twice",
+    "rang two times"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "The alarm, yes. It \"went off once\", and I nearly jumped out of my skin, I can tell you."
+  },
+  {
+   "i": 9,
+   "id": "A10",
+   "who": "A",
+   "at": 308,
+   "kind": "dog",
+   "meaning": "where the dog was: \"lying under the desk\"",
+   "must": [
+    "lying under the desk"
+   ],
+   "not_": [
+    "outside",
+    "out in the yard",
+    "at the vet",
+    "at the animal doctor"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Bless him, the dog was \"lying under the desk\" the whole time I saw him, good as gold."
+  },
+  {
+   "i": 10,
+   "id": "A11",
+   "who": "A",
+   "at": 280,
+   "kind": "key",
+   "meaning": "where the key was before: \"on the hook\"",
+   "must": [
+    "on the hook"
+   ],
+   "not_": [
+    "in the drawer",
+    "in the desk drawer",
+    "in the van",
+    "in the glove box of the van"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "The key? It was \"on the hook\" before, you know, where it usually hangs, or so I remember."
+  },
+  {
+   "i": 11,
+   "id": "B1",
+   "who": "B",
+   "at": 20,
+   "kind": "lunch",
+   "meaning": "what they had to eat that evening: \"soup\"",
+   "must": [
+    "soup"
+   ],
+   "not_": [
+    "pizza",
+    "two pizzas",
+    "nothing",
+    "not a bite"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Food? We had \"soup\". That's what there was, and I ate it."
+  },
+  {
+   "i": 12,
+   "id": "B2",
+   "who": "B",
+   "at": 48,
+   "kind": "dog",
+   "meaning": "where the dog was: \"lying under the desk\"",
+   "must": [
+    "lying under the desk"
+   ],
+   "not_": [
+    "outside",
+    "out in the yard",
+    "at the vet",
+    "at the animal doctor"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "Dog was \"lying under the desk\". Didn't bother me, I didn't bother him."
+  },
+  {
+   "i": 13,
+   "id": "B3",
+   "who": "B",
+   "at": 78,
+   "kind": "van",
+   "meaning": "the colour of the van in the yard: \"a bright red\"",
+   "must": [
+    "a bright red"
+   ],
+   "not_": [
+    "white",
+    "a light, whitish",
+    "blue",
+    "a dark blue"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "The van in the yard? Red. \"a bright red\", if you want it exact."
+  },
+  {
+   "i": 14,
+   "id": "B4",
+   "who": "B",
+   "at": 116,
+   "kind": "phone",
+   "meaning": "who was on the phone at that time: \"Paula\"",
+   "must": [
+    "Paula"
+   ],
+   "not_": [
+    "Henrik",
+    "Henrik, the driver",
+    "Bruno",
+    "old Bruno"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "On the phone then? \"Paula\". I heard her voice, that's all I've got."
+  },
+  {
+   "i": 15,
+   "id": "B5",
+   "who": "B",
+   "at": 148,
+   "kind": "door",
+   "meaning": "which door was used: \"front door\"",
+   "must": [
+    "front door"
+   ],
+   "not_": [
+    "back door",
+    "door at the back",
+    "side door",
+    "little door at the side"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "It was the \"front door\". That's the one that got used, all right?"
+  },
+  {
+   "i": 16,
+   "id": "B6",
+   "who": "B",
+   "at": 140,
+   "kind": "boxes",
+   "meaning": "how many boxes stood in the store room: \"six\"",
+   "must": [
+    "six"
+   ],
+   "not_": [
+    "four",
+    "four of them",
+    "nine",
+    "nine of them"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "Boxes in the store room, standing there? I made it \"six\". I can count."
+  },
+  {
+   "i": 17,
+   "id": "C1",
+   "who": "C",
+   "at": 20,
+   "kind": "alarm",
+   "meaning": "the alarm: \"rang one time\"",
+   "must": [
+    "rang one time"
+   ],
+   "not_": [
+    "never went off",
+    "stayed silent",
+    "went off twice",
+    "rang two times"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "With regard to the alarm, I can state that it \"rang one time\", to the best of my recollection."
+  },
+  {
+   "i": 18,
+   "id": "C2",
+   "who": "C",
+   "at": 38,
+   "kind": "door",
+   "meaning": "which door was used: \"main entrance\"",
+   "must": [
+    "main entrance"
+   ],
+   "not_": [
+    "back door",
+    "door at the back",
+    "side door",
+    "little door at the side"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "The door that was used, if I am to be precise, was the \"main entrance\" of the building."
+  },
+  {
+   "i": 19,
+   "id": "C3",
+   "who": "C",
+   "at": 80,
+   "kind": "phone",
+   "meaning": "who was on the phone at that time: \"Paula\"",
+   "must": [
+    "Paula"
+   ],
+   "not_": [
+    "Henrik",
+    "Henrik, the driver",
+    "Bruno",
+    "old Bruno"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "The person on the telephone at that particular time was \"Paula\", as I recall it quite clearly."
+  },
+  {
+   "i": 20,
+   "id": "C4",
+   "who": "C",
+   "at": 98,
+   "kind": "boxes",
+   "meaning": "how many boxes stood in the store room: \"six\"",
+   "must": [
+    "six"
+   ],
+   "not_": [
+    "four",
+    "four of them",
+    "nine",
+    "nine of them"
+   ],
+   "v": 1,
+   "sure": true,
+   "say": "As to the number of boxes standing in the store room, my answer would be \"six\"."
+  },
+  {
+   "i": 21,
+   "id": "C5",
+   "who": "C",
+   "at": 156,
+   "kind": "light",
+   "meaning": "the light in the corridor: \"was burning\"",
+   "must": [
+    "was burning"
+   ],
+   "not_": [
+    "was off",
+    "was not burning",
+    "flickered",
+    "was flickering"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "The light in the corridor \"was burning\", I can say that much with a reasonable degree of confidence."
+  },
+  {
+   "i": 22,
+   "id": "C6",
+   "who": "C",
+   "at": 165,
+   "kind": "lunch",
+   "meaning": "what they had to eat that evening: \"a pot of soup\"",
+   "must": [
+    "a pot of soup"
+   ],
+   "not_": [
+    "pizza",
+    "two pizzas",
+    "nothing",
+    "not a bite"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "For our meal that evening we had \"a pot of soup\", which I considered perfectly adequate."
+  },
+  {
+   "i": 23,
+   "id": "C7",
+   "who": "C",
+   "at": 188,
+   "kind": "time",
+   "meaning": "when the store room was opened: \"shortly after eight\"",
+   "must": [
+    "shortly after eight"
+   ],
+   "not_": [
+    "half past nine",
+    "about nine thirty",
+    "quarter to eleven",
+    "not quite eleven"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "I would place the opening of the store room at \"shortly after eight\", if that is sufficiently exact."
+  },
+  {
+   "i": 24,
+   "id": "C8",
+   "who": "C",
+   "at": 139,
+   "kind": "weather",
+   "meaning": "the weather: \"snow coming down\"",
+   "must": [
+    "snow coming down"
+   ],
+   "not_": [
+    "raining",
+    "pouring",
+    "dry",
+    "not a drop of rain"
+   ],
+   "v": 2,
+   "sure": true,
+   "say": "Concerning the weather, there was \"snow coming down\", which I observed for myself that evening."
+  },
+  {
+   "i": 25,
+   "id": "C9",
+   "who": "C",
+   "at": 276,
+   "kind": "opener",
+   "meaning": "who opened the store room: \"Marta\"",
+   "must": [
+    "Marta"
+   ],
+   "not_": [
+    "Oskar",
+    "Oskar from the workshop",
+    "Selma",
+    "Selma from accounting"
+   ],
+   "v": 0,
+   "sure": true,
+   "say": "It was \"Marta\" who opened the store room. I have no hesitation in giving you that name."
+  }
+ ],
+ "real": []
+}

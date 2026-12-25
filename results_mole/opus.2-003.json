@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-003",
+ "level": 2,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "Pickle's claim to be alone at the well at the beginning conflicts with Waffles being there with Tank, and Waffles cannot be the mole because truthful Finch was with him at that moment.",
+ "seconds": 11.6,
+ "tokens": 573
+}

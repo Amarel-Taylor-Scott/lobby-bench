@@ -1,0 +1,34 @@
+{
+ "brain": "haiku",
+ "case": "018",
+ "real": 5,
+ "found": 4,
+ "false": 0,
+ "said": [
+  {
+   "a": "A1",
+   "b": "B9",
+   "about": "Whether the alarm went off: A1 says it rang twice, while B9 says it never went off."
+  },
+  {
+   "a": "A7",
+   "b": "B5",
+   "about": "When the store room was opened: A7 says not quite eleven, while B5 says shortly after eight."
+  },
+  {
+   "a": "A9",
+   "b": "B4",
+   "about": "Who opened the store room: A9 says Marta, while B4 says Oskar."
+  },
+  {
+   "a": "A9",
+   "b": "C3",
+   "about": "Who opened the store room: A9 says Marta, while C3 says Oskar."
+  },
+  {
+   "a": "B3",
+   "b": "C1",
+   "about": "Whether the corridor light was on: B3 says it was burning, while C1 says it was off."
+  }
+ ]
+}

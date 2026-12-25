@@ -1,0 +1,178 @@
+{
+ "id": "2-009",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Bento",
+  "Sable",
+  "Iris",
+  "Finch",
+  "Juno",
+  "Rook",
+  "Dot"
+ ],
+ "rooms": [
+  "cellar",
+  "mill",
+  "well",
+  "bridge",
+  "tower"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Finch",
+   0,
+   "with",
+   "Sable"
+  ],
+  [
+   "Finch",
+   2,
+   "with",
+   "Iris"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Rook"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Bento",
+   2,
+   "at",
+   "cellar"
+  ],
+  [
+   "Bento",
+   2,
+   "with",
+   "Sable"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Sable",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Iris",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Iris",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Rook",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Rook",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Rook",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Rook",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Juno",
+   2,
+   "alone",
+   ""
+  ]
+ ],
+ "order": [
+  "Finch",
+  "Bento",
+  "Dot",
+  "Sable",
+  "Iris",
+  "Rook",
+  "Juno"
+ ],
+ "mole": "Rook",
+ "trick": null,
+ "clashes": {
+  "Bento": 0,
+  "Sable": 0,
+  "Iris": 0,
+  "Finch": 0,
+  "Juno": 0,
+  "Rook": 1,
+  "Dot": 1
+ }
+}

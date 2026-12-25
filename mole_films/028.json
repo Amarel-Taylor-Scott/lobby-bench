@@ -1,0 +1,189 @@
+{
+ "id": "028",
+ "players": {
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill"
+   ],
+   "say": "Me? At the mill, all alone, just me and my gorgeous shadow. We're very happy together, thanks for asking."
+  },
+  {
+   "i": 1,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "iris"
+   ],
+   "say": "Mmf, hang on, chewing. Uh, I was at the barn, and I saw Iris there. Crunchy evening."
+  },
+  {
+   "i": 2,
+   "who": "Rook",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn"
+   ],
+   "say": "Barn. I was at the barn, nobody else around, just me, focusing on winning, like always."
+  },
+  {
+   "i": 3,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Bento there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "bento"
+   ],
+   "say": "Uh, no. I was at the barn and I saw Bento there. Heard him chewing before I saw him, honestly."
+  },
+  {
+   "i": 4,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel"
+   ],
+   "say": "Yours truly was at the chapel, totally solo, glowing majestically. Honestly, the place has never looked so good."
+  }
+ ],
+ "case": {
+  "id": "0-028",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Rook",
+   "Bento",
+   "Gravy",
+   "Pickle",
+   "Iris"
+  ],
+  "rooms": [
+   "barn",
+   "chapel",
+   "mill",
+   "orchard"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "orchard",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Pickle",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Pickle",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Bento",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Rook",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Rook",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Bento"
+   ],
+   [
+    "Gravy",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Gravy",
+    0,
+    "alone",
+    ""
+   ]
+  ],
+  "order": [
+   "Pickle",
+   "Bento",
+   "Rook",
+   "Iris",
+   "Gravy"
+  ],
+  "mole": "Rook",
+  "reason": {
+   "kind": "alone",
+   "claimed": "barn",
+   "witness": "Bento",
+   "other": "Iris",
+   "say": "Rook says nobody else was at the barn. But Bento and Iris were there together."
+  },
+  "trick": "Rook",
+  "clashes": {
+   "Rook": 2,
+   "Bento": 1,
+   "Gravy": 0,
+   "Pickle": 0,
+   "Iris": 1
+  }
+ }
+}

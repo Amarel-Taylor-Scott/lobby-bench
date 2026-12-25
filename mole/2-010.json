@@ -1,0 +1,142 @@
+{
+ "id": "2-010",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Moss",
+  "Gravy",
+  "Waffles",
+  "Finch",
+  "Pickle",
+  "Juno",
+  "Dot"
+ ],
+ "rooms": [
+  "bridge",
+  "tower",
+  "orchard",
+  "chapel",
+  "cellar"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "cellar",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Waffles",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Waffles",
+   2,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Juno",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Gravy",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Dot"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Finch",
+   1,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Finch",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Finch",
+   2,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Dot",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "orchard"
+  ]
+ ],
+ "order": [
+  "Waffles",
+  "Juno",
+  "Pickle",
+  "Gravy",
+  "Moss",
+  "Finch",
+  "Dot"
+ ],
+ "mole": "Finch",
+ "trick": null,
+ "clashes": {
+  "Moss": 0,
+  "Gravy": 1,
+  "Waffles": 0,
+  "Finch": 1,
+  "Pickle": 0,
+  "Juno": 0,
+  "Dot": 0
+ }
+}

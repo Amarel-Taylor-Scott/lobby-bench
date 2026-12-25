@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-012",
+ "level": 3,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook says Finch was with him at the bridge at the end, but Finch says he was alone there, and since the mole was alone at the barn at the end, Rook's end claim must be the lie while Finch's account stays consistent.",
+ "seconds": 16.9,
+ "tokens": 1539
+}

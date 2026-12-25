@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-004",
+ "level": 1,
+ "right": true,
+ "said": "Bento",
+ "mole": "Bento",
+ "because": "Only Bento's end-of-round claim (being in the cellar with Gravy) can be false without contradicting a truthful player's claim, whereas each other player's end claim would conflict with a truthful statement from someone else if that player were alone at the well.",
+ "seconds": 20.4,
+ "tokens": 3194
+}

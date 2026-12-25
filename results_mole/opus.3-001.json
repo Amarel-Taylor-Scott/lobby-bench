@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-001",
+ "level": 3,
+ "right": true,
+ "said": "Juno",
+ "mole": "Juno",
+ "because": "Juno's claim to have been at the well with Iris at the beginning contradicts Iris's claim to have been alone, and Iris can't be the mole because a truthful Juno would place her at the well instead of alone at the chapel.",
+ "seconds": 10.1,
+ "tokens": 573
+}

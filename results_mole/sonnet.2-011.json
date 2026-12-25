@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "2-011",
+ "level": 2,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Either Juno or Rook must be lying about the tower, and Pickle's truthful account that Juno was with them at the end means Juno wasn't alone at the barn.",
+ "seconds": 20.9,
+ "tokens": 715
+}

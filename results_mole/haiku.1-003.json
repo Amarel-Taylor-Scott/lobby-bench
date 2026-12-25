@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-003",
+ "level": 1,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Every other player's end-of-round statement would be contradicted by Rook being alone at the barn, but Rook's false end claim (at the well with Gravy) is the only lie needed to fit the mole's allowed lying.",
+ "seconds": 18.1,
+ "tokens": 2444
+}

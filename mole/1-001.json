@@ -1,0 +1,105 @@
+{
+ "id": "1-001",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Gravy",
+  "Finch",
+  "Waffles",
+  "Sable",
+  "Pickle"
+ ],
+ "rooms": [
+  "well",
+  "tower",
+  "cellar",
+  "bridge",
+  "mill"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "bridge",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Pickle",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Sable",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Gravy",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "cellar"
+  ]
+ ],
+ "order": [
+  "Pickle",
+  "Finch",
+  "Sable",
+  "Gravy",
+  "Waffles"
+ ],
+ "mole": "Gravy",
+ "trick": "Gravy",
+ "clashes": {
+  "Gravy": 2,
+  "Finch": 0,
+  "Waffles": 1,
+  "Sable": 0,
+  "Pickle": 1
+ }
+}

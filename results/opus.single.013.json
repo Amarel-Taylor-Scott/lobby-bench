@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "013",
+ "seconds": 11.4,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "barn",
+   "truth": "barn"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Tank",
+   "truth": "Tank"
+  },
+  "code": {
+   "right": true,
+   "said": "four two nine eight",
+   "truth": "four two nine eight"
+  },
+  "truth": {
+   "right": true,
+   "said": "Juno",
+   "truth": "Juno"
+  },
+  "claim": {
+   "right": true,
+   "said": "Tank",
+   "truth": "Tank"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "items": {
+   "right": true,
+   "said": "Gravy",
+   "truth": "Gravy"
+  },
+  "count": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "order": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  }
+ }
+}

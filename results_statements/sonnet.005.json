@@ -1,0 +1,24 @@
+{
+ "brain": "sonnet",
+ "case": "005",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A5",
+   "b": "A7",
+   "about": "Food that evening: the speaker says they ate nothing, not a crumb, but later describes a greasy pizza they had that evening."
+  },
+  {
+   "a": "B6",
+   "b": "C2",
+   "about": "Colour of the van in the yard: light, whitish versus red."
+  },
+  {
+   "a": "B9",
+   "b": "C9",
+   "about": "Number of boxes in the store room: nine, counted, versus half a dozen."
+  }
+ ]
+}

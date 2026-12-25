@@ -1,0 +1,190 @@
+{
+ "id": "008",
+ "players": {
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard"
+   ],
+   "say": "Orchard. Just me and the quiet, which, uh, suited me fine."
+  },
+  {
+   "i": 1,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill"
+   ],
+   "say": "I was, I was at the mill, okay, totally alone, just me, super alone."
+  },
+  {
+   "i": 2,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Moss there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "moss"
+   ],
+   "say": "Wait, really? Mill for me, and I saw Moss there. Clearly. With my own eyes."
+  },
+  {
+   "i": 3,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "iris"
+   ],
+   "say": "Mmf, hang on, chewing. Yeah, mill, saw Iris there, she looked very serious, mm."
+  },
+  {
+   "i": 4,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Bento there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "bento"
+   ],
+   "say": "Mill. Saw Bento. Heard him chewing. Yawn."
+  }
+ ],
+ "case": {
+  "id": "0-008",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Bento",
+   "Dot",
+   "Finch",
+   "Moss",
+   "Iris"
+  ],
+  "rooms": [
+   "mill",
+   "bridge",
+   "orchard",
+   "barn"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "barn",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Dot",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Dot",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Finch",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Moss"
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Bento",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Moss",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Moss",
+    0,
+    "with",
+    "Bento"
+   ]
+  ],
+  "order": [
+   "Dot",
+   "Finch",
+   "Iris",
+   "Bento",
+   "Moss"
+  ],
+  "mole": "Finch",
+  "reason": {
+   "kind": "alone",
+   "claimed": "mill",
+   "witness": "Bento",
+   "other": "Iris",
+   "say": "Finch says nobody else was at the mill. But Bento and Iris were there together."
+  },
+  "trick": "Finch",
+  "clashes": {
+   "Bento": 1,
+   "Dot": 0,
+   "Finch": 3,
+   "Moss": 1,
+   "Iris": 1
+  }
+ }
+}

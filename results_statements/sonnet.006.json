@@ -1,0 +1,29 @@
+{
+ "brain": "sonnet",
+ "case": "006",
+ "real": 4,
+ "found": 4,
+ "false": 0,
+ "said": [
+  {
+   "a": "A8",
+   "b": "B6",
+   "about": "Number of boxes in the store room: half a dozen versus four (C9 also says four)"
+  },
+  {
+   "a": "A10",
+   "b": "B3",
+   "about": "Which door was used: the side door versus the front door"
+  },
+  {
+   "a": "B4",
+   "b": "C2",
+   "about": "Colour of the van in the yard: light, whitish versus blue"
+  },
+  {
+   "a": "C4",
+   "b": "C10",
+   "about": "Weather that evening: snow versus rain (this assumes both refer to the same time, since it could have changed during the evening)"
+  }
+ ]
+}

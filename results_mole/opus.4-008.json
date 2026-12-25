@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "4-008",
+ "level": 4,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook claims he was alone at the barn after the second bell, but Juno and Iris both say they were at the barn then, and since only one player can lie, it must be Rook.",
+ "seconds": 8.4,
+ "tokens": 582
+}

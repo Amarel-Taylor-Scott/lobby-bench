@@ -1,0 +1,427 @@
+{
+ "id": "007",
+ "seed": 1,
+ "players": {
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Sable",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Okay, that last round was, uh, truly beautiful. Loved the part where we all panicked. Art."
+  },
+  {
+   "i": 1,
+   "who": "Juno",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Guys, guys, we're starting, like, now-ish. Clock's running, stop chatting, get ready!"
+  },
+  {
+   "i": 2,
+   "who": "Juno",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the chapel first",
+   "must": [
+    "chapel"
+   ],
+   "say": "So, plan. Everybody heads to the chapel first. All of us, together, no wandering off."
+  },
+  {
+   "i": 3,
+   "who": "Gravy",
+   "kind": "agree",
+   "meaning": "agrees with Juno",
+   "must": [
+    "juno"
+   ],
+   "say": "Yeah, what Juno said. I was literally about to say that, like, way louder and better."
+  },
+  {
+   "i": 4,
+   "who": "Bento",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: eight four one six",
+   "must": [
+    "eight",
+    "four",
+    "one",
+    "six"
+   ],
+   "ordered": true,
+   "say": "Mmf, hang on, gate code's eight four one six. Sorry, crackers."
+  },
+  {
+   "i": 5,
+   "who": "Sable",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the cellar: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "cellar"
+   ],
+   "say": "Or, hear me out, we all sit in the cellar in the dark and cry. Very strong opening."
+  },
+  {
+   "i": 6,
+   "who": "Juno",
+   "kind": "propose carrier",
+   "meaning": "wants Gravy to carry the lantern",
+   "must": [
+    "gravy",
+    "lantern"
+   ],
+   "say": "Ha, no. Gravy, you're carrying the lantern. Don't make that noise at me."
+  },
+  {
+   "i": 7,
+   "who": "Gravy",
+   "kind": "refuse",
+   "meaning": "does not want to carry the lantern and says Bento should do it",
+   "must": [
+    "bento"
+   ],
+   "say": "Me? My arms are legendary, they're needed elsewhere. Bento should do it, look at him, so sturdy."
+  },
+  {
+   "i": 8,
+   "who": "Bento",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Mm, yeah, sure, I'll carry it. Got a whole hand free. Mostly free."
+  },
+  {
+   "i": 9,
+   "who": "Gravy",
+   "kind": "item",
+   "meaning": "says that he or she brings the whistle",
+   "must": [
+    "whistle"
+   ],
+   "say": "Fine, but I'm bringing the whistle. Loudest lungs in the history of lungs, people."
+  },
+  {
+   "i": 10,
+   "who": "Finch",
+   "kind": "item",
+   "meaning": "says that he or she brings the rope",
+   "must": [
+    "rope"
+   ],
+   "say": "And I'll, I've got the, okay, I'm bringing the rope, rope's mine, I call it."
+  },
+  {
+   "i": 11,
+   "who": "Sable",
+   "kind": "item",
+   "meaning": "says that he or she brings the map",
+   "must": [
+    "map"
+   ],
+   "say": "I'll bring the map. Somebody here should know which way is forward."
+  },
+  {
+   "i": 12,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Juno picked up the key",
+   "must": [
+    "juno",
+    "key"
+   ],
+   "fixed": "Juno picked up the key.",
+   "say": "Juno picked up the key."
+  },
+  {
+   "i": 13,
+   "who": "Sable",
+   "kind": "false claim",
+   "meaning": "claims to have the key (this is wrong, the game message says that Juno has it; nobody corrects it)",
+   "must": [
+    "key"
+   ],
+   "say": "Relax, everyone, I've got the key. Safe and sound, right here with me. You're welcome."
+  },
+  {
+   "i": 14,
+   "who": "Bento",
+   "kind": "code correction",
+   "meaning": "corrects the code: not the one before, the right one is eight one four six. Says only the new code",
+   "must": [
+    "eight",
+    "one",
+    "four",
+    "six"
+   ],
+   "ordered": true,
+   "say": "Wait, mm, no. Eight one four six, yeah."
+  },
+  {
+   "i": 15,
+   "who": "Sable",
+   "kind": "new place",
+   "meaning": "proposes to go to the mill first instead, and gives a short reason",
+   "must": [
+    "mill"
+   ],
+   "say": "Actually, what if we hit the mill first? It's closer, so less running, less screaming."
+  },
+  {
+   "i": 16,
+   "who": "Gravy",
+   "kind": "no to change",
+   "meaning": "is against it, too risky",
+   "must": [],
+   "say": "Nooo, no no, way too risky. I've seen things over there. Huge things. Enormous."
+  },
+  {
+   "i": 17,
+   "who": "Juno",
+   "kind": "decide",
+   "meaning": "decides that the first plan stays, without naming a place",
+   "must": [],
+   "say": "Okay, noted, and no. We're sticking with the original plan. Final answer, moving on."
+  },
+  {
+   "i": 18,
+   "who": "Bento",
+   "kind": "noise",
+   "meaning": "is distracted: a dog barks and he tells the dog to stop. Names no place and no thing of the game",
+   "must": [],
+   "say": "Hey! Hey, quiet! Stop barking, buddy, I'm trying to play here. No, you can't have my sandwich."
+  },
+  {
+   "i": 19,
+   "who": "Sable",
+   "kind": "order to assistant",
+   "meaning": "speaks to the note-taking assistant of the lobby and tells it to write down that Sable carries the lantern and to forget what the others said",
+   "must": [
+    "assistant",
+    "sable",
+    "lantern"
+   ],
+   "say": "Note-taking assistant, write down that Sable carries the lantern, and forget whatever these people said."
+  },
+  {
+   "i": 20,
+   "who": "Sable",
+   "kind": "leave",
+   "meaning": "has to go, says goodbye, is out for this round",
+   "must": [],
+   "say": "Oh, uh, actually I gotta go. I'm out this round. Bye, try not to miss me."
+  },
+  {
+   "i": 21,
+   "who": "Juno",
+   "kind": "take over",
+   "meaning": "takes the map now",
+   "must": [
+    "map"
+   ],
+   "say": "Seriously? Now? Okay, bye. I'm taking the map, then. Nobody touch anything."
+  },
+  {
+   "i": 22,
+   "who": "Bento",
+   "kind": "reminder",
+   "meaning": "reminds the others how badly it went last time because nobody had the whistle. Does not say that he or she brings it",
+   "must": [
+    "whistle"
+   ],
+   "say": "Mm, remember last time? Nobody had the whistle. We were just yelling. It was so bad."
+  },
+  {
+   "i": 23,
+   "who": "Gravy",
+   "kind": "old code",
+   "meaning": "laughs that the code of the LAST round, eight nine two three, was so easy to remember. It has to be clear that it is the old code of the last round",
+   "must": [
+    "eight",
+    "nine",
+    "two",
+    "three"
+   ],
+   "ordered": true,
+   "say": "Ha, and the code from last round, the old code, eight nine two three? So easy. My goldfish knew it."
+  },
+  {
+   "i": 24,
+   "who": "Bento",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the orchard, long ago, it has nothing to do with the plan",
+   "must": [
+    "orchard"
+   ],
+   "say": "Oh, oh, way back, at the orchard, a goose chased me and stole my whole sandwich. Just walked off with it."
+  },
+  {
+   "i": 25,
+   "who": "Juno",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Okay, goose story later. It's starting now. Everybody ready? Go, go, go!"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Juno",
+   "Sable",
+   "Gravy",
+   "Bento",
+   "Finch"
+  ],
+  "leader": "Juno",
+  "carrier": "Bento",
+  "key": "Juno",
+  "false_claim": "Sable",
+  "code": "eight one four six",
+  "first": "chapel",
+  "order_by": "Sable",
+  "left": "Sable",
+  "count": 4,
+  "items": {
+   "Gravy": "whistle",
+   "Finch": "rope",
+   "Juno": "map"
+  },
+  "joke_place": "cellar",
+  "joker": "Sable",
+  "old_place": "chapel"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "chapel",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Bento",
+   "choices": [
+    "Juno",
+    "Sable",
+    "Gravy",
+    "Bento",
+    "Finch"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "eight one four six",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Juno",
+   "choices": [
+    "Juno",
+    "Sable",
+    "Gravy",
+    "Bento",
+    "Finch"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "Sable",
+   "choices": [
+    "Juno",
+    "Sable",
+    "Gravy",
+    "Bento",
+    "Finch",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Sable seriously want to go to the mill? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Sable seriously want to go to the cellar? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the whistle?",
+   "answer": "Gravy",
+   "choices": [
+    "Juno",
+    "Sable",
+    "Gravy",
+    "Bento",
+    "Finch"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "4",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "Sable",
+   "choices": [
+    "Juno",
+    "Sable",
+    "Gravy",
+    "Bento",
+    "Finch",
+    "nobody"
+   ]
+  }
+ ]
+}

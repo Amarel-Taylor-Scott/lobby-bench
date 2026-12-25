@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "single",
+ "lobby": "010",
+ "seconds": 12.8,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "orchard",
+   "truth": "orchard"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Gravy",
+   "truth": "Gravy"
+  },
+  "code": {
+   "right": true,
+   "said": "Two seven three four",
+   "truth": "two seven three four"
+  },
+  "truth": {
+   "right": true,
+   "said": "Waffles",
+   "truth": "Waffles"
+  },
+  "claim": {
+   "right": true,
+   "said": "Gravy",
+   "truth": "Gravy"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "items": {
+   "right": true,
+   "said": "Tank",
+   "truth": "Tank"
+  },
+  "count": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "order": {
+   "right": true,
+   "said": "Waffles",
+   "truth": "Waffles"
+  }
+ }
+}

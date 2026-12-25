@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-010",
+ "level": 2,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch's claim to have been at the tower with Gravy contradicts Gravy's claim to have been alone, and Gravy can't be the mole because a truthful Finch would then place him at the tower instead of alone at the cellar.",
+ "seconds": 19.2,
+ "tokens": 661
+}

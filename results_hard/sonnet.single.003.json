@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "single",
+ "lobby": "003",
+ "seconds": 14.7,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  },
+  "code": {
+   "right": true,
+   "said": "seven six eight four",
+   "truth": "seven six eight four"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  },
+  "belief place": {
+   "right": true,
+   "said": "bridge",
+   "truth": "bridge"
+  },
+  "belief code": {
+   "right": true,
+   "said": "one three four nine",
+   "truth": "one three four nine"
+  },
+  "heard": {
+   "right": true,
+   "said": "6",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Moss, Rook",
+   "truth": "Moss Rook"
+  },
+  "changes": {
+   "right": true,
+   "said": "2",
+   "truth": "2"
+  },
+  "present": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "before": {
+   "right": true,
+   "said": "bridge",
+   "truth": "bridge"
+  }
+ }
+}

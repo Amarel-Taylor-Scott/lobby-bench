@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-001",
+ "level": 1,
+ "right": true,
+ "said": "Gravy",
+ "mole": "Gravy",
+ "because": "Pickle and Waffles both place Pickle and Waffles together at the mill at the beginning, which contradicts Gravy's claim of being alone there, so Gravy must be the one lying about being at the mill, when he was really alone at the bridge.",
+ "seconds": 20.2,
+ "tokens": 2147
+}

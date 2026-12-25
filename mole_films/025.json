@@ -1,0 +1,192 @@
+{
+ "id": "025",
+ "players": {
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Rook",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Dot there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "dot"
+   ],
+   "say": "Me? Orchard, obviously, winning. Saw Dot there, so, uh, write that down."
+  },
+  {
+   "i": 1,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Rook there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "rook"
+   ],
+   "say": "Um, yeah. I was at the orchard, and I saw Rook there. Being loud."
+  },
+  {
+   "i": 2,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Dot there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "dot"
+   ],
+   "say": "Okay, listen up, people! I was at the orchard, I saw Dot there, and yes, you're welcome for the organized report."
+  },
+  {
+   "i": 3,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel"
+   ],
+   "say": "Wait, is it my turn? Finally. I was at the chapel, and nobody else was there. Just me, being punctual."
+  },
+  {
+   "i": 4,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Rook there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "rook"
+   ],
+   "say": "Mm. Chapel. Saw Rook there. Yawn."
+  }
+ ],
+ "case": {
+  "id": "0-025",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Juno",
+   "Rook",
+   "Dot",
+   "Iris",
+   "Moss"
+  ],
+  "rooms": [
+   "mill",
+   "orchard",
+   "chapel",
+   "barn"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "barn",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Rook",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Rook",
+    0,
+    "with",
+    "Dot"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Dot",
+    0,
+    "with",
+    "Rook"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Dot"
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Iris",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Moss",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Moss",
+    0,
+    "with",
+    "Rook"
+   ]
+  ],
+  "order": [
+   "Rook",
+   "Dot",
+   "Juno",
+   "Iris",
+   "Moss"
+  ],
+  "mole": "Moss",
+  "reason": {
+   "kind": "with",
+   "who": "Rook",
+   "claimed": "chapel",
+   "really": "orchard",
+   "witness": "Dot",
+   "say": "Moss says Rook was at the chapel. But Dot saw Rook at the orchard."
+  },
+  "trick": "Moss",
+  "clashes": {
+   "Juno": 0,
+   "Rook": 1,
+   "Dot": 0,
+   "Iris": 1,
+   "Moss": 2
+  }
+ }
+}

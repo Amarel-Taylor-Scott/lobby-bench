@@ -1,0 +1,222 @@
+{
+ "id": "4-008",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Rook",
+  "Bento",
+  "Juno",
+  "Moss",
+  "Dot",
+  "Gravy",
+  "Waffles",
+  "Pickle",
+  "Iris",
+  "Sable",
+  "Tank"
+ ],
+ "rooms": [
+  "well",
+  "barn",
+  "orchard",
+  "mill",
+  "chapel",
+  "bridge"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Moss",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Juno",
+   1,
+   "with",
+   "Bento"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Bento",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Bento",
+   2,
+   "with",
+   "Sable"
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Sable",
+   2,
+   "with",
+   "Bento"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Dot",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Pickle",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Pickle",
+   3,
+   "at",
+   "bridge"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Rook",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Rook",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   0,
+   "with",
+   "Sable"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Tank"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Waffles",
+   3,
+   "with",
+   "Dot"
+  ],
+  [
+   "Iris",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Iris",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Iris",
+   3,
+   "with",
+   "Bento"
+  ]
+ ],
+ "order": [
+  "Moss",
+  "Juno",
+  "Bento",
+  "Sable",
+  "Dot",
+  "Pickle",
+  "Rook",
+  "Gravy",
+  "Waffles",
+  "Iris",
+  "Tank"
+ ],
+ "mole": "Rook",
+ "trick": "Rook",
+ "clashes": {
+  "Rook": 2,
+  "Bento": 0,
+  "Juno": 1,
+  "Moss": 0,
+  "Dot": 0,
+  "Gravy": 0,
+  "Waffles": 0,
+  "Pickle": 0,
+  "Iris": 1,
+  "Sable": 0,
+  "Tank": 0
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "3-006",
+ "level": 3,
+ "right": true,
+ "said": "Tank",
+ "mole": "Tank",
+ "because": "Tank's claim to have been with Rook at the end contradicts Rook's statement that he was alone, and Rook can't be the mole because Tank's account, if true, would mean Rook wasn't alone at the well.",
+ "seconds": 18.3,
+ "tokens": 890
+}

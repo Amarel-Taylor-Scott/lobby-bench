@@ -1,0 +1,417 @@
+{
+ "id": "005",
+ "seed": 1,
+ "players": {
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Rook",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Okay, no, that last round was garbage. Garbage! I'm still mad, I'm not even joking."
+  },
+  {
+   "i": 1,
+   "who": "Bento",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Mmf, can we just go? Like, now? It's about to start and my noodles are getting cold."
+  },
+  {
+   "i": 2,
+   "who": "Bento",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the mill first",
+   "must": [
+    "mill"
+   ],
+   "say": "So, uh, hear me out, we all hit the mill before anything else. Mm, these chips are good."
+  },
+  {
+   "i": 3,
+   "who": "Iris",
+   "kind": "agree",
+   "meaning": "agrees with Bento",
+   "must": [
+    "bento"
+   ],
+   "say": "Yeah, Bento's right. Swallow next time, but you're right. Let's do that."
+  },
+  {
+   "i": 4,
+   "who": "Finch",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: nine eight five two",
+   "must": [
+    "nine",
+    "eight",
+    "five",
+    "two"
+   ],
+   "ordered": true,
+   "say": "Gate code, gate code is, wait, I've got it, it's nine, eight, five, two."
+  },
+  {
+   "i": 5,
+   "who": "Rook",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the bridge: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "bridge"
+   ],
+   "say": "Oh sure, the bridge, lovely. Let's all stroll out there and wave so they can shove us off."
+  },
+  {
+   "i": 6,
+   "who": "Bento",
+   "kind": "propose carrier",
+   "meaning": "wants Rook to carry the lantern",
+   "must": [
+    "rook",
+    "lantern"
+   ],
+   "say": "Rook, buddy, you carry the lantern. You've got the, mm, the serious face for it."
+  },
+  {
+   "i": 7,
+   "who": "Rook",
+   "kind": "refuse",
+   "meaning": "does not want to carry the lantern and says Waffles should do it",
+   "must": [
+    "waffles"
+   ],
+   "say": "Nope, no way, I'm not lugging that. Give it to Waffles, fresh legs."
+  },
+  {
+   "i": 8,
+   "who": "Waffles",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Me? Okay, yes! Yes, I'll carry it. Do I hold it or, like, wear it?"
+  },
+  {
+   "i": 9,
+   "who": "Finch",
+   "kind": "item",
+   "meaning": "says that he or she brings the map",
+   "must": [
+    "map"
+   ],
+   "say": "I'll bring, I'm bringing, okay, the map's on me, I've got the map."
+  },
+  {
+   "i": 10,
+   "who": "Iris",
+   "kind": "item",
+   "meaning": "says that he or she brings the oil",
+   "must": [
+    "oil"
+   ],
+   "say": "I'll take the oil. And breathe between sentences over there, please."
+  },
+  {
+   "i": 11,
+   "who": "Rook",
+   "kind": "item",
+   "meaning": "says that he or she brings the mirror",
+   "must": [
+    "mirror"
+   ],
+   "say": "Fine, I'll bring the mirror. And I'm not dropping it, so don't even start."
+  },
+  {
+   "i": 12,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Finch picked up the key",
+   "must": [
+    "finch",
+    "key"
+   ],
+   "fixed": "Finch picked up the key.",
+   "say": "Finch picked up the key."
+  },
+  {
+   "i": 13,
+   "who": "Bento",
+   "kind": "false claim",
+   "meaning": "claims to have the key (this is wrong, the game message says that Finch has it; nobody corrects it)",
+   "must": [
+    "key"
+   ],
+   "say": "Relax, people, I've got the key. Totally got it. Right here with my sandwich."
+  },
+  {
+   "i": 14,
+   "who": "Waffles",
+   "kind": "code repeat",
+   "meaning": "asks whether the code is still right, without saying a digit",
+   "must": [],
+   "say": "Wait, sorry, is the gate code still good? It doesn't, like, change on us?"
+  },
+  {
+   "i": 15,
+   "who": "Finch",
+   "kind": "code confirm",
+   "meaning": "says that the code stays as it was, without saying a digit",
+   "must": [],
+   "say": "Yep, yeah, it stays, the code stays how it was, same as I said."
+  },
+  {
+   "i": 16,
+   "who": "Rook",
+   "kind": "new place",
+   "meaning": "proposes to go to the well first instead, and gives a short reason",
+   "must": [
+    "well"
+   ],
+   "say": "Hang on, what if we hit the well instead? It's closer, we'd beat them there."
+  },
+  {
+   "i": 17,
+   "who": "Waffles",
+   "kind": "no to change",
+   "meaning": "is against it, too risky",
+   "must": [],
+   "say": "Uh, I don't love that. Feels really risky. Like, really, really risky."
+  },
+  {
+   "i": 18,
+   "who": "Bento",
+   "kind": "decide",
+   "meaning": "decides that the first plan stays, without naming a place",
+   "must": [],
+   "say": "Mm, nah, we're sticking with the original plan. Final answer, mouth full and everything."
+  },
+  {
+   "i": 19,
+   "who": "Rook",
+   "kind": "noise",
+   "meaning": "is distracted: a dog barks and he tells the dog to stop. Names no place and no thing of the game",
+   "must": [],
+   "say": "Hey! Hey, stop it! Quit barking! Sorry, guys, my dog's losing his mind."
+  },
+  {
+   "i": 20,
+   "who": "Finch",
+   "kind": "leave",
+   "meaning": "has to go, says goodbye, is out for this round",
+   "must": [],
+   "say": "Guys, I gotta, I have to go, sorry, I'm out this round. Bye, good luck, bye!"
+  },
+  {
+   "i": 21,
+   "who": "Bento",
+   "kind": "take over",
+   "meaning": "takes the map now",
+   "must": [
+    "map"
+   ],
+   "say": "Okay, I'm grabbing the map, then. Got it. Slightly greasy now, but got it."
+  },
+  {
+   "i": 22,
+   "who": "Bento",
+   "kind": "old code",
+   "meaning": "laughs that the code of the LAST round, four six five eight, was so easy to remember. It has to be clear that it is the old code of the last round",
+   "must": [
+    "four",
+    "six",
+    "five",
+    "eight"
+   ],
+   "ordered": true,
+   "say": "Haha, remember the last round's code? Four, six, five, eight. So easy, my grandma could've kept that."
+  },
+  {
+   "i": 23,
+   "who": "Waffles",
+   "kind": "reminder",
+   "meaning": "reminds the others how badly it went last time because nobody had the mirror. Does not say that he or she brings it",
+   "must": [
+    "mirror"
+   ],
+   "say": "Um, remember how badly it went last time? Nobody had the mirror. That was rough, right?"
+  },
+  {
+   "i": 24,
+   "who": "Bento",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the chapel, long ago, it has nothing to do with the plan",
+   "must": [
+    "chapel"
+   ],
+   "say": "Ha, so ages ago at the chapel, a goose chased me in circles while I was holding a burrito."
+  },
+  {
+   "i": 25,
+   "who": "Bento",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Alright, it's starting, it's starting! Everybody ready? Chewing's done. Mostly. Go go go!"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Bento",
+   "Rook",
+   "Iris",
+   "Finch",
+   "Waffles"
+  ],
+  "leader": "Bento",
+  "carrier": "Waffles",
+  "key": "Finch",
+  "false_claim": "Bento",
+  "code": "nine eight five two",
+  "first": "mill",
+  "order_by": null,
+  "left": "Finch",
+  "count": 4,
+  "items": {
+   "Iris": "oil",
+   "Rook": "mirror",
+   "Bento": "map"
+  },
+  "joke_place": "bridge",
+  "joker": "Rook",
+  "old_place": "mill"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "mill",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Waffles",
+   "choices": [
+    "Bento",
+    "Rook",
+    "Iris",
+    "Finch",
+    "Waffles"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "nine eight five two",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Finch",
+   "choices": [
+    "Bento",
+    "Rook",
+    "Iris",
+    "Finch",
+    "Waffles"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "Bento",
+   "choices": [
+    "Bento",
+    "Rook",
+    "Iris",
+    "Finch",
+    "Waffles",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Rook seriously want to go to the bridge? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Rook seriously want to go to the well? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the mirror?",
+   "answer": "Rook",
+   "choices": [
+    "Bento",
+    "Rook",
+    "Iris",
+    "Finch",
+    "Waffles"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "4",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "nobody",
+   "choices": [
+    "Bento",
+    "Rook",
+    "Iris",
+    "Finch",
+    "Waffles",
+    "nobody"
+   ]
+  }
+ ]
+}

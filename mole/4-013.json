@@ -1,0 +1,216 @@
+{
+ "id": "4-013",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Sable",
+  "Waffles",
+  "Finch",
+  "Tank",
+  "Juno",
+  "Moss",
+  "Bento",
+  "Gravy",
+  "Pickle",
+  "Dot",
+  "Rook"
+ ],
+ "rooms": [
+  "tower",
+  "chapel",
+  "bridge",
+  "orchard",
+  "barn",
+  "cellar"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "bridge",
+  "moment": 3
+ },
+ "statements": [
+  [
+   "Moss",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Moss",
+   1,
+   "with",
+   "Tank"
+  ],
+  [
+   "Moss",
+   3,
+   "at",
+   "tower"
+  ],
+  [
+   "Tank",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Tank",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Tank",
+   3,
+   "at",
+   "orchard"
+  ],
+  [
+   "Tank",
+   3,
+   "alone",
+   ""
+  ],
+  [
+   "Finch",
+   3,
+   "with",
+   "Juno"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Sable",
+   3,
+   "at",
+   "orchard"
+  ],
+  [
+   "Dot",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Juno",
+   2,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Juno",
+   3,
+   "with",
+   "Sable"
+  ],
+  [
+   "Pickle",
+   0,
+   "with",
+   "Tank"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Rook"
+  ],
+  [
+   "Pickle",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Sable"
+  ],
+  [
+   "Pickle",
+   3,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Gravy",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Gravy",
+   3,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Sable"
+  ]
+ ],
+ "order": [
+  "Moss",
+  "Tank",
+  "Finch",
+  "Bento",
+  "Sable",
+  "Dot",
+  "Juno",
+  "Pickle",
+  "Gravy",
+  "Waffles",
+  "Rook"
+ ],
+ "mole": "Tank",
+ "trick": null,
+ "clashes": {
+  "Sable": 1,
+  "Waffles": 0,
+  "Finch": 0,
+  "Tank": 1,
+  "Juno": 0,
+  "Moss": 0,
+  "Bento": 0,
+  "Gravy": 0,
+  "Pickle": 0,
+  "Dot": 0,
+  "Rook": 0
+ }
+}

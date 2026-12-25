@@ -1,0 +1,185 @@
+{
+ "id": "005",
+ "players": {
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well"
+   ],
+   "say": "Me? I was at the well, totally alone, just me, guarding it like an absolute legend. Nobody else there. Nobody else is that brave."
+  },
+  {
+   "i": 1,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard"
+   ],
+   "say": "Uh, legend, sure. I was at the orchard. Orchard. That's it, that's my whole answer, can we keep moving?"
+  },
+  {
+   "i": 2,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "finch"
+   ],
+   "say": "Okay, listen up, I was at the barn, and I saw Finch there. Write that down, people. Somebody write it down."
+  },
+  {
+   "i": 3,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the well; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "well",
+    "finch"
+   ],
+   "say": "Oh, I was at the well. Saw Finch there too. Truly the thrill of my entire evening."
+  },
+  {
+   "i": 4,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "juno"
+   ],
+   "say": "Wait, what, I was, okay, so I was at the barn, the barn, and I saw Juno, Juno was right there!"
+  }
+ ],
+ "case": {
+  "id": "0-005",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Gravy",
+   "Finch",
+   "Sable",
+   "Iris",
+   "Juno"
+  ],
+  "rooms": [
+   "barn",
+   "chapel",
+   "orchard",
+   "well"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "chapel",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Gravy",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Gravy",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Finch"
+   ],
+   [
+    "Sable",
+    0,
+    "at",
+    "well"
+   ],
+   [
+    "Sable",
+    0,
+    "with",
+    "Finch"
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Finch",
+    0,
+    "with",
+    "Juno"
+   ]
+  ],
+  "order": [
+   "Gravy",
+   "Iris",
+   "Juno",
+   "Sable",
+   "Finch"
+  ],
+  "mole": "Sable",
+  "reason": {
+   "kind": "with",
+   "who": "Finch",
+   "claimed": "well",
+   "really": "barn",
+   "witness": "Juno",
+   "say": "Sable says Finch was at the well. But Juno saw Finch at the barn."
+  },
+  "trick": "Sable",
+  "clashes": {
+   "Gravy": 1,
+   "Finch": 1,
+   "Sable": 2,
+   "Iris": 0,
+   "Juno": 0
+  }
+ }
+}

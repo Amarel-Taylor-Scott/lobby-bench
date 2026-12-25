@@ -1,0 +1,185 @@
+{
+ "id": "3-004",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Moss",
+  "Rook",
+  "Bento",
+  "Finch",
+  "Gravy",
+  "Waffles",
+  "Pickle",
+  "Tank",
+  "Juno"
+ ],
+ "rooms": [
+  "chapel",
+  "mill",
+  "barn",
+  "cellar",
+  "bridge",
+  "tower"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "tower",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Rook",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Rook",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Finch"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Bento",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Bento",
+   2,
+   "with",
+   "Tank"
+  ],
+  [
+   "Moss",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Tank"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Moss"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Tank",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Tank",
+   2,
+   "with",
+   "Bento"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Finch",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Finch",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Finch",
+   2,
+   "at",
+   "chapel"
+  ]
+ ],
+ "order": [
+  "Rook",
+  "Juno",
+  "Bento",
+  "Moss",
+  "Pickle",
+  "Waffles",
+  "Gravy",
+  "Tank",
+  "Finch"
+ ],
+ "mole": "Rook",
+ "trick": null,
+ "clashes": {
+  "Moss": 0,
+  "Rook": 0,
+  "Bento": 0,
+  "Finch": 0,
+  "Gravy": 0,
+  "Waffles": 0,
+  "Pickle": 0,
+  "Tank": 0,
+  "Juno": 0
+ }
+}

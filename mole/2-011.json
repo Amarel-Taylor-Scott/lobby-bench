@@ -1,0 +1,112 @@
+{
+ "id": "2-011",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Moss",
+  "Juno",
+  "Pickle",
+  "Tank",
+  "Bento",
+  "Rook",
+  "Sable"
+ ],
+ "rooms": [
+  "tower",
+  "bridge",
+  "orchard",
+  "barn",
+  "chapel"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "barn",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Moss",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Rook",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Rook",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Bento",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Pickle",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Juno"
+  ]
+ ],
+ "order": [
+  "Moss",
+  "Sable",
+  "Tank",
+  "Juno",
+  "Rook",
+  "Bento",
+  "Pickle"
+ ],
+ "mole": "Rook",
+ "trick": null,
+ "clashes": {
+  "Moss": 0,
+  "Juno": 1,
+  "Pickle": 0,
+  "Tank": 0,
+  "Bento": 0,
+  "Rook": 1,
+  "Sable": 0
+ }
+}

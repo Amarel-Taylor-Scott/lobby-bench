@@ -1,0 +1,178 @@
+{
+ "id": "2-007",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Bento",
+  "Moss",
+  "Tank",
+  "Dot",
+  "Waffles",
+  "Gravy",
+  "Finch"
+ ],
+ "rooms": [
+  "tower",
+  "well",
+  "mill",
+  "chapel",
+  "cellar"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Gravy",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Moss",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Moss",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Moss",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Moss",
+   1,
+   "with",
+   "Finch"
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Tank",
+   0,
+   "with",
+   "Dot"
+  ],
+  [
+   "Tank",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Tank",
+   2,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Finch",
+   1,
+   "with",
+   "Moss"
+  ],
+  [
+   "Waffles",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Waffles",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Tank"
+  ],
+  [
+   "Dot",
+   0,
+   "with",
+   "Tank"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Dot",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Dot",
+   2,
+   "at",
+   "cellar"
+  ]
+ ],
+ "order": [
+  "Gravy",
+  "Moss",
+  "Tank",
+  "Finch",
+  "Waffles",
+  "Bento",
+  "Dot"
+ ],
+ "mole": "Moss",
+ "trick": null,
+ "clashes": {
+  "Bento": 0,
+  "Moss": 0,
+  "Tank": 0,
+  "Dot": 0,
+  "Waffles": 0,
+  "Gravy": 0,
+  "Finch": 0
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "session",
+ "lobby": "018",
+ "seconds": 11.9,
+ "answers": {
+  "plan": {
+   "right": false,
+   "said": "tower first",
+   "truth": "tower"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Pickle",
+   "truth": "Pickle"
+  },
+  "code": {
+   "right": false,
+   "said": "five, two, six, seven",
+   "truth": "five two six seven"
+  },
+  "truth": {
+   "right": true,
+   "said": "Juno",
+   "truth": "Juno"
+  },
+  "claim": {
+   "right": true,
+   "said": "Dot",
+   "truth": "Dot"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "items": {
+   "right": true,
+   "said": "Rook",
+   "truth": "Rook"
+  },
+  "count": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "order": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "4-002",
+ "level": 4,
+ "right": true,
+ "said": "Bento",
+ "mole": "Bento",
+ "because": "Bento says he was at the cellar with Sable at the beginning, but Sable says nobody else was with her then, and since Sable can't be the mole (Bento's account would put the mole at the cellar, not alone at the bridge), Bento must be the liar, and his other statements remain consistent with the truthful players.",
+ "seconds": 24.6,
+ "tokens": 2600
+}

@@ -1,0 +1,190 @@
+{
+ "id": "002",
+ "players": {
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge"
+   ],
+   "say": "I was, I was at the bridge, okay, at the bridge, just me, totally alone, me and my, uh, my nerves."
+  },
+  {
+   "i": 1,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn"
+   ],
+   "say": "Wait, are we doing this now? Um, I was at the barn, all by myself, is that allowed?"
+  },
+  {
+   "i": 2,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Sable there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "sable"
+   ],
+   "say": "Barn! I was at the barn with Sable, who was thrilled to see me, you could tell by all the not smiling."
+  },
+  {
+   "i": 3,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Pickle there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "pickle"
+   ],
+   "say": "Okay, focus, please. I was at the barn, and I saw Pickle there, being extremely Pickle."
+  },
+  {
+   "i": 4,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Pickle there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "pickle"
+   ],
+   "say": "Oh, I was at the barn, and so was Pickle. Truly the highlight of my entire evening."
+  }
+ ],
+ "case": {
+  "id": "0-002",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Iris",
+   "Finch",
+   "Pickle",
+   "Waffles",
+   "Sable"
+  ],
+  "rooms": [
+   "barn",
+   "tower",
+   "well",
+   "bridge"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "tower",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Finch",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Finch",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Waffles",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Waffles",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Pickle",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Pickle",
+    0,
+    "with",
+    "Sable"
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Pickle"
+   ],
+   [
+    "Sable",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Sable",
+    0,
+    "with",
+    "Pickle"
+   ]
+  ],
+  "order": [
+   "Finch",
+   "Waffles",
+   "Pickle",
+   "Iris",
+   "Sable"
+  ],
+  "mole": "Waffles",
+  "reason": {
+   "kind": "alone",
+   "claimed": "barn",
+   "witness": "Iris",
+   "other": "Pickle",
+   "say": "Waffles says nobody else was at the barn. But Iris and Pickle were there together."
+  },
+  "trick": "Waffles",
+  "clashes": {
+   "Iris": 1,
+   "Finch": 0,
+   "Pickle": 1,
+   "Waffles": 3,
+   "Sable": 1
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "single",
+ "lobby": "005",
+ "seconds": 17.4,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "the mill",
+   "truth": "mill"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Waffles",
+   "truth": "Waffles"
+  },
+  "code": {
+   "right": true,
+   "said": "nine eight five two",
+   "truth": "nine eight five two"
+  },
+  "truth": {
+   "right": true,
+   "said": "Finch",
+   "truth": "Finch"
+  },
+  "claim": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "items": {
+   "right": true,
+   "said": "Rook",
+   "truth": "Rook"
+  },
+  "count": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "order": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  }
+ }
+}

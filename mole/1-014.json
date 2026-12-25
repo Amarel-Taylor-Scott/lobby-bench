@@ -1,0 +1,129 @@
+{
+ "id": "1-014",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Waffles",
+  "Dot",
+  "Pickle",
+  "Iris",
+  "Bento"
+ ],
+ "rooms": [
+  "bridge",
+  "well",
+  "barn",
+  "cellar",
+  "chapel"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Pickle",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Pickle",
+   0,
+   "with",
+   "Dot"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Dot",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Dot",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Dot",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Iris",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Iris",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Waffles",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Waffles",
+   1,
+   "with",
+   "Pickle"
+  ]
+ ],
+ "order": [
+  "Pickle",
+  "Dot",
+  "Iris",
+  "Bento",
+  "Waffles"
+ ],
+ "mole": "Pickle",
+ "trick": null,
+ "clashes": {
+  "Waffles": 0,
+  "Dot": 1,
+  "Pickle": 1,
+  "Iris": 0,
+  "Bento": 0
+ }
+}

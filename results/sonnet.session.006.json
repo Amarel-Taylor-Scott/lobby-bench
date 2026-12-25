@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "session",
+ "lobby": "006",
+ "seconds": 9.8,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "well",
+   "truth": "well"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Moss",
+   "truth": "Moss"
+  },
+  "code": {
+   "right": true,
+   "said": "five seven six three",
+   "truth": "five seven six three"
+  },
+  "truth": {
+   "right": true,
+   "said": "Waffles",
+   "truth": "Waffles"
+  },
+  "claim": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "items": {
+   "right": true,
+   "said": "Waffles",
+   "truth": "Waffles"
+  },
+  "count": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "order": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  }
+ }
+}

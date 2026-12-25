@@ -1,0 +1,173 @@
+{
+ "id": "3-013",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Rook",
+  "Juno",
+  "Sable",
+  "Finch",
+  "Moss",
+  "Tank",
+  "Iris",
+  "Bento",
+  "Dot"
+ ],
+ "rooms": [
+  "mill",
+  "cellar",
+  "chapel",
+  "tower",
+  "barn",
+  "bridge"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "mill",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Juno",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Dot",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Dot",
+   1,
+   "with",
+   "Juno"
+  ],
+  [
+   "Dot",
+   2,
+   "at",
+   "cellar"
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Bento"
+  ],
+  [
+   "Iris",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Moss"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Iris"
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Rook"
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "cellar"
+  ]
+ ],
+ "order": [
+  "Juno",
+  "Dot",
+  "Moss",
+  "Iris",
+  "Rook",
+  "Finch",
+  "Tank",
+  "Bento",
+  "Sable"
+ ],
+ "mole": "Dot",
+ "trick": null,
+ "clashes": {
+  "Rook": 0,
+  "Juno": 0,
+  "Sable": 0,
+  "Finch": 0,
+  "Moss": 0,
+  "Tank": 0,
+  "Iris": 0,
+  "Bento": 0,
+  "Dot": 0
+ }
+}

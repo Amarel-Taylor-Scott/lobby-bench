@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-010",
+ "level": 3,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch's claim that Iris was with him at the mill at the end contradicts Iris's claim that she was alone, and Iris cannot be the mole because a truthful Finch would place her at the mill instead of the tower.",
+ "seconds": 12.2,
+ "tokens": 584
+}

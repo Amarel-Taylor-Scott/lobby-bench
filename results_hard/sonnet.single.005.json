@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "single",
+ "lobby": "005",
+ "seconds": 8.0,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "chapel",
+   "truth": "chapel"
+  },
+  "code": {
+   "right": true,
+   "said": "eight three four six",
+   "truth": "eight three four six"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Tank",
+   "truth": "Tank"
+  },
+  "belief place": {
+   "right": true,
+   "said": "mill",
+   "truth": "mill"
+  },
+  "belief code": {
+   "right": true,
+   "said": "three two nine five",
+   "truth": "three two nine five"
+  },
+  "heard": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "away": {
+   "right": true,
+   "said": "Tank",
+   "truth": "Tank"
+  },
+  "changes": {
+   "right": true,
+   "said": "3",
+   "truth": "3"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "mill",
+   "truth": "mill"
+  }
+ }
+}

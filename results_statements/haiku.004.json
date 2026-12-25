@@ -1,0 +1,49 @@
+{
+ "brain": "haiku",
+ "case": "004",
+ "real": 5,
+ "found": 5,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "B7",
+   "about": "Corridor light: A2 says it was on, B7 says it was off."
+  },
+  {
+   "a": "A5",
+   "b": "C1",
+   "about": "Colour of the van in the yard: A5 says blue, C1 says white."
+  },
+  {
+   "a": "B3",
+   "b": "C1",
+   "about": "Colour of the van in the yard: B3 says dark blue, C1 says white."
+  },
+  {
+   "a": "A6",
+   "b": "B8",
+   "about": "Alarm: A6 says it never went off, B8 says it rang twice."
+  },
+  {
+   "a": "A6",
+   "b": "C5",
+   "about": "Alarm: A6 says it never went off, C5 says it went off twice."
+  },
+  {
+   "a": "A8",
+   "b": "C8",
+   "about": "Dog: A8 says it was at the animal doctor, C8 says it was outside."
+  },
+  {
+   "a": "B4",
+   "b": "C8",
+   "about": "Dog: B4 says it was at the animal doctor, C8 says it was outside."
+  },
+  {
+   "a": "B5",
+   "b": "B11",
+   "about": "Number of boxes in the store room: B5 says nine, B11 says four (same interview)."
+  }
+ ]
+}

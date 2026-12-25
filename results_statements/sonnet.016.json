@@ -1,0 +1,24 @@
+{
+ "brain": "sonnet",
+ "case": "016",
+ "real": 4,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "C7",
+   "about": "Colour of the van in the yard: bright red versus white (B2 also describes it as light and whitish)."
+  },
+  {
+   "a": "B5",
+   "b": "B9",
+   "about": "Who opened the store room: Selma versus Marta (A5 also says Selma)."
+  },
+  {
+   "a": "B3",
+   "b": "C4",
+   "about": "Where the key was beforehand: in the van versus in the drawer."
+  }
+ ]
+}

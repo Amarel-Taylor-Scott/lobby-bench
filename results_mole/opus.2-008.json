@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-008",
+ "level": 2,
+ "right": true,
+ "said": "Dot",
+ "mole": "Dot",
+ "because": "Dot's claim to have been alone at the barn in the middle contradicts Rook, who was at the barn then, and Rook cannot be the mole because Sable was with him while the mole was alone.",
+ "seconds": 16.2,
+ "tokens": 555
+}

@@ -1,0 +1,24 @@
+{
+ "brain": "haiku",
+ "case": "001",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "A7",
+   "about": "Which door was used: A2 says the 'door at the back', while A7 says the 'front door' was used (both within Interview A)."
+  },
+  {
+   "a": "B1",
+   "b": "C1",
+   "about": "Where the key was before: B1 says it was 'in the van', while C1 says it was 'on the hook'."
+  },
+  {
+   "a": "A4",
+   "b": "C5",
+   "about": "Who was on the phone that evening: A4 says it was 'Henrik, the driver', while C5 says it was 'Paula from the front desk'."
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "brain": "haiku",
+ "case": "012",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "B3",
+   "about": "Which door was used: A2 says the little side door that sticks, while B3 says the main entrance."
+  },
+  {
+   "a": "B1",
+   "b": "C6",
+   "about": "When the store room was opened: B1 says 10:45, while C6 says 8:10."
+  },
+  {
+   "a": "A5",
+   "b": "B5",
+   "about": "Corridor light: A5 says it was not burning, while B5 says it was flickering, which means it was on."
+  }
+ ]
+}

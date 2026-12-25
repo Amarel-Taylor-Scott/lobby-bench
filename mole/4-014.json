@@ -1,0 +1,180 @@
+{
+ "id": "4-014",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Gravy",
+  "Juno",
+  "Rook",
+  "Tank",
+  "Bento",
+  "Waffles",
+  "Sable",
+  "Finch",
+  "Pickle",
+  "Iris",
+  "Dot"
+ ],
+ "rooms": [
+  "barn",
+  "mill",
+  "chapel",
+  "well",
+  "orchard",
+  "cellar"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "chapel",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Waffles",
+   3,
+   "with",
+   "Finch"
+  ],
+  [
+   "Bento",
+   3,
+   "at",
+   "well"
+  ],
+  [
+   "Bento",
+   3,
+   "with",
+   "Tank"
+  ],
+  [
+   "Sable",
+   3,
+   "at",
+   "chapel"
+  ],
+  [
+   "Iris",
+   2,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Iris",
+   3,
+   "at",
+   "orchard"
+  ],
+  [
+   "Tank",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "well"
+  ],
+  [
+   "Juno",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   3,
+   "at",
+   "barn"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Finch",
+   2,
+   "with",
+   "Iris"
+  ],
+  [
+   "Finch",
+   3,
+   "at",
+   "well"
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Pickle",
+   2,
+   "at",
+   "well"
+  ],
+  [
+   "Pickle",
+   3,
+   "with",
+   "Rook"
+  ]
+ ],
+ "order": [
+  "Waffles",
+  "Bento",
+  "Sable",
+  "Iris",
+  "Tank",
+  "Juno",
+  "Gravy",
+  "Dot",
+  "Rook",
+  "Finch",
+  "Pickle"
+ ],
+ "mole": "Juno",
+ "trick": null,
+ "clashes": {
+  "Gravy": 0,
+  "Juno": 1,
+  "Rook": 0,
+  "Tank": 0,
+  "Bento": 0,
+  "Waffles": 0,
+  "Sable": 0,
+  "Finch": 0,
+  "Pickle": 1,
+  "Iris": 0,
+  "Dot": 0
+ }
+}

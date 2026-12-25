@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "3-012",
+ "level": 3,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook claims to have been at the bridge with Finch at the end, but Finch says he was there alone, and if Rook were truthful Finch could not have been at the barn, so Rook is the liar.",
+ "seconds": 12.7,
+ "tokens": 802
+}

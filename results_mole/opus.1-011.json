@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "1-011",
+ "level": 1,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch and Gravy contradict each other about the well at the beginning, and if Gravy were the mole at the bridge, a truthful Finch could not have seen him at the well, so Finch must be the liar.",
+ "seconds": 20.0,
+ "tokens": 587
+}

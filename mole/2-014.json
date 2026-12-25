@@ -1,0 +1,160 @@
+{
+ "id": "2-014",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Iris",
+  "Bento",
+  "Tank",
+  "Pickle",
+  "Gravy",
+  "Rook",
+  "Juno"
+ ],
+ "rooms": [
+  "barn",
+  "chapel",
+  "bridge",
+  "mill",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "bridge",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Iris",
+   0,
+   "with",
+   "Rook"
+  ],
+  [
+   "Iris",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Iris",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Iris",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Iris",
+   2,
+   "with",
+   "Tank"
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Bento"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Rook",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Bento",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Bento",
+   2,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Tank",
+   2,
+   "with",
+   "Juno"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Gravy",
+   2,
+   "with",
+   "Rook"
+  ]
+ ],
+ "order": [
+  "Iris",
+  "Pickle",
+  "Rook",
+  "Bento",
+  "Tank",
+  "Juno",
+  "Gravy"
+ ],
+ "mole": "Iris",
+ "trick": null,
+ "clashes": {
+  "Iris": 0,
+  "Bento": 0,
+  "Tank": 0,
+  "Pickle": 0,
+  "Gravy": 0,
+  "Rook": 0,
+  "Juno": 0
+ }
+}

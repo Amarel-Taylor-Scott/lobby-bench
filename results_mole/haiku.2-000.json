@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-000",
+ "level": 2,
+ "right": true,
+ "said": "Juno",
+ "mole": "Juno",
+ "because": "Juno's beginning claim (barn, with Tank) contradicts Tank's truthful claim that he was alone at the beginning, and Tank cannot be the mole since his 'nobody else was there' would then be true, so Juno must be the one lying about the beginning.",
+ "seconds": 25.2,
+ "tokens": 3211
+}

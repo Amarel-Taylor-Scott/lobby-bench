@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-007",
+ "level": 3,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook claims he was alone at the well at the end, but Iris and Waffles both say they were there, and since only one player can lie, it must be Rook.",
+ "seconds": 20.2,
+ "tokens": 470
+}

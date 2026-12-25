@@ -1,0 +1,186 @@
+{
+ "id": "029",
+ "players": {
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Sable there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "sable"
+   ],
+   "say": "Uh, me? Okay, I was at the chapel and I saw Sable there! Wait, did I do that right?"
+  },
+  {
+   "i": 1,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "iris"
+   ],
+   "say": "Mmf, hang on, chewing. So, I was at the barn, saw Iris there. She did not want my chips."
+  },
+  {
+   "i": 2,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "iris"
+   ],
+   "say": "Ha, your loss, Iris! Me, I was at the tower, saw Iris there too. She's everywhere, collect them all!"
+  },
+  {
+   "i": 3,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Bento there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "bento"
+   ],
+   "say": "Guys, seriously. I was at the barn, and I saw Bento there, chewing. Loudly. Can we move on?"
+  },
+  {
+   "i": 4,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: does not remember the place, but saw Waffles there. As a clear statement",
+   "must": [
+    "waffles"
+   ],
+   "say": "Where was I? No clue, thrilling, I know. But I saw Waffles there, so, lucky me, questions."
+  }
+ ],
+ "case": {
+  "id": "0-029",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Sable",
+   "Bento",
+   "Pickle",
+   "Iris",
+   "Waffles"
+  ],
+  "rooms": [
+   "chapel",
+   "cellar",
+   "tower",
+   "barn"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "cellar",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Waffles",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Waffles",
+    0,
+    "with",
+    "Sable"
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Bento",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Pickle",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Pickle",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Bento"
+   ],
+   [
+    "Sable",
+    0,
+    "with",
+    "Waffles"
+   ]
+  ],
+  "order": [
+   "Waffles",
+   "Bento",
+   "Pickle",
+   "Iris",
+   "Sable"
+  ],
+  "mole": "Pickle",
+  "reason": {
+   "kind": "with",
+   "who": "Iris",
+   "claimed": "tower",
+   "really": "barn",
+   "witness": "Bento",
+   "say": "Pickle says Iris was at the tower. But Bento saw Iris at the barn."
+  },
+  "trick": null,
+  "clashes": {
+   "Sable": 0,
+   "Bento": 0,
+   "Pickle": 1,
+   "Iris": 1,
+   "Waffles": 0
+  }
+ }
+}

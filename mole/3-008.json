@@ -1,0 +1,149 @@
+{
+ "id": "3-008",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Gravy",
+  "Finch",
+  "Sable",
+  "Moss",
+  "Rook",
+  "Iris",
+  "Pickle",
+  "Tank",
+  "Waffles"
+ ],
+ "rooms": [
+  "barn",
+  "cellar",
+  "well",
+  "mill",
+  "chapel",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Waffles",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Waffles",
+   1,
+   "with",
+   "Moss"
+  ],
+  [
+   "Waffles",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Rook"
+  ],
+  [
+   "Finch",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Rook",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Iris",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Gravy",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Tank",
+   0,
+   "with",
+   "Iris"
+  ],
+  [
+   "Tank",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Tank",
+   2,
+   "with",
+   "Iris"
+  ]
+ ],
+ "order": [
+  "Moss",
+  "Waffles",
+  "Pickle",
+  "Finch",
+  "Sable",
+  "Rook",
+  "Iris",
+  "Gravy",
+  "Tank"
+ ],
+ "mole": "Waffles",
+ "trick": null,
+ "clashes": {
+  "Gravy": 1,
+  "Finch": 0,
+  "Sable": 0,
+  "Moss": 0,
+  "Rook": 0,
+  "Iris": 0,
+  "Pickle": 0,
+  "Tank": 0,
+  "Waffles": 1
+ }
+}

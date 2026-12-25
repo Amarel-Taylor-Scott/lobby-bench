@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "4-003",
+ "level": 4,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook claims Pickle was with him at the bridge after the first bell, but Pickle says he was alone, and Pickle cannot be the liar because a truthful Rook would place him at the bridge instead of alone at the orchard.",
+ "seconds": 13.8,
+ "tokens": 632
+}

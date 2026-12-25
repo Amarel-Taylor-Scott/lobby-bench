@@ -1,0 +1,111 @@
+{
+ "id": "1-012",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Juno",
+  "Waffles",
+  "Dot",
+  "Gravy",
+  "Moss"
+ ],
+ "rooms": [
+  "tower",
+  "mill",
+  "orchard",
+  "bridge",
+  "barn"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "orchard",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Juno",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Dot",
+   1,
+   "with",
+   "Juno"
+  ],
+  [
+   "Waffles",
+   1,
+   "with",
+   "Moss"
+  ],
+  [
+   "Moss",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Moss",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Moss",
+   1,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Gravy",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "barn"
+  ]
+ ],
+ "order": [
+  "Juno",
+  "Dot",
+  "Waffles",
+  "Moss",
+  "Gravy"
+ ],
+ "mole": "Gravy",
+ "trick": null,
+ "clashes": {
+  "Juno": 0,
+  "Waffles": 0,
+  "Dot": 0,
+  "Gravy": 0,
+  "Moss": 0
+ }
+}

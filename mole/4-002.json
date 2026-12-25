@@ -1,0 +1,222 @@
+{
+ "id": "4-002",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Dot",
+  "Bento",
+  "Iris",
+  "Moss",
+  "Waffles",
+  "Tank",
+  "Rook",
+  "Pickle",
+  "Sable",
+  "Juno",
+  "Gravy"
+ ],
+ "rooms": [
+  "well",
+  "barn",
+  "cellar",
+  "bridge",
+  "mill",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "bridge",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Waffles",
+   1,
+   "with",
+   "Moss"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Sable"
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Bento",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Bento",
+   3,
+   "with",
+   "Sable"
+  ],
+  [
+   "Sable",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Sable",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Sable",
+   2,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Iris",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Iris",
+   3,
+   "with",
+   "Juno"
+  ],
+  [
+   "Tank",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Tank",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Tank",
+   3,
+   "at",
+   "orchard"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Juno"
+  ],
+  [
+   "Pickle",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Pickle",
+   3,
+   "at",
+   "mill"
+  ],
+  [
+   "Dot",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Dot",
+   3,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Juno",
+   1,
+   "with",
+   "Moss"
+  ],
+  [
+   "Juno",
+   3,
+   "at",
+   "orchard"
+  ],
+  [
+   "Gravy",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Gravy",
+   3,
+   "alone",
+   ""
+  ]
+ ],
+ "order": [
+  "Rook",
+  "Waffles",
+  "Bento",
+  "Sable",
+  "Iris",
+  "Tank",
+  "Moss",
+  "Pickle",
+  "Dot",
+  "Juno",
+  "Gravy"
+ ],
+ "mole": "Bento",
+ "trick": null,
+ "clashes": {
+  "Dot": 0,
+  "Bento": 1,
+  "Iris": 0,
+  "Moss": 0,
+  "Waffles": 0,
+  "Tank": 0,
+  "Rook": 0,
+  "Pickle": 0,
+  "Sable": 1,
+  "Juno": 0,
+  "Gravy": 0
+ }
+}

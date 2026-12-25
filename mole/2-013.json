@@ -1,0 +1,154 @@
+{
+ "id": "2-013",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Pickle",
+  "Dot",
+  "Finch",
+  "Tank",
+  "Moss",
+  "Bento",
+  "Waffles"
+ ],
+ "rooms": [
+  "barn",
+  "well",
+  "tower",
+  "bridge",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "orchard",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Bento",
+   0,
+   "with",
+   "Tank"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Dot"
+  ],
+  [
+   "Bento",
+   2,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Dot",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Dot",
+   2,
+   "with",
+   "Moss"
+  ],
+  [
+   "Moss",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Tank"
+  ],
+  [
+   "Finch",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Finch",
+   2,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Waffles",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Waffles",
+   2,
+   "with",
+   "Finch"
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Bento"
+  ],
+  [
+   "Tank",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Tank",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Tank",
+   2,
+   "with",
+   "Moss"
+  ]
+ ],
+ "order": [
+  "Bento",
+  "Dot",
+  "Moss",
+  "Finch",
+  "Waffles",
+  "Pickle",
+  "Tank"
+ ],
+ "mole": "Dot",
+ "trick": null,
+ "clashes": {
+  "Pickle": 0,
+  "Dot": 0,
+  "Finch": 0,
+  "Tank": 0,
+  "Moss": 0,
+  "Bento": 0,
+  "Waffles": 0
+ }
+}

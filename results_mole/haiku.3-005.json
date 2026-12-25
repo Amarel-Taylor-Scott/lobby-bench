@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-005",
+ "level": 3,
+ "right": true,
+ "said": "Juno",
+ "mole": "Juno",
+ "because": "Juno says she was at the bridge with Rook at the end, but Rook, a truthful player, says nobody else was with him, so Juno's claim must be the mole's lie about the lantern moment.",
+ "seconds": 14.5,
+ "tokens": 1930
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-003",
+ "level": 2,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "Pickle's claim of being alone at the well at the beginning conflicts with Waffles' truthful account of being at the well with Tank, and the only consistent way to resolve this is that Pickle was really alone at the bridge and lied about that moment, since Waffles cannot be the mole without contradicting Finch's account.",
+ "seconds": 12.5,
+ "tokens": 2148
+}

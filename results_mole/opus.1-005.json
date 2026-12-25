@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "1-005",
+ "level": 1,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook's claim that Waffles was with him at the well at the end contradicts Waffles' claim to have been alone, and Waffles cannot be the mole because a truthful Rook would place him at the well instead of alone at the mill.",
+ "seconds": 11.8,
+ "tokens": 622
+}

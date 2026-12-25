@@ -1,0 +1,179 @@
+{
+ "id": "019",
+ "players": {
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower"
+   ],
+   "say": "Buddy! Buddy, I was up at the tower, just vibing, big happy guy way up high!"
+  },
+  {
+   "i": 1,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill"
+   ],
+   "say": "Oh, I was at the mill. Thrilling. Truly the party of the century."
+  },
+  {
+   "i": 2,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Dot there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "dot"
+   ],
+   "say": "Okay so I was, I was at the chapel, and uh, I saw Dot, Dot was right there!"
+  },
+  {
+   "i": 3,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "finch"
+   ],
+   "say": "Mm, yeah. I was at the chapel. Saw Finch there, heard Finch too. Lots."
+  },
+  {
+   "i": 4,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "finch"
+   ],
+   "say": "Wait wait, I was at the tower, saw Finch there, probably talking the poor bricks to sleep!"
+  }
+ ],
+ "case": {
+  "id": "0-019",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Finch",
+   "Tank",
+   "Sable",
+   "Dot",
+   "Pickle"
+  ],
+  "rooms": [
+   "mill",
+   "tower",
+   "well",
+   "chapel"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "well",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Tank",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Sable",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Finch",
+    0,
+    "with",
+    "Dot"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Dot",
+    0,
+    "with",
+    "Finch"
+   ],
+   [
+    "Pickle",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Pickle",
+    0,
+    "with",
+    "Finch"
+   ]
+  ],
+  "order": [
+   "Tank",
+   "Sable",
+   "Finch",
+   "Dot",
+   "Pickle"
+  ],
+  "mole": "Pickle",
+  "reason": {
+   "kind": "with",
+   "who": "Finch",
+   "claimed": "tower",
+   "really": "chapel",
+   "witness": "Dot",
+   "say": "Pickle says Finch was at the tower. But Dot saw Finch at the chapel."
+  },
+  "trick": null,
+  "clashes": {
+   "Finch": 1,
+   "Tank": 0,
+   "Sable": 0,
+   "Dot": 0,
+   "Pickle": 1
+  }
+ }
+}

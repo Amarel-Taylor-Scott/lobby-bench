@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-004",
+ "level": 2,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Juno and Waffles both place themselves at the orchard at the end, but Juno says Pickle was with her while Waffles says he was alone, so one of them must be lying, and Pickle's truthful claim that he was with Juno rules out Juno as the one alone at the tower, leaving Waffles.",
+ "seconds": 19.9,
+ "tokens": 2070
+}

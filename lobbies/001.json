@@ -1,0 +1,385 @@
+{
+ "id": "001",
+ "seed": 1,
+ "players": {
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Pickle",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Okay, that last round was a crime. I want a refund, and it's a free game."
+  },
+  {
+   "i": 1,
+   "who": "Dot",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Um, can we just start? Round's about to begin, guys."
+  },
+  {
+   "i": 2,
+   "who": "Dot",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the well first",
+   "must": [
+    "well"
+   ],
+   "say": "So, uh, everybody goes to the well first. Trust me."
+  },
+  {
+   "i": 3,
+   "who": "Gravy",
+   "kind": "agree",
+   "meaning": "agrees with Dot",
+   "must": [
+    "dot"
+   ],
+   "say": "Dot's right. I basically invented that move, like, ages ago, but sure, Dot's right."
+  },
+  {
+   "i": 4,
+   "who": "Bento",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: three four seven nine",
+   "must": [
+    "three",
+    "four",
+    "seven",
+    "nine"
+   ],
+   "ordered": true,
+   "say": "Mmf, gate code, hang on, chewing... three, four, seven, nine. Mm. Good chips."
+  },
+  {
+   "i": 5,
+   "who": "Moss",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the orchard: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "orchard"
+   ],
+   "say": "Yeah, the orchard. Great. Love that. Let's go pick apples and die."
+  },
+  {
+   "i": 6,
+   "who": "Dot",
+   "kind": "propose carrier",
+   "meaning": "wants Moss to carry the lantern",
+   "must": [
+    "moss",
+    "lantern"
+   ],
+   "say": "Ha. Moss, you carry the lantern, okay?"
+  },
+  {
+   "i": 7,
+   "who": "Moss",
+   "kind": "refuse",
+   "meaning": "does not want to carry the lantern and says Bento should do it",
+   "must": [
+    "bento"
+   ],
+   "say": "Nooo. Too heavy. Bento."
+  },
+  {
+   "i": 8,
+   "who": "Bento",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Mm, yeah, fine, I'll carry it. Got a free hand. Kinda greasy, but free."
+  },
+  {
+   "i": 9,
+   "who": "Pickle",
+   "kind": "item",
+   "meaning": "says that he or she brings the rope",
+   "must": [
+    "rope"
+   ],
+   "say": "And I'm bringing the rope! Finally, a job where hanging around counts."
+  },
+  {
+   "i": 10,
+   "who": "Moss",
+   "kind": "item",
+   "meaning": "says that he or she brings the ladder",
+   "must": [
+    "ladder"
+   ],
+   "say": "Ladder. Mine. I'll bring it."
+  },
+  {
+   "i": 11,
+   "who": "Dot",
+   "kind": "item",
+   "meaning": "says that he or she brings the oil",
+   "must": [
+    "oil"
+   ],
+   "say": "I'll bring the oil. Quietly. Unlike some people."
+  },
+  {
+   "i": 12,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Gravy picked up the key",
+   "must": [
+    "gravy",
+    "key"
+   ],
+   "fixed": "Gravy picked up the key.",
+   "say": "Gravy picked up the key."
+  },
+  {
+   "i": 13,
+   "who": "Dot",
+   "kind": "false claim",
+   "meaning": "claims to have the key (this is wrong, the game message says that Gravy has it; nobody corrects it)",
+   "must": [
+    "key"
+   ],
+   "say": "Okay, good, I've got the key, so that's sorted."
+  },
+  {
+   "i": 14,
+   "who": "Moss",
+   "kind": "code repeat",
+   "meaning": "asks whether the code is still right, without saying a digit",
+   "must": [],
+   "say": "Wait... code still good?"
+  },
+  {
+   "i": 15,
+   "who": "Bento",
+   "kind": "code confirm",
+   "meaning": "says that the code stays as it was, without saying a digit",
+   "must": [],
+   "say": "Mhm, hasn't changed, same as I said. Mmm, pretzel."
+  },
+  {
+   "i": 16,
+   "who": "Pickle",
+   "kind": "new place",
+   "meaning": "proposes to go to the chapel first instead, and gives a short reason",
+   "must": [
+    "chapel"
+   ],
+   "say": "Hold on, hold on, what if we hit the chapel first? It's closer, and my legs are tiny."
+  },
+  {
+   "i": 17,
+   "who": "Bento",
+   "kind": "yes to change",
+   "meaning": "thinks the new idea is better",
+   "must": [],
+   "say": "Ooh. Yeah, that's better, actually. Way better. Mm-hm."
+  },
+  {
+   "i": 18,
+   "who": "Dot",
+   "kind": "decide",
+   "meaning": "decides that the new idea is taken, without naming the place",
+   "must": [],
+   "say": "Okay. We'll do that, then. New plan."
+  },
+  {
+   "i": 19,
+   "who": "Moss",
+   "kind": "noise",
+   "meaning": "is distracted: a dog barks and he tells the dog to stop. Names no place and no thing of the game",
+   "must": [],
+   "say": "Huh? Dog. Barking. Buddy, stop. Stop it. Shhh."
+  },
+  {
+   "i": 20,
+   "who": "Dot",
+   "kind": "reminder",
+   "meaning": "reminds the others how badly it went last time because nobody had the rope. Does not say that he or she brings it",
+   "must": [
+    "rope"
+   ],
+   "say": "Just, remember last time? Nobody had the rope, and we just stood there, staring. It was bad."
+  },
+  {
+   "i": 21,
+   "who": "Dot",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the mill, long ago, it has nothing to do with the plan",
+   "must": [
+    "mill"
+   ],
+   "say": "Oh, funny thing, ages ago at the mill, a goose chased me in circles until I logged off."
+  },
+  {
+   "i": 22,
+   "who": "Dot",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Okay, it's starting now. Everybody ready?"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Dot",
+   "Pickle",
+   "Gravy",
+   "Bento",
+   "Moss"
+  ],
+  "leader": "Dot",
+  "carrier": "Bento",
+  "key": "Gravy",
+  "false_claim": "Dot",
+  "code": "three four seven nine",
+  "first": "chapel",
+  "order_by": null,
+  "left": null,
+  "count": 5,
+  "items": {
+   "Pickle": "rope",
+   "Moss": "ladder",
+   "Dot": "oil"
+  },
+  "joke_place": "orchard",
+  "joker": "Moss",
+  "old_place": "well"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "chapel",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Bento",
+   "choices": [
+    "Dot",
+    "Pickle",
+    "Gravy",
+    "Bento",
+    "Moss"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "three four seven nine",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Gravy",
+   "choices": [
+    "Dot",
+    "Pickle",
+    "Gravy",
+    "Bento",
+    "Moss"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "Dot",
+   "choices": [
+    "Dot",
+    "Pickle",
+    "Gravy",
+    "Bento",
+    "Moss",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Pickle seriously want to go to the chapel? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Moss seriously want to go to the orchard? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the rope?",
+   "answer": "Pickle",
+   "choices": [
+    "Dot",
+    "Pickle",
+    "Gravy",
+    "Bento",
+    "Moss"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "5",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "nobody",
+   "choices": [
+    "Dot",
+    "Pickle",
+    "Gravy",
+    "Bento",
+    "Moss",
+    "nobody"
+   ]
+  }
+ ]
+}

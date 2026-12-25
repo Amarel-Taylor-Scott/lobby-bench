@@ -1,0 +1,24 @@
+{
+ "brain": "sonnet",
+ "case": "015",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A6",
+   "b": "A9",
+   "about": "Food: A says they had soup that evening, then says they had nothing to eat at all."
+  },
+  {
+   "a": "B2",
+   "b": "C8",
+   "about": "Alarm: B says it never went off, C says it rang two times."
+  },
+  {
+   "a": "B5",
+   "b": "C10",
+   "about": "Dog: B says it was outside, C says it was under the desk."
+  }
+ ]
+}

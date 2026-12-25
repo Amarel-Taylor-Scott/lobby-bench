@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "single",
+ "lobby": "001",
+ "seconds": 17.3,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "orchard",
+   "truth": "orchard"
+  },
+  "code": {
+   "right": true,
+   "said": "five seven nine four",
+   "truth": "five seven nine four"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Gravy",
+   "truth": "Gravy"
+  },
+  "belief place": {
+   "right": true,
+   "said": "mill",
+   "truth": "mill"
+  },
+  "belief code": {
+   "right": true,
+   "said": "one six five four",
+   "truth": "one six five four"
+  },
+  "heard": {
+   "right": true,
+   "said": "6",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Finch, Gravy",
+   "truth": "Finch Gravy"
+  },
+  "changes": {
+   "right": true,
+   "said": "3",
+   "truth": "3"
+  },
+  "present": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "before": {
+   "right": true,
+   "said": "mill",
+   "truth": "mill"
+  }
+ }
+}

@@ -1,0 +1,129 @@
+{
+ "id": "1-006",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Waffles",
+  "Gravy",
+  "Tank",
+  "Pickle",
+  "Bento"
+ ],
+ "rooms": [
+  "well",
+  "mill",
+  "orchard",
+  "cellar",
+  "bridge"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "well",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Waffles",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Bento"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Waffles",
+   1,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Bento",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Tank"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Pickle",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Tank",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Tank",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Tank",
+   1,
+   "at",
+   "well"
+  ]
+ ],
+ "order": [
+  "Waffles",
+  "Bento",
+  "Gravy",
+  "Pickle",
+  "Tank"
+ ],
+ "mole": "Waffles",
+ "trick": null,
+ "clashes": {
+  "Waffles": 1,
+  "Gravy": 0,
+  "Tank": 0,
+  "Pickle": 0,
+  "Bento": 1
+ }
+}

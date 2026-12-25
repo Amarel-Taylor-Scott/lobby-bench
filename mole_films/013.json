@@ -1,0 +1,185 @@
+{
+ "id": "013",
+ "players": {
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Bento there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "bento"
+   ],
+   "say": "Okay so I was, I was at the bridge, and Bento, yeah, Bento was there, chewing super loud."
+  },
+  {
+   "i": 1,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "finch"
+   ],
+   "say": "Me? Tower. Doing my princess thing, and Finch was up there too, ruining my dramatic gazing with, like, nonstop talking."
+  },
+  {
+   "i": 2,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower"
+   ],
+   "say": "Mm. I was at the tower."
+  },
+  {
+   "i": 3,
+   "who": "Rook",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill"
+   ],
+   "say": "Uh, mill. Just me, nobody else, and no, your jokes won't help, I'm winning this."
+  },
+  {
+   "i": 4,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "finch"
+   ],
+   "say": "Mmf, hang on, chewing. Okay, bridge. I was at the bridge and saw Finch there, talking my ear off."
+  }
+ ],
+ "case": {
+  "id": "0-013",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Rook",
+   "Bento",
+   "Dot",
+   "Pickle",
+   "Finch"
+  ],
+  "rooms": [
+   "bridge",
+   "chapel",
+   "tower",
+   "mill"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "chapel",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Finch",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Finch",
+    0,
+    "with",
+    "Bento"
+   ],
+   [
+    "Pickle",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Pickle",
+    0,
+    "with",
+    "Finch"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Rook",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Rook",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Bento",
+    0,
+    "with",
+    "Finch"
+   ]
+  ],
+  "order": [
+   "Finch",
+   "Pickle",
+   "Dot",
+   "Rook",
+   "Bento"
+  ],
+  "mole": "Pickle",
+  "reason": {
+   "kind": "with",
+   "who": "Finch",
+   "claimed": "tower",
+   "really": "bridge",
+   "witness": "Bento",
+   "say": "Pickle says Finch was at the tower. But Bento saw Finch at the bridge."
+  },
+  "trick": null,
+  "clashes": {
+   "Rook": 0,
+   "Bento": 0,
+   "Dot": 0,
+   "Pickle": 1,
+   "Finch": 1
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-001",
+ "level": 2,
+ "right": true,
+ "said": "Sable",
+ "mole": "Sable",
+ "because": "Sable says she was at the barn with Rook in the middle, but Rook says he was at the barn with nobody else, so one of them is lying; Rook can't be the mole because Sable's truthful claim would put him at the barn, not the orchard, so Sable is the mole and her middle-moment claim is the lie.",
+ "seconds": 19.1,
+ "tokens": 1595
+}

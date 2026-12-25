@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-006",
+ "level": 2,
+ "right": true,
+ "said": "Sable",
+ "mole": "Sable",
+ "because": "Sable's claim to have been at the mill with Pickle at the end contradicts Pickle's claim to have been alone, and Pickle cannot be the mole because a truthful Sable would place him at the mill instead of alone at the well.",
+ "seconds": 15.2,
+ "tokens": 740
+}

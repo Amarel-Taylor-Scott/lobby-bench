@@ -1,0 +1,117 @@
+{
+ "id": "1-007",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Sable",
+  "Juno",
+  "Bento",
+  "Finch",
+  "Waffles"
+ ],
+ "rooms": [
+  "cellar",
+  "orchard",
+  "barn",
+  "bridge",
+  "well"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "cellar",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Waffles",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Waffles",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Bento",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Finch"
+  ],
+  [
+   "Sable",
+   0,
+   "with",
+   "Waffles"
+  ]
+ ],
+ "order": [
+  "Waffles",
+  "Juno",
+  "Finch",
+  "Bento",
+  "Sable"
+ ],
+ "mole": "Bento",
+ "trick": "Bento",
+ "clashes": {
+  "Sable": 1,
+  "Juno": 0,
+  "Bento": 2,
+  "Finch": 0,
+  "Waffles": 1
+ }
+}

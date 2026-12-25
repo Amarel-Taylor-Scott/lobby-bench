@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "1-006",
+ "level": 1,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Waffles and Bento contradict each other about the beginning, and if Bento were the mole, Waffles' true statement would put Bento at the orchard instead of the well, so Waffles must be the liar.",
+ "seconds": 11.5,
+ "tokens": 545
+}

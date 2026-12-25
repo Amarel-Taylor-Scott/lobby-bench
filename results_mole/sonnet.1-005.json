@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "1-005",
+ "level": 1,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook's claim of being with Waffles at the well at the end contradicts Waffles being alone, and if Waffles were the mole, Rook's truthful account would put Waffles at the well instead of the mill, so Rook is the liar.",
+ "seconds": 13.7,
+ "tokens": 686
+}

@@ -1,0 +1,29 @@
+{
+ "brain": "haiku",
+ "case": "014",
+ "real": 5,
+ "found": 4,
+ "false": 0,
+ "said": [
+  {
+   "a": "A6",
+   "b": "B3",
+   "about": "Weather: A says it was dry, B says snow was coming down."
+  },
+  {
+   "a": "A9",
+   "b": "B8",
+   "about": "Number of boxes in the store room: A says four, B says half a dozen (six)."
+  },
+  {
+   "a": "B6",
+   "b": "C7",
+   "about": "Entrance used: B says the little door at the side, C says the door at the back."
+  },
+  {
+   "a": "A8",
+   "b": "A12",
+   "about": "Dog's whereabouts that evening (within Interview A): A8 says the dog was at the animal doctor, A12 says the dog was outside in the yard."
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-008",
+ "level": 3,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Waffles and Gravy contradict each other about the beginning, and since Gravy cannot be the mole (his being at the well would make Waffles's truthful claim that he was at the mill with Gravy false), Waffles must be the one lying about the lantern moment.",
+ "seconds": 37.4,
+ "tokens": 7067
+}

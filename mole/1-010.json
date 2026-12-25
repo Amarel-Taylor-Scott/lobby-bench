@@ -1,0 +1,111 @@
+{
+ "id": "1-010",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Rook",
+  "Sable",
+  "Juno",
+  "Finch",
+  "Waffles"
+ ],
+ "rooms": [
+  "cellar",
+  "orchard",
+  "mill",
+  "tower",
+  "chapel"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "tower",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Finch",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Finch",
+   1,
+   "with",
+   "Sable"
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Sable",
+   1,
+   "with",
+   "Finch"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Rook",
+   0,
+   "with",
+   "Sable"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Rook",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "orchard"
+  ]
+ ],
+ "order": [
+  "Finch",
+  "Sable",
+  "Waffles",
+  "Rook",
+  "Juno"
+ ],
+ "mole": "Rook",
+ "trick": "Rook",
+ "clashes": {
+  "Rook": 3,
+  "Sable": 1,
+  "Juno": 0,
+  "Finch": 1,
+  "Waffles": 1
+ }
+}

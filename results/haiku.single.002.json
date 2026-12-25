@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "single",
+ "lobby": "002",
+ "seconds": 12.1,
+ "answers": {
+  "plan": {
+   "right": false,
+   "said": "Hit the bridge first, all together",
+   "truth": "bridge"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  },
+  "code": {
+   "right": true,
+   "said": "two one nine four",
+   "truth": "two one nine four"
+  },
+  "truth": {
+   "right": true,
+   "said": "Rook",
+   "truth": "Rook"
+  },
+  "claim": {
+   "right": true,
+   "said": "Bento",
+   "truth": "Bento"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "items": {
+   "right": true,
+   "said": "Juno",
+   "truth": "Juno"
+  },
+  "count": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "order": {
+   "right": true,
+   "said": "Iris",
+   "truth": "Iris"
+  }
+ }
+}

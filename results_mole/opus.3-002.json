@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-002",
+ "level": 3,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch claims he was alone at the orchard in the middle, but Juno was there, and Juno cannot be the lying mole because Iris was with Juno while the mole was alone.",
+ "seconds": 11.6,
+ "tokens": 509
+}

@@ -1,0 +1,264 @@
+{
+ "id": "4-000",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Sable",
+  "Iris",
+  "Bento",
+  "Dot",
+  "Tank",
+  "Juno",
+  "Moss",
+  "Pickle",
+  "Finch",
+  "Waffles",
+  "Rook"
+ ],
+ "rooms": [
+  "bridge",
+  "barn",
+  "mill",
+  "cellar",
+  "chapel",
+  "orchard"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "barn",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Iris",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Iris",
+   2,
+   "at",
+   "cellar"
+  ],
+  [
+   "Iris",
+   3,
+   "at",
+   "barn"
+  ],
+  [
+   "Iris",
+   3,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Tank"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "bridge"
+  ],
+  [
+   "Waffles",
+   2,
+   "with",
+   "Tank"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Juno"
+  ],
+  [
+   "Pickle",
+   3,
+   "at",
+   "orchard"
+  ],
+  [
+   "Tank",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Tank",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Tank",
+   1,
+   "with",
+   "Rook"
+  ],
+  [
+   "Tank",
+   2,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "chapel"
+  ],
+  [
+   "Bento",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Bento",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Bento",
+   3,
+   "at",
+   "mill"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Bento"
+  ],
+  [
+   "Rook",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Sable"
+  ],
+  [
+   "Finch",
+   3,
+   "with",
+   "Rook"
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Finch"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Dot",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Dot",
+   2,
+   "at",
+   "chapel"
+  ],
+  [
+   "Dot",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Dot",
+   3,
+   "at",
+   "mill"
+  ],
+  [
+   "Sable",
+   0,
+   "with",
+   "Iris"
+  ],
+  [
+   "Sable",
+   1,
+   "with",
+   "Iris"
+  ],
+  [
+   "Sable",
+   3,
+   "at",
+   "orchard"
+  ]
+ ],
+ "order": [
+  "Iris",
+  "Juno",
+  "Waffles",
+  "Pickle",
+  "Tank",
+  "Bento",
+  "Rook",
+  "Finch",
+  "Moss",
+  "Dot",
+  "Sable"
+ ],
+ "mole": "Dot",
+ "trick": "Dot",
+ "clashes": {
+  "Sable": 1,
+  "Iris": 1,
+  "Bento": 0,
+  "Dot": 2,
+  "Tank": 0,
+  "Juno": 0,
+  "Moss": 0,
+  "Pickle": 0,
+  "Finch": 0,
+  "Waffles": 0,
+  "Rook": 0
+ }
+}

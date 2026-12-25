@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "4-006",
+ "level": 4,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "Pickle claims Rook was with him at the well after the second bell, but Rook says he was alone, and Rook cannot be the mole because Pickle's statement would then be true and put Rook at the well instead of alone at the cellar.",
+ "seconds": 15.0,
+ "tokens": 716
+}

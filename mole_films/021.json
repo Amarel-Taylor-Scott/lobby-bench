@@ -1,0 +1,185 @@
+{
+ "id": "021",
+ "players": {
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "juno"
+   ],
+   "say": "Buddy! I was at the chapel, big as life, and I saw Juno there. Hi again, buddy!"
+  },
+  {
+   "i": 1,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard"
+   ],
+   "say": "Orchard. Just me. Very quiet. Nearly napped."
+  },
+  {
+   "i": 2,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "juno"
+   ],
+   "say": "Uh, I was at the bridge, looking legendary. Saw Juno there, probably admiring me."
+  },
+  {
+   "i": 3,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the bridge; saw Gravy there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "bridge",
+    "gravy"
+   ],
+   "say": "Okay, listen up, I was at the bridge, and I saw Gravy there. Posing. Obviously."
+  },
+  {
+   "i": 4,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; says nothing about others. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel"
+   ],
+   "say": "So I was, I was at the chapel, okay, chapel, that's me, that's where I was!"
+  }
+ ],
+ "case": {
+  "id": "0-021",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Juno",
+   "Tank",
+   "Moss",
+   "Gravy",
+   "Finch"
+  ],
+  "rooms": [
+   "chapel",
+   "bridge",
+   "orchard",
+   "mill"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "mill",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Tank",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Tank",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Moss",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Moss",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Gravy",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Gravy",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "bridge"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Gravy"
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "chapel"
+   ]
+  ],
+  "order": [
+   "Tank",
+   "Moss",
+   "Gravy",
+   "Juno",
+   "Finch"
+  ],
+  "mole": "Tank",
+  "reason": {
+   "kind": "with",
+   "who": "Juno",
+   "claimed": "chapel",
+   "really": "bridge",
+   "witness": "Gravy",
+   "say": "Tank says Juno was at the chapel. But Gravy saw Juno at the bridge."
+  },
+  "trick": null,
+  "clashes": {
+   "Juno": 1,
+   "Tank": 1,
+   "Moss": 0,
+   "Gravy": 0,
+   "Finch": 0
+  }
+ }
+}

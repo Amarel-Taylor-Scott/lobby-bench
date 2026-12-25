@@ -1,0 +1,161 @@
+{
+ "id": "3-001",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Moss",
+  "Juno",
+  "Pickle",
+  "Finch",
+  "Rook",
+  "Iris",
+  "Waffles",
+  "Sable",
+  "Gravy"
+ ],
+ "rooms": [
+  "mill",
+  "well",
+  "barn",
+  "chapel",
+  "tower",
+  "cellar"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "chapel",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Iris",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Iris",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Iris",
+   2,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Iris"
+  ],
+  [
+   "Juno",
+   1,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Pickle",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Juno"
+  ],
+  [
+   "Moss",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Moss",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Moss",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Sable"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Finch",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Sable",
+   2,
+   "with",
+   "Moss"
+  ]
+ ],
+ "order": [
+  "Iris",
+  "Gravy",
+  "Juno",
+  "Pickle",
+  "Rook",
+  "Moss",
+  "Finch",
+  "Sable",
+  "Waffles"
+ ],
+ "mole": "Juno",
+ "trick": null,
+ "clashes": {
+  "Moss": 0,
+  "Juno": 0,
+  "Pickle": 0,
+  "Finch": 0,
+  "Rook": 0,
+  "Iris": 0,
+  "Waffles": 0,
+  "Sable": 0,
+  "Gravy": 0
+ }
+}

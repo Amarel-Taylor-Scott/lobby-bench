@@ -1,0 +1,24 @@
+{
+ "brain": "opus",
+ "case": "015",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A6",
+   "b": "A9",
+   "about": "A says they ate soup that evening, but later says they had nothing at all to eat that evening."
+  },
+  {
+   "a": "B2",
+   "b": "C8",
+   "about": "B says the alarm never went off; C says it rang two times."
+  },
+  {
+   "a": "B5",
+   "b": "C10",
+   "about": "B says the dog was outside; C says it was under the desk."
+  }
+ ]
+}

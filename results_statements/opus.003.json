@@ -1,0 +1,24 @@
+{
+ "brain": "opus",
+ "case": "003",
+ "real": 2,
+ "found": 2,
+ "false": 0,
+ "said": [
+  {
+   "a": "A6",
+   "b": "B1",
+   "about": "whether the light in the corridor was burning"
+  },
+  {
+   "a": "B4",
+   "b": "B11",
+   "about": "who opened the store room: Oskar or Marta (within one interview)"
+  },
+  {
+   "a": "B11",
+   "b": "C5",
+   "about": "who opened the store room: Marta or Oskar"
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "017",
+ "players": {
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Rook there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "rook"
+   ],
+   "say": "Me? At the barn, being gorgeous, and there's Rook, squinting at hay like it beat him at something."
+  },
+  {
+   "i": 1,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Rook there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "rook"
+   ],
+   "say": "Okay, listen up, I was at the cellar, and Rook was there. Write that down, people. Chop chop."
+  },
+  {
+   "i": 2,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower"
+   ],
+   "say": "Mm, hang on, chewing. I was at the tower, just me and my sandwich. Mmf. Not another soul."
+  },
+  {
+   "i": 3,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn"
+   ],
+   "say": "I was, I was at the barn, okay, I was at the barn, totally alone, just me, super alone."
+  },
+  {
+   "i": 4,
+   "who": "Rook",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "juno"
+   ],
+   "say": "Uh, cellar. I was at the cellar, saw Juno there, bossing the shelves around. And winning, which, honestly, annoyed me."
+  }
+ ],
+ "case": {
+  "id": "0-017",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Finch",
+   "Rook",
+   "Pickle",
+   "Bento",
+   "Juno"
+  ],
+  "rooms": [
+   "tower",
+   "mill",
+   "barn",
+   "cellar"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "mill",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Pickle",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Pickle",
+    0,
+    "with",
+    "Rook"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Rook"
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Bento",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Finch",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Rook",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Rook",
+    0,
+    "with",
+    "Juno"
+   ]
+  ],
+  "order": [
+   "Pickle",
+   "Juno",
+   "Bento",
+   "Finch",
+   "Rook"
+  ],
+  "mole": "Pickle",
+  "reason": {
+   "kind": "with",
+   "who": "Rook",
+   "claimed": "barn",
+   "really": "cellar",
+   "witness": "Juno",
+   "say": "Pickle says Rook was at the barn. But Juno saw Rook at the cellar."
+  },
+  "trick": "Pickle",
+  "clashes": {
+   "Finch": 1,
+   "Rook": 1,
+   "Pickle": 2,
+   "Bento": 0,
+   "Juno": 0
+  }
+ }
+}

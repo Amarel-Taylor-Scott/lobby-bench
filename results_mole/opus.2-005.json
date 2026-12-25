@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-005",
+ "level": 2,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch's claim that Iris was with him at the chapel at the end contradicts Iris's claim that she was alone, and Iris cannot be the mole because a truthful Finch would place her at the chapel instead of alone at the orchard.",
+ "seconds": 21.7,
+ "tokens": 726
+}

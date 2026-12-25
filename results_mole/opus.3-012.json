@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-012",
+ "level": 3,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook claims he was at the bridge with Finch at the end, but Finch was there alone, and Finch cannot be the liar because Rook's statement would then have to be true and would place Finch at the bridge instead of the barn.",
+ "seconds": 9.9,
+ "tokens": 533
+}

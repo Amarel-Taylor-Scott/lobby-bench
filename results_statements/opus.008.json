@@ -1,0 +1,44 @@
+{
+ "brain": "opus",
+ "case": "008",
+ "real": 5,
+ "found": 5,
+ "false": 0,
+ "said": [
+  {
+   "a": "A4",
+   "b": "C8",
+   "about": "When the store room was opened: ten past eight vs quarter to eleven"
+  },
+  {
+   "a": "A5",
+   "b": "C6",
+   "about": "Colour of the van: red vs white"
+  },
+  {
+   "a": "A6",
+   "b": "B1",
+   "about": "Which door was used: side door vs back door"
+  },
+  {
+   "a": "A8",
+   "b": "A11",
+   "about": "Food that evening, within one interview: nothing at all vs pizza"
+  },
+  {
+   "a": "A11",
+   "b": "C9",
+   "about": "Food that evening: pizza vs nothing at all"
+  },
+  {
+   "a": "A9",
+   "b": "C2",
+   "about": "Where the key was: on the hook by the door vs in the drawer"
+  },
+  {
+   "a": "B4",
+   "b": "C2",
+   "about": "Where the key was beforehand: on the hook by the door vs in the drawer"
+  }
+ ]
+}

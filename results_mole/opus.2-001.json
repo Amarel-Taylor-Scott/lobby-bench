@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-001",
+ "level": 2,
+ "right": true,
+ "said": "Sable",
+ "mole": "Sable",
+ "because": "Sable claims to have been at the barn with Rook in the middle, but Rook says he was alone there, and Rook cannot be the liar because Sable's statement would then be true and place Rook at the barn instead of the orchard.",
+ "seconds": 15.8,
+ "tokens": 568
+}

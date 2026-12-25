@@ -1,0 +1,29 @@
+{
+ "brain": "sonnet",
+ "case": "018",
+ "real": 5,
+ "found": 4,
+ "false": 0,
+ "said": [
+  {
+   "a": "A1",
+   "b": "B9",
+   "about": "Whether the alarm went off: A says it rang twice, B says it never went off."
+  },
+  {
+   "a": "A7",
+   "b": "B5",
+   "about": "When the store room was opened: not quite eleven versus shortly after eight."
+  },
+  {
+   "a": "A9",
+   "b": "B4",
+   "about": "Who opened the store room: Marta versus Oskar (C3 also says Oskar)."
+  },
+  {
+   "a": "B3",
+   "b": "C1",
+   "about": "Whether the corridor light was on or off."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "session",
+ "lobby": "015",
+ "seconds": 6.0,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "well",
+   "truth": "well"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  },
+  "code": {
+   "right": true,
+   "said": "seven two five one",
+   "truth": "seven two five one"
+  },
+  "truth": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  },
+  "claim": {
+   "right": true,
+   "said": "Dot",
+   "truth": "Dot"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "items": {
+   "right": true,
+   "said": "Finch",
+   "truth": "Finch"
+  },
+  "count": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "order": {
+   "right": true,
+   "said": "Dot",
+   "truth": "Dot"
+  }
+ }
+}

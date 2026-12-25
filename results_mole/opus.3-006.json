@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-006",
+ "level": 3,
+ "right": true,
+ "said": "Tank",
+ "mole": "Tank",
+ "because": "Tank's claim that Rook was with him at the chapel at the end contradicts Rook's statement that he was alone, and Rook cannot be the mole because Tank would then be truthful and Rook would have been at the chapel, not alone at the well.",
+ "seconds": 15.9,
+ "tokens": 663
+}

@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "single",
+ "lobby": "018",
+ "seconds": 27.0,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "orchard",
+   "truth": "orchard"
+  },
+  "code": {
+   "right": true,
+   "said": "nine four five one",
+   "truth": "nine four five one"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Juno",
+   "truth": "Juno"
+  },
+  "belief place": {
+   "right": true,
+   "said": "chapel",
+   "truth": "chapel"
+  },
+  "belief code": {
+   "right": true,
+   "said": "six seven two nine",
+   "truth": "six seven two nine"
+  },
+  "heard": {
+   "right": false,
+   "said": "5",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Dot",
+   "truth": "Dot"
+  },
+  "changes": {
+   "right": true,
+   "said": "2",
+   "truth": "2"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "chapel",
+   "truth": "chapel"
+  }
+ }
+}

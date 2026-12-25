@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "4-012",
+ "level": 4,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch's claim to have been at the mill with Pickle contradicts Pickle being alone, and Pickle cannot be the mole because Finch's account would then place Pickle away from the bridge.",
+ "seconds": 15.2,
+ "tokens": 930
+}

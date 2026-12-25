@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "4-006",
+ "level": 4,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "Pickle says Rook was with him at the well after the second bell, but Rook (who must be truthful, since the only way Rook could be the mole is if he were at the well, which contradicts the mole being alone at the cellar) says nobody else was with him, so Pickle is the one lying about his second-bell position, which places him at the cellar alone.",
+ "seconds": 24.8,
+ "tokens": 4972
+}

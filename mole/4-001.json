@@ -1,0 +1,228 @@
+{
+ "id": "4-001",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Dot",
+  "Iris",
+  "Rook",
+  "Tank",
+  "Finch",
+  "Waffles",
+  "Moss",
+  "Gravy",
+  "Pickle",
+  "Sable",
+  "Juno"
+ ],
+ "rooms": [
+  "cellar",
+  "mill",
+  "well",
+  "orchard",
+  "chapel",
+  "bridge"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "chapel",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Finch",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Finch",
+   3,
+   "at",
+   "mill"
+  ],
+  [
+   "Finch",
+   3,
+   "with",
+   "Iris"
+  ],
+  [
+   "Dot",
+   0,
+   "with",
+   "Rook"
+  ],
+  [
+   "Dot",
+   2,
+   "with",
+   "Moss"
+  ],
+  [
+   "Dot",
+   3,
+   "alone",
+   ""
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Gravy",
+   3,
+   "at",
+   "cellar"
+  ],
+  [
+   "Sable",
+   0,
+   "with",
+   "Iris"
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Sable",
+   1,
+   "with",
+   "Juno"
+  ],
+  [
+   "Sable",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Pickle",
+   3,
+   "at",
+   "orchard"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "mill"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Juno",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Juno",
+   2,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Dot"
+  ],
+  [
+   "Moss",
+   3,
+   "at",
+   "well"
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "orchard"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Waffles",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Waffles",
+   3,
+   "with",
+   "Juno"
+  ],
+  [
+   "Iris",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Tank",
+   2,
+   "at",
+   "chapel"
+  ],
+  [
+   "Tank",
+   3,
+   "at",
+   "orchard"
+  ]
+ ],
+ "order": [
+  "Finch",
+  "Dot",
+  "Gravy",
+  "Sable",
+  "Pickle",
+  "Juno",
+  "Moss",
+  "Rook",
+  "Waffles",
+  "Iris",
+  "Tank"
+ ],
+ "mole": "Sable",
+ "trick": null,
+ "clashes": {
+  "Dot": 0,
+  "Iris": 0,
+  "Rook": 0,
+  "Tank": 0,
+  "Finch": 0,
+  "Waffles": 0,
+  "Moss": 0,
+  "Gravy": 0,
+  "Pickle": 0,
+  "Sable": 1,
+  "Juno": 1
+ }
+}

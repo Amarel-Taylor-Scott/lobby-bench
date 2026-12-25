@@ -1,0 +1,24 @@
+{
+ "brain": "opus",
+ "case": "012",
+ "real": 3,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "B3",
+   "about": "Which door was used: the little side door or the main entrance"
+  },
+  {
+   "a": "A5",
+   "b": "B5",
+   "about": "State of the corridor light: not burning (C1 says the same as A5) or flickering"
+  },
+  {
+   "a": "B1",
+   "b": "C6",
+   "about": "When the store room was opened: quarter to eleven or ten past eight"
+  }
+ ]
+}

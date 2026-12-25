@@ -1,0 +1,184 @@
+{
+ "id": "2-004",
+ "level": 2,
+ "seed": 1,
+ "players": [
+  "Finch",
+  "Waffles",
+  "Bento",
+  "Sable",
+  "Rook",
+  "Pickle",
+  "Juno"
+ ],
+ "rooms": [
+  "tower",
+  "cellar",
+  "well",
+  "orchard",
+  "mill"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "tower",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Finch",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Finch",
+   0,
+   "with",
+   "Sable"
+  ],
+  [
+   "Finch",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Finch",
+   2,
+   "at",
+   "well"
+  ],
+  [
+   "Finch",
+   2,
+   "with",
+   "Rook"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Bento",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Bento",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Rook",
+   0,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Juno",
+   2,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Sable"
+  ],
+  [
+   "Pickle",
+   2,
+   "with",
+   "Juno"
+  ],
+  [
+   "Waffles",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Waffles",
+   0,
+   "with",
+   "Sable"
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Waffles",
+   1,
+   "with",
+   "Rook"
+  ],
+  [
+   "Waffles",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Waffles",
+   2,
+   "alone",
+   ""
+  ]
+ ],
+ "order": [
+  "Finch",
+  "Bento",
+  "Rook",
+  "Sable",
+  "Juno",
+  "Pickle",
+  "Waffles"
+ ],
+ "mole": "Waffles",
+ "trick": null,
+ "clashes": {
+  "Finch": 0,
+  "Waffles": 1,
+  "Bento": 0,
+  "Sable": 0,
+  "Rook": 0,
+  "Pickle": 0,
+  "Juno": 1
+ }
+}

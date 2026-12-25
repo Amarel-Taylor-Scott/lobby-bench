@@ -1,0 +1,191 @@
+{
+ "id": "012",
+ "players": {
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "juno"
+   ],
+   "say": "Me? Top of the tower, obviously, looking heroic. Juno was there, probably taking notes on how amazing I am."
+  },
+  {
+   "i": 1,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; saw Gravy there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower",
+    "gravy"
+   ],
+   "say": "Uh, yes, I was at the tower, and Gravy was there, posing. Somebody had to supervise that."
+  },
+  {
+   "i": 2,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the tower; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "tower"
+   ],
+   "say": "I was at the tower too, apparently in my own private version. Just me. Nobody else. Cozy."
+  },
+  {
+   "i": 3,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Waffles there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "waffles"
+   ],
+   "say": "Okay, focus. I was at the mill, and I saw Waffles there. Exactly there. Moving on."
+  },
+  {
+   "i": 4,
+   "who": "Waffles",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "iris"
+   ],
+   "say": "Oh! Me? I was at the mill, I saw Iris! Wait, am I doing this right? She looked super busy."
+  }
+ ],
+ "case": {
+  "id": "0-012",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Iris",
+   "Juno",
+   "Sable",
+   "Waffles",
+   "Gravy"
+  ],
+  "rooms": [
+   "well",
+   "tower",
+   "chapel",
+   "mill"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "well",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Gravy",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Gravy",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Gravy"
+   ],
+   [
+    "Sable",
+    0,
+    "at",
+    "tower"
+   ],
+   [
+    "Sable",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Waffles"
+   ],
+   [
+    "Waffles",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Waffles",
+    0,
+    "with",
+    "Iris"
+   ]
+  ],
+  "order": [
+   "Gravy",
+   "Juno",
+   "Sable",
+   "Iris",
+   "Waffles"
+  ],
+  "mole": "Sable",
+  "reason": {
+   "kind": "alone",
+   "claimed": "tower",
+   "witness": "Juno",
+   "other": "Gravy",
+   "say": "Sable says nobody else was at the tower. But Juno and Gravy were there together."
+  },
+  "trick": "Sable",
+  "clashes": {
+   "Iris": 0,
+   "Juno": 1,
+   "Sable": 2,
+   "Waffles": 0,
+   "Gravy": 1
+  }
+ }
+}

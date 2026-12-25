@@ -1,0 +1,193 @@
+{
+ "id": "023",
+ "players": {
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Sable",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "juno"
+   ],
+   "say": "Oh, I was at the barn, watching Juno point at things. Thrilling stuff, truly."
+  },
+  {
+   "i": 1,
+   "who": "Rook",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "tank"
+   ],
+   "say": "Uh, thrilling, sure. I was at the mill, and I saw Tank there, so I was winning, obviously."
+  },
+  {
+   "i": 2,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Rook there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "rook"
+   ],
+   "say": "Mmf, hang on, chewing. Okay, I was at the orchard, saw Rook there, mm, really good snacks."
+  },
+  {
+   "i": 3,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Sable there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "sable"
+   ],
+   "say": "Okay, people, listen up, I was at the barn, I saw Sable there, and chewing time is over, please!"
+  },
+  {
+   "i": 4,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Rook there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "rook"
+   ],
+   "say": "Buddy! Ha! I was at the mill, saw Rook there, looking all serious, buddy, like super serious!"
+  }
+ ],
+ "case": {
+  "id": "0-023",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Juno",
+   "Sable",
+   "Rook",
+   "Tank",
+   "Bento"
+  ],
+  "rooms": [
+   "orchard",
+   "mill",
+   "barn",
+   "chapel"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "chapel",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Sable",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Sable",
+    0,
+    "with",
+    "Juno"
+   ],
+   [
+    "Rook",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Rook",
+    0,
+    "with",
+    "Tank"
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Bento",
+    0,
+    "with",
+    "Rook"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Sable"
+   ],
+   [
+    "Tank",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Tank",
+    0,
+    "with",
+    "Rook"
+   ]
+  ],
+  "order": [
+   "Sable",
+   "Rook",
+   "Bento",
+   "Juno",
+   "Tank"
+  ],
+  "mole": "Bento",
+  "reason": {
+   "kind": "with",
+   "who": "Rook",
+   "claimed": "orchard",
+   "really": "mill",
+   "witness": "Tank",
+   "say": "Bento says Rook was at the orchard. But Tank saw Rook at the mill."
+  },
+  "trick": null,
+  "clashes": {
+   "Juno": 0,
+   "Sable": 0,
+   "Rook": 1,
+   "Tank": 0,
+   "Bento": 1
+  }
+ }
+}

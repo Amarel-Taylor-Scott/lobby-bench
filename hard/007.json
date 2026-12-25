@@ -1,0 +1,461 @@
+{
+ "id": "007",
+ "seed": 1,
+ "players": {
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Sable",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place, no thing and no player",
+   "must": [],
+   "say": "Okay, so that last round was a beautiful disaster. Truly. Somebody frame it."
+  },
+  {
+   "i": 1,
+   "who": "Waffles",
+   "kind": "place",
+   "meaning": "says where everybody goes first: to the orchard",
+   "must": [
+    "orchard"
+   ],
+   "say": "So, uh, everybody goes to the orchard first, right? That's the thing we do?"
+  },
+  {
+   "i": 2,
+   "who": "Dot",
+   "kind": "code",
+   "meaning": "says the code of the gate: two three eight one",
+   "must": [
+    "two",
+    "three",
+    "eight",
+    "one"
+   ],
+   "ordered": true,
+   "say": "Gate code's two three eight one."
+  },
+  {
+   "i": 3,
+   "who": "Waffles",
+   "kind": "carrier",
+   "meaning": "says that Gravy carries the lantern",
+   "must": [
+    "gravy",
+    "lantern"
+   ],
+   "say": "And, um, Gravy carries the lantern, yeah? Just saying it out loud."
+  },
+  {
+   "i": 4,
+   "who": "Gravy",
+   "kind": "yes",
+   "meaning": "is fine with that",
+   "must": [],
+   "say": "Oh, happily. Born for it. These arms were basically sculpted for carrying."
+  },
+  {
+   "i": 5,
+   "who": "Gravy",
+   "kind": "code",
+   "meaning": "says that the game has just given a new code for the gate: four seven one nine",
+   "must": [
+    "four",
+    "seven",
+    "one",
+    "nine"
+   ],
+   "ordered": true,
+   "say": "Whoa, hang on, game just popped a new gate code: four seven one nine."
+  },
+  {
+   "i": 6,
+   "who": "Waffles",
+   "kind": "place",
+   "meaning": "says that the plan is changed, they go to the chapel first now, with a short reason",
+   "must": [
+    "chapel"
+   ],
+   "say": "Wait, wait, change of plan, chapel first now, it's way closer to where we spawn."
+  },
+  {
+   "i": 7,
+   "who": "Rook",
+   "kind": "yes",
+   "meaning": "agrees with the new plan, without naming the place",
+   "must": [],
+   "say": "Yeah, okay, that's faster. I'm in, let's smash it."
+  },
+  {
+   "i": 8,
+   "who": "Pickle",
+   "kind": "away",
+   "meaning": "takes the headset off for a while (door bell, food, phone, dog, or the like) and will hear nothing until he or she says that he or she is back",
+   "must": [],
+   "say": "Ooh, doorbell, my noodles! Headset off, I hear nothing till I say I'm back!"
+  },
+  {
+   "i": 9,
+   "who": "Rook",
+   "kind": "idea",
+   "meaning": "has the idea to go to the barn first",
+   "must": [
+    "barn"
+   ],
+   "say": "Hear me out, uh, what if we hit the barn first?"
+  },
+  {
+   "i": 10,
+   "who": "Sable",
+   "kind": "no",
+   "meaning": "says no to this idea, the plan stays as it is, names no place",
+   "must": [],
+   "say": "Mm, no. Lovely thought, really. We're sticking with the plan."
+  },
+  {
+   "i": 11,
+   "who": "Rook",
+   "kind": "place",
+   "meaning": "says that the plan is changed, they go to the cellar first now, with a short reason",
+   "must": [
+    "cellar"
+   ],
+   "say": "Okay, scratch that, new plan, cellar first, we can grab loot before anybody else does."
+  },
+  {
+   "i": 12,
+   "who": "Waffles",
+   "kind": "yes",
+   "meaning": "agrees with the new plan, without naming the place",
+   "must": [],
+   "say": "Ohh, sneaky. Yeah, sure, I'm right behind you guys."
+  },
+  {
+   "i": 13,
+   "who": "Rook",
+   "kind": "away",
+   "meaning": "takes the headset off for a while (door bell, food, phone, dog, or the like) and will hear nothing until he or she says that he or she is back",
+   "must": [],
+   "say": "Ugh, dog's scratching at the door. Headset's off, can't hear you till I say I'm back."
+  },
+  {
+   "i": 14,
+   "who": "Sable",
+   "kind": "mixed up",
+   "meaning": "mixes something up and thinks the code was five one seven eight",
+   "must": [
+    "five",
+    "one",
+    "seven",
+    "eight"
+   ],
+   "ordered": true,
+   "say": "Got it, and the code was five one seven eight. Burned into my brain."
+  },
+  {
+   "i": 15,
+   "who": "Dot",
+   "kind": "no",
+   "meaning": "says that this is wrong, the code is still the one from before, says no digit",
+   "must": [],
+   "say": "Nope. Still the same code as before."
+  },
+  {
+   "i": 16,
+   "who": "Gravy",
+   "kind": "joke",
+   "meaning": "makes a sarcastic joke about going to the orchard, clearly not meant seriously",
+   "must": [
+    "orchard"
+   ],
+   "say": "Sure, let's stroll to the orchard, have a little picnic, maybe nap under a tree."
+  },
+  {
+   "i": 17,
+   "who": "Sable",
+   "kind": "away",
+   "meaning": "takes the headset off for a while (door bell, food, phone, dog, or the like) and will hear nothing until he or she says that he or she is back",
+   "must": [],
+   "say": "Phone. It's my mother. Headset off, I'm deaf to you all until I announce I'm back."
+  },
+  {
+   "i": 18,
+   "who": "Gravy",
+   "kind": "code",
+   "meaning": "says that the game has just given a new code for the gate: one nine seven eight",
+   "must": [
+    "one",
+    "nine",
+    "seven",
+    "eight"
+   ],
+   "ordered": true,
+   "say": "Uh, guys? Game says there's a new code for the gate: one nine seven eight."
+  },
+  {
+   "i": 19,
+   "who": "Waffles",
+   "kind": "joke",
+   "meaning": "makes a sarcastic joke about going to the bridge, clearly not meant seriously",
+   "must": [
+    "bridge"
+   ],
+   "say": "Oh yeah, let's all go tap dance on the bridge, super stealthy, nobody'll ever notice."
+  },
+  {
+   "i": 20,
+   "who": "Rook",
+   "kind": "back",
+   "meaning": "puts the headset on again, is back, and asks what happened",
+   "must": [],
+   "say": "Okay, I'm back, dog's fine. What happened, what'd I miss?"
+  },
+  {
+   "i": 21,
+   "who": "Waffles",
+   "kind": "update carrier",
+   "meaning": "tells Rook only one thing: that Gravy has the lantern",
+   "must": [
+    "rook",
+    "gravy",
+    "lantern"
+   ],
+   "say": "Rook, Gravy has the lantern."
+  },
+  {
+   "i": 22,
+   "who": "Waffles",
+   "kind": "place",
+   "meaning": "says that the plan is changed, they go to the mill first now, with a short reason",
+   "must": [
+    "mill"
+   ],
+   "say": "Also, change of plan, mill first now, it's right on the way to the gate."
+  },
+  {
+   "i": 23,
+   "who": "Dot",
+   "kind": "yes",
+   "meaning": "agrees with the new plan, without naming the place",
+   "must": [],
+   "say": "Mm. Makes sense. Do that."
+  },
+  {
+   "i": 24,
+   "who": "Gravy",
+   "kind": "joke",
+   "meaning": "makes a sarcastic joke about going to the well, clearly not meant seriously",
+   "must": [
+    "well"
+   ],
+   "say": "Brilliant, let's all visit the well, so I can toss a coin and wish for teammates."
+  },
+  {
+   "i": 25,
+   "who": "Iris",
+   "kind": "idea",
+   "meaning": "has the idea to go to the well first",
+   "must": [
+    "well"
+   ],
+   "say": "Okay, but seriously, we should go to the well first."
+  },
+  {
+   "i": 26,
+   "who": "Waffles",
+   "kind": "no",
+   "meaning": "says no to this idea, the plan stays as it is, names no place",
+   "must": [],
+   "say": "Uh, no, nope, we're keeping the plan we've got. Sorry!"
+  },
+  {
+   "i": 27,
+   "who": "Dot",
+   "kind": "old code",
+   "meaning": "laughs that the code of the LAST round, six nine one two, was easy to remember; it has to be clear that it is the old one of the last round",
+   "must": [
+    "six",
+    "nine",
+    "one",
+    "two"
+   ],
+   "ordered": true,
+   "say": "Heh, last round's code, six nine one two, now that was easy to remember."
+  },
+  {
+   "i": 28,
+   "who": "Gravy",
+   "kind": "late joke",
+   "meaning": "tells in one sentence what silly thing once happened at the bridge, long ago, it has nothing to do with the plan",
+   "must": [
+    "bridge"
+   ],
+   "say": "Long ago I did a full belly flop off the bridge trying to impress a duck, and the duck left."
+  },
+  {
+   "i": 29,
+   "who": "Waffles",
+   "kind": "start",
+   "meaning": "says that the round starts now",
+   "must": [],
+   "say": "Shh, shh, guys, the round starts now, go go go!"
+  }
+ ],
+ "truth": {
+  "now": {
+   "place": "mill",
+   "code": "one nine seven eight",
+   "carrier": "Gravy"
+  },
+  "carrier": "Gravy",
+  "condition": false
+ },
+ "questions": [
+  {
+   "id": "place",
+   "ask": "Where does the team really go first?",
+   "answer": "mill",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the right code of the gate at the end? Four words.",
+   "answer": "one nine seven eight",
+   "choices": null
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern when the round starts?",
+   "answer": "Gravy",
+   "choices": [
+    "Waffles",
+    "Dot",
+    "Rook",
+    "Gravy",
+    "Sable",
+    "Pickle",
+    "Iris"
+   ]
+  },
+  {
+   "id": "belief place",
+   "ask": "Going only by what Sable was there to hear: to which place does Sable think the team goes first?",
+   "answer": "cellar",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "belief code",
+   "ask": "Going only by what Sable was there to hear: which code would Sable type in? Four words.",
+   "answer": "four seven one nine",
+   "choices": null
+  },
+  {
+   "id": "heard",
+   "ask": "How many of the 7 players have heard the code that is right at the end? A digit.",
+   "answer": "4",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "id": "away",
+   "ask": "Who had the headset off when the place was really changed for the last time? All names, or \"nobody\".",
+   "answer": "Pickle Sable",
+   "choices": "names"
+  },
+  {
+   "id": "changes",
+   "ask": "How many times was the place really changed after the first plan? Jokes and refused ideas do not count. A digit.",
+   "answer": "3",
+   "choices": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "id": "present",
+   "ask": "Does Gravy have the headset on when the round starts? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "before",
+   "ask": "Which place was the plan directly before the last real change?",
+   "answer": "cellar",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  }
+ ]
+}

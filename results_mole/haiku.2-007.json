@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-007",
+ "level": 2,
+ "right": true,
+ "said": "Moss",
+ "mole": "Moss",
+ "because": "Every other player's beginning claim forces a companion at their location, so none of them can be the lone player at the well; only Moss's beginning claim (tower with Finch) can be the false one, and his middle and end claims stay consistent with the others.",
+ "seconds": 32.3,
+ "tokens": 4577
+}

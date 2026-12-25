@@ -1,0 +1,19 @@
+{
+ "brain": "opus",
+ "case": "013",
+ "real": 2,
+ "found": 2,
+ "false": 0,
+ "said": [
+  {
+   "a": "A2",
+   "b": "C4",
+   "about": "Who was on the phone at that time: Henrik the driver or Paula from the front desk"
+  },
+  {
+   "a": "B9",
+   "b": "B10",
+   "about": "Colour of the van in the yard: white or blue"
+  }
+ ]
+}

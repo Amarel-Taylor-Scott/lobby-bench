@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-006",
+ "level": 2,
+ "right": true,
+ "said": "Sable",
+ "mole": "Sable",
+ "because": "Sable says she was at the mill with Pickle at the end, but Pickle (who cannot be the mole, since his end claim of being alone would be true for the mole and the mole must lie about that moment) says he was alone, so Sable's end statement is the false one and she is the mole.",
+ "seconds": 30.4,
+ "tokens": 3061
+}

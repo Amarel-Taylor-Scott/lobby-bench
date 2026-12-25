@@ -1,0 +1,99 @@
+{
+ "id": "1-005",
+ "level": 1,
+ "seed": 1,
+ "players": [
+  "Juno",
+  "Waffles",
+  "Gravy",
+  "Rook",
+  "Tank"
+ ],
+ "rooms": [
+  "well",
+  "mill",
+  "cellar",
+  "barn",
+  "chapel"
+ ],
+ "moments": [
+  "at the beginning",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "mill",
+  "moment": 1
+ },
+ "statements": [
+  [
+   "Waffles",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Waffles",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Tank",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Juno",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Gravy",
+   0,
+   "with",
+   "Juno"
+  ],
+  [
+   "Gravy",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Rook",
+   0,
+   "at",
+   "well"
+  ],
+  [
+   "Rook",
+   1,
+   "at",
+   "well"
+  ],
+  [
+   "Rook",
+   1,
+   "with",
+   "Waffles"
+  ]
+ ],
+ "order": [
+  "Waffles",
+  "Tank",
+  "Juno",
+  "Gravy",
+  "Rook"
+ ],
+ "mole": "Rook",
+ "trick": null,
+ "clashes": {
+  "Juno": 0,
+  "Waffles": 1,
+  "Gravy": 0,
+  "Rook": 1,
+  "Tank": 0
+ }
+}

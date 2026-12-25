@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "007",
+ "seconds": 8.5,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "mill",
+   "truth": "mill"
+  },
+  "code": {
+   "right": true,
+   "said": "one nine seven eight",
+   "truth": "one nine seven eight"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Gravy",
+   "truth": "Gravy"
+  },
+  "belief place": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  },
+  "belief code": {
+   "right": true,
+   "said": "four seven one nine",
+   "truth": "four seven one nine"
+  },
+  "heard": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "away": {
+   "right": true,
+   "said": "Pickle, Sable",
+   "truth": "Pickle Sable"
+  },
+  "changes": {
+   "right": true,
+   "said": "3",
+   "truth": "3"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  }
+ }
+}

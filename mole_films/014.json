@@ -1,0 +1,176 @@
+{
+ "id": "014",
+ "players": {
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel"
+   ],
+   "say": "Chapel. Just me in there. Very peaceful, actually."
+  },
+  {
+   "i": 1,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Moss there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "moss"
+   ],
+   "say": "Buddy, I was at the chapel! Saw Moss in there, hi Moss, love ya, buddy."
+  },
+  {
+   "i": 2,
+   "who": "Rook",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "tank"
+   ],
+   "say": "Uh, chapel, and I saw Tank. Hard to miss, he's so loud. I'm winning this, by the way."
+  },
+  {
+   "i": 3,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: does not remember the place, but says nothing about others. As a clear statement",
+   "must": [],
+   "say": "Uh. Where was I? Don't remember. Sorry. Sleepy."
+  },
+  {
+   "i": 4,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the chapel; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "chapel",
+    "tank"
+   ],
+   "say": "Okay, focus, people. I was at the chapel, I saw Tank there, write that down. Stop smirking, you. Yes, you. Keep listening."
+  }
+ ],
+ "case": {
+  "id": "0-014",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Dot",
+   "Juno",
+   "Tank",
+   "Moss",
+   "Rook"
+  ],
+  "rooms": [
+   "bridge",
+   "cellar",
+   "chapel",
+   "orchard"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "cellar",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Dot",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Dot",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Tank",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Tank",
+    0,
+    "with",
+    "Moss"
+   ],
+   [
+    "Rook",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Rook",
+    0,
+    "with",
+    "Tank"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "chapel"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Tank"
+   ]
+  ],
+  "order": [
+   "Dot",
+   "Tank",
+   "Rook",
+   "Moss",
+   "Juno"
+  ],
+  "mole": "Dot",
+  "reason": {
+   "kind": "alone",
+   "claimed": "chapel",
+   "witness": "Juno",
+   "other": "Tank",
+   "say": "Dot says nobody else was at the chapel. But Juno and Tank were there together."
+  },
+  "trick": "Dot",
+  "clashes": {
+   "Dot": 3,
+   "Juno": 1,
+   "Tank": 1,
+   "Moss": 0,
+   "Rook": 1
+  }
+ }
+}

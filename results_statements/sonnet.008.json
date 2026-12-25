@@ -1,0 +1,34 @@
+{
+ "brain": "sonnet",
+ "case": "008",
+ "real": 5,
+ "found": 5,
+ "false": 0,
+ "said": [
+  {
+   "a": "A4",
+   "b": "C8",
+   "about": "When the store room was opened: ten past eight or quarter to eleven."
+  },
+  {
+   "a": "A5",
+   "b": "C6",
+   "about": "Colour of the van: red or white."
+  },
+  {
+   "a": "A6",
+   "b": "B1",
+   "about": "Which door was used: the side door or the back door."
+  },
+  {
+   "a": "A8",
+   "b": "A11",
+   "about": "Food that evening: nothing to eat, or pizza."
+  },
+  {
+   "a": "B4",
+   "b": "C2",
+   "about": "Where the key was beforehand: on the hook by the door or in the drawer."
+  }
+ ]
+}

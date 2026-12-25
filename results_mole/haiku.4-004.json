@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "4-004",
+ "level": 4,
+ "right": true,
+ "said": "Tank",
+ "mole": "Tank",
+ "because": "Tank and Waffles both place themselves at the orchard after the first bell, but Tank says he was alone there while Waffles says he was there, so one of them lies; only Tank's lie fits, since Waffles's claim is corroborated by Iris, and that leaves Tank alone at the well as the mole.",
+ "seconds": 20.8,
+ "tokens": 3564
+}

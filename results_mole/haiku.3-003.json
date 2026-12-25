@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-003",
+ "level": 3,
+ "right": true,
+ "said": "Gravy",
+ "mole": "Gravy",
+ "because": "Gravy and Finch both claim to be at the chapel at the end and cannot both be telling the truth, and Finch being the mole contradicts Moss, so Gravy is the only consistent choice, with his end claim being the lie and his other statements checking out.",
+ "seconds": 26.4,
+ "tokens": 3629
+}

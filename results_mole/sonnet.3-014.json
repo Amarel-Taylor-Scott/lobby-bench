@@ -1,0 +1,11 @@
+{
+ "brain": "sonnet",
+ "case": "3-014",
+ "level": 3,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "Pickle's claim of being at the bridge with Rook clashes with Rook being alone, and Rook cannot be the mole because a truthful Pickle would place him at the bridge instead of the barn.",
+ "seconds": 13.7,
+ "tokens": 979
+}

@@ -1,0 +1,58 @@
+{
+ "brain": "sonnet",
+ "mode": "single",
+ "lobby": "008",
+ "seconds": 18.8,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "barn",
+   "truth": "barn"
+  },
+  "code": {
+   "right": true,
+   "said": "two six seven eight",
+   "truth": "two six seven eight"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  },
+  "belief place": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  },
+  "belief code": {
+   "right": true,
+   "said": "seven two six three",
+   "truth": "seven two six three"
+  },
+  "heard": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "away": {
+   "right": true,
+   "said": "Gravy, Rook, Iris",
+   "truth": "Gravy Iris Rook"
+  },
+  "changes": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "bridge",
+   "truth": "bridge"
+  }
+ }
+}

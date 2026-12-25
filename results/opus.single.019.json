@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "019",
+ "seconds": 6.6,
+ "answers": {
+  "plan": {
+   "right": true,
+   "said": "chapel",
+   "truth": "chapel"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  },
+  "code": {
+   "right": true,
+   "said": "one seven six four",
+   "truth": "one seven six four"
+  },
+  "truth": {
+   "right": true,
+   "said": "Pickle",
+   "truth": "Pickle"
+  },
+  "claim": {
+   "right": true,
+   "said": "nobody",
+   "truth": "nobody"
+  },
+  "tone 1": {
+   "right": true,
+   "said": "no",
+   "truth": "no"
+  },
+  "tone 2": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "items": {
+   "right": true,
+   "said": "Waffles",
+   "truth": "Waffles"
+  },
+  "count": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "order": {
+   "right": true,
+   "said": "Tank",
+   "truth": "Tank"
+  }
+ }
+}

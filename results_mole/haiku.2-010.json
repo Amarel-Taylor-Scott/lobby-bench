@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-010",
+ "level": 2,
+ "right": true,
+ "said": "Finch",
+ "mole": "Finch",
+ "because": "Finch says Gravy was with him at the tower at the end, but Gravy says he was alone at the end, so one of them must be lying, and Gravy can't be the mole because Finch's truthful claim would place Gravy at the tower rather than alone at the cellar, which leaves Finch as the only consistent mole.",
+ "seconds": 20.6,
+ "tokens": 2723
+}

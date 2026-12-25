@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "4-004",
+ "level": 4,
+ "right": true,
+ "said": "Tank",
+ "mole": "Tank",
+ "because": "Tank's claim to be alone at the orchard after the first bell contradicts Waffles, who was also there, and Waffles can't be the mole because Iris truthfully says she was with him, so he was not alone at the well.",
+ "seconds": 10.8,
+ "tokens": 585
+}

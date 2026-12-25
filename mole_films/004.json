@@ -1,0 +1,191 @@
+{
+ "id": "004",
+ "players": {
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn"
+   ],
+   "say": "Me? I was, okay, I was at the barn, just me, nobody else in there."
+  },
+  {
+   "i": 1,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Tank there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "tank"
+   ],
+   "say": "I was at the mill, and I saw Tank there. Precisely there. Keep up, please."
+  },
+  {
+   "i": 2,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the mill; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "mill",
+    "iris"
+   ],
+   "say": "Yep, yep, mill! Saw Iris there, buddy, looking super serious as usual!"
+  },
+  {
+   "i": 3,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Rook there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "rook"
+   ],
+   "say": "Oh, I was at the barn, looking heroic, like, legendary. Rook was there, probably taking notes."
+  },
+  {
+   "i": 4,
+   "who": "Rook",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the barn; saw Gravy there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "barn",
+    "gravy"
+   ],
+   "say": "Uh, taking notes? No. I was at the barn, saw Gravy, and I totally beat Gravy there."
+  }
+ ],
+ "case": {
+  "id": "0-004",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Gravy",
+   "Iris",
+   "Tank",
+   "Finch",
+   "Rook"
+  ],
+  "rooms": [
+   "orchard",
+   "barn",
+   "tower",
+   "mill"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "orchard",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Finch",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Finch",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Tank"
+   ],
+   [
+    "Tank",
+    0,
+    "at",
+    "mill"
+   ],
+   [
+    "Tank",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Gravy",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Gravy",
+    0,
+    "with",
+    "Rook"
+   ],
+   [
+    "Rook",
+    0,
+    "at",
+    "barn"
+   ],
+   [
+    "Rook",
+    0,
+    "with",
+    "Gravy"
+   ]
+  ],
+  "order": [
+   "Finch",
+   "Iris",
+   "Tank",
+   "Gravy",
+   "Rook"
+  ],
+  "mole": "Finch",
+  "reason": {
+   "kind": "alone",
+   "claimed": "barn",
+   "witness": "Gravy",
+   "other": "Rook",
+   "say": "Finch says nobody else was at the barn. But Gravy and Rook were there together."
+  },
+  "trick": "Finch",
+  "clashes": {
+   "Gravy": 1,
+   "Iris": 0,
+   "Tank": 0,
+   "Finch": 2,
+   "Rook": 1
+  }
+ }
+}

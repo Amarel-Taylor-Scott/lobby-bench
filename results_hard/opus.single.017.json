@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "017",
+ "seconds": 13.1,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "barn",
+   "truth": "barn"
+  },
+  "code": {
+   "right": true,
+   "said": "seven five three nine",
+   "truth": "seven five three nine"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Waffles",
+   "truth": "Waffles"
+  },
+  "belief place": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  },
+  "belief code": {
+   "right": true,
+   "said": "two three five four",
+   "truth": "two three five four"
+  },
+  "heard": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "away": {
+   "right": true,
+   "said": "Iris, Gravy",
+   "truth": "Gravy Iris"
+  },
+  "changes": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  }
+ }
+}

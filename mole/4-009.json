@@ -1,0 +1,240 @@
+{
+ "id": "4-009",
+ "level": 4,
+ "seed": 1,
+ "players": [
+  "Iris",
+  "Gravy",
+  "Juno",
+  "Tank",
+  "Sable",
+  "Rook",
+  "Moss",
+  "Finch",
+  "Pickle",
+  "Bento",
+  "Dot"
+ ],
+ "rooms": [
+  "chapel",
+  "mill",
+  "bridge",
+  "barn",
+  "cellar",
+  "tower"
+ ],
+ "moments": [
+  "at the beginning",
+  "after the first bell",
+  "after the second bell",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "chapel",
+  "moment": 0
+ },
+ "statements": [
+  [
+   "Moss",
+   1,
+   "at",
+   "barn"
+  ],
+  [
+   "Moss",
+   2,
+   "at",
+   "cellar"
+  ],
+  [
+   "Moss",
+   2,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Bento",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Bento",
+   1,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Gravy",
+   0,
+   "at",
+   "cellar"
+  ],
+  [
+   "Iris",
+   1,
+   "at",
+   "tower"
+  ],
+  [
+   "Iris",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Iris",
+   2,
+   "at",
+   "tower"
+  ],
+  [
+   "Pickle",
+   0,
+   "with",
+   "Finch"
+  ],
+  [
+   "Pickle",
+   1,
+   "with",
+   "Rook"
+  ],
+  [
+   "Pickle",
+   2,
+   "at",
+   "cellar"
+  ],
+  [
+   "Rook",
+   0,
+   "with",
+   "Dot"
+  ],
+  [
+   "Rook",
+   2,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Dot",
+   1,
+   "at",
+   "mill"
+  ],
+  [
+   "Dot",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Dot",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Dot",
+   3,
+   "at",
+   "barn"
+  ],
+  [
+   "Tank",
+   0,
+   "at",
+   "bridge"
+  ],
+  [
+   "Tank",
+   0,
+   "with",
+   "Rook"
+  ],
+  [
+   "Tank",
+   3,
+   "with",
+   "Pickle"
+  ],
+  [
+   "Sable",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Sable",
+   0,
+   "alone",
+   ""
+  ],
+  [
+   "Sable",
+   1,
+   "at",
+   "chapel"
+  ],
+  [
+   "Sable",
+   2,
+   "at",
+   "barn"
+  ],
+  [
+   "Sable",
+   2,
+   "with",
+   "Dot"
+  ],
+  [
+   "Sable",
+   3,
+   "at",
+   "barn"
+  ],
+  [
+   "Finch",
+   0,
+   "at",
+   "barn"
+  ],
+  [
+   "Finch",
+   3,
+   "at",
+   "cellar"
+  ]
+ ],
+ "order": [
+  "Moss",
+  "Bento",
+  "Gravy",
+  "Juno",
+  "Iris",
+  "Pickle",
+  "Rook",
+  "Dot",
+  "Tank",
+  "Sable",
+  "Finch"
+ ],
+ "mole": "Sable",
+ "trick": null,
+ "clashes": {
+  "Iris": 0,
+  "Gravy": 0,
+  "Juno": 0,
+  "Tank": 0,
+  "Sable": 1,
+  "Rook": 0,
+  "Moss": 0,
+  "Finch": 1,
+  "Pickle": 0,
+  "Bento": 0,
+  "Dot": 0
+ }
+}

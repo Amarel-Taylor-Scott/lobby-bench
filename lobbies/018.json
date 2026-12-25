@@ -1,0 +1,387 @@
+{
+ "id": "018",
+ "seed": 1,
+ "players": {
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Dot",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Ugh, that last round, though. We just, like, ran in circles and then... poof. Dead."
+  },
+  {
+   "i": 1,
+   "who": "Bento",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Mmf, okay, can we start? Round's about to begin, and I've still got nachos."
+  },
+  {
+   "i": 2,
+   "who": "Bento",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the mill first",
+   "must": [
+    "mill"
+   ],
+   "say": "So, uh, hear me out, everybody hits the mill first. *crunch* Yeah?"
+  },
+  {
+   "i": 3,
+   "who": "Pickle",
+   "kind": "agree",
+   "meaning": "agrees with Bento",
+   "must": [
+    "bento"
+   ],
+   "say": "I'm with Bento. Never argue with a guy holding that much cheese."
+  },
+  {
+   "i": 4,
+   "who": "Juno",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: five two seven six",
+   "must": [
+    "five",
+    "two",
+    "seven",
+    "six"
+   ],
+   "ordered": true,
+   "say": "Okay, listen up, gate code is five, two, seven, six. Say it back in your heads, people."
+  },
+  {
+   "i": 5,
+   "who": "Rook",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the well: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "well"
+   ],
+   "say": "Oh sure, the well, brilliant. Let's all stand around it and make wishes while they flatten us."
+  },
+  {
+   "i": 6,
+   "who": "Bento",
+   "kind": "propose carrier",
+   "meaning": "wants Pickle to carry the lantern",
+   "must": [
+    "pickle",
+    "lantern"
+   ],
+   "say": "Pickle, you take the lantern, okay? My fingers are all greasy."
+  },
+  {
+   "i": 7,
+   "who": "Pickle",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Yes! I accept this glowing honor. I shall be everybody's favorite night-light."
+  },
+  {
+   "i": 8,
+   "who": "Rook",
+   "kind": "item",
+   "meaning": "says that he or she brings the map",
+   "must": [
+    "map"
+   ],
+   "say": "Fine, night-light, I've got the map. So try to keep up, I'm not losing again."
+  },
+  {
+   "i": 9,
+   "who": "Bento",
+   "kind": "item",
+   "meaning": "says that he or she brings the oil",
+   "must": [
+    "oil"
+   ],
+   "say": "And I'll bring the oil. The game oil! Not the, uh, chip oil."
+  },
+  {
+   "i": 10,
+   "who": "Dot",
+   "kind": "item",
+   "meaning": "says that he or she brings the ladder",
+   "must": [
+    "ladder"
+   ],
+   "say": "I've got the ladder."
+  },
+  {
+   "i": 11,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Juno picked up the key",
+   "must": [
+    "juno",
+    "key"
+   ],
+   "fixed": "Juno picked up the key.",
+   "say": "Juno picked up the key."
+  },
+  {
+   "i": 12,
+   "who": "Dot",
+   "kind": "false claim",
+   "meaning": "claims to have the key (this is wrong, the game message says that Juno has it; nobody corrects it)",
+   "must": [
+    "key"
+   ],
+   "say": "Um, pretty sure I have the key, guys."
+  },
+  {
+   "i": 13,
+   "who": "Juno",
+   "kind": "code correction",
+   "meaning": "corrects the code: not the one before, the right one is five two six seven. Says only the new code",
+   "must": [
+    "five",
+    "two",
+    "six",
+    "seven"
+   ],
+   "ordered": true,
+   "say": "Wait, wait, scratch what I said. It's five, two, six, seven. Got it, people?"
+  },
+  {
+   "i": 14,
+   "who": "Pickle",
+   "kind": "new place",
+   "meaning": "proposes to go to the tower first instead, and gives a short reason",
+   "must": [
+    "tower"
+   ],
+   "say": "Or, hmm, tower first? You can see everybody from up there, and I look majestic."
+  },
+  {
+   "i": 15,
+   "who": "Juno",
+   "kind": "yes to change",
+   "meaning": "thinks the new idea is better",
+   "must": [],
+   "say": "Huh. Okay, that's actually a better idea. I hate that it came from you."
+  },
+  {
+   "i": 16,
+   "who": "Bento",
+   "kind": "decide",
+   "meaning": "decides that the new idea is taken, without naming the place",
+   "must": [],
+   "say": "Mm! Sold. We're doing that. New plan, no take-backs."
+  },
+  {
+   "i": 17,
+   "who": "Dot",
+   "kind": "noise",
+   "meaning": "is distracted: a dog barks and he tells the dog to stop. Names no place and no thing of the game",
+   "must": [],
+   "say": "Hey, no! Quiet! Stop barking! Sorry, guys, he's yelling at the radiator again."
+  },
+  {
+   "i": 18,
+   "who": "Bento",
+   "kind": "reminder",
+   "meaning": "reminds the others how badly it went last time because nobody had the map. Does not say that he or she brings it",
+   "must": [
+    "map"
+   ],
+   "say": "Remember last time, when nobody had the map? We walked into the same bush, like, forever."
+  },
+  {
+   "i": 19,
+   "who": "Dot",
+   "kind": "old code",
+   "meaning": "laughs that the code of the LAST round, six nine seven five, was so easy to remember. It has to be clear that it is the old code of the last round",
+   "must": [
+    "six",
+    "nine",
+    "seven",
+    "five"
+   ],
+   "ordered": true,
+   "say": "Heh, and last round's code, six, nine, seven, five, why was that so easy to remember?"
+  },
+  {
+   "i": 20,
+   "who": "Bento",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the cellar, long ago, it has nothing to do with the plan",
+   "must": [
+    "cellar"
+   ],
+   "say": "Oh, oh, remember ages ago in the cellar, when I sneezed and scared myself so bad I fell over?"
+  },
+  {
+   "i": 21,
+   "who": "Bento",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Okay, okay, it's starting, it's starting! Everybody ready? Go, go, go!"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Bento",
+   "Dot",
+   "Pickle",
+   "Juno",
+   "Rook"
+  ],
+  "leader": "Bento",
+  "carrier": "Pickle",
+  "key": "Juno",
+  "false_claim": "Dot",
+  "code": "five two six seven",
+  "first": "tower",
+  "order_by": null,
+  "left": null,
+  "count": 5,
+  "items": {
+   "Rook": "map",
+   "Bento": "oil",
+   "Dot": "ladder"
+  },
+  "joke_place": "well",
+  "joker": "Rook",
+  "old_place": "mill"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "tower",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Pickle",
+   "choices": [
+    "Bento",
+    "Dot",
+    "Pickle",
+    "Juno",
+    "Rook"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "five two six seven",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Juno",
+   "choices": [
+    "Bento",
+    "Dot",
+    "Pickle",
+    "Juno",
+    "Rook"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "Dot",
+   "choices": [
+    "Bento",
+    "Dot",
+    "Pickle",
+    "Juno",
+    "Rook",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Pickle seriously want to go to the tower? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Rook seriously want to go to the well? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the map?",
+   "answer": "Rook",
+   "choices": [
+    "Bento",
+    "Dot",
+    "Pickle",
+    "Juno",
+    "Rook"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "5",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "nobody",
+   "choices": [
+    "Bento",
+    "Dot",
+    "Pickle",
+    "Juno",
+    "Rook",
+    "nobody"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "brain": "haiku",
+ "case": "011",
+ "real": 2,
+ "found": 1,
+ "false": 0,
+ "said": [
+  {
+   "a": "A7",
+   "b": "C6",
+   "about": "Time the store room was opened: A says 'not quite eleven', while C says 'ten past eight'."
+  }
+ ]
+}

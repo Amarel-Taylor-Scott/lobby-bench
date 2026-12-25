@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-006",
+ "level": 1,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Waffles and Bento contradict each other at the beginning: Waffles puts Bento at the orchard with him, while Bento says he was alone there, and since Bento can't be the mole (he would have been at the well, making Waffles's truthful claim false), Bento is truthful and Waffles must be the one lying about being at the orchard.",
+ "seconds": 27.7,
+ "tokens": 4795
+}

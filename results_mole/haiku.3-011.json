@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-011",
+ "level": 3,
+ "right": true,
+ "said": "Waffles",
+ "mole": "Waffles",
+ "because": "Waffles says that in the middle they were at the orchard with nobody else there, but Pickle (who must be truthful, since Pickle as mole would conflict with Iris's truthful claim of being with Pickle in the middle) also places themself at the orchard then, so Waffles is the one lying about the middle and actually alone at the mill.",
+ "seconds": 13.2,
+ "tokens": 1850
+}

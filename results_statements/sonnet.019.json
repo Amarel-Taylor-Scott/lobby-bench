@@ -1,0 +1,14 @@
+{
+ "brain": "sonnet",
+ "case": "019",
+ "real": 1,
+ "found": 1,
+ "false": 0,
+ "said": [
+  {
+   "a": "B4",
+   "b": "C4",
+   "about": "the weather: B says snow was coming down, C says it was raining"
+  }
+ ]
+}

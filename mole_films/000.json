@@ -1,0 +1,191 @@
+{
+ "id": "000",
+ "players": {
+  "Finch": {
+   "manner": "talks too fast, starts sentences again",
+   "voice": "Kenneth"
+  },
+  "Iris": {
+   "manner": "precise, a little impatient",
+   "voice": "Amy"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  },
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Gravy",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard"
+   ],
+   "say": "Me? Orchard. All mine, totally empty, just me looking heroic for, like, the entire audience of nobody."
+  },
+  {
+   "i": 1,
+   "who": "Bento",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Iris there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "iris"
+   ],
+   "say": "Mmf, uh, orchard. Saw Iris there, mm, she watched me drop half my sandwich."
+  },
+  {
+   "i": 2,
+   "who": "Iris",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Bento there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "bento"
+   ],
+   "say": "Orchard, yes. I saw Bento there, chewing. Loudly. Could we swallow before testifying, please?"
+  },
+  {
+   "i": 3,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Finch there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "finch"
+   ],
+   "say": "Okay, listen up, I was in the cellar, I saw Finch there, write that down, people."
+  },
+  {
+   "i": 4,
+   "who": "Finch",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Juno there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "juno"
+   ],
+   "say": "Yeah, cellar, I was, I was in the cellar, and Juno, I saw Juno, bossing the, the barrels around."
+  }
+ ],
+ "case": {
+  "id": "0-000",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Finch",
+   "Iris",
+   "Bento",
+   "Juno",
+   "Gravy"
+  ],
+  "rooms": [
+   "barn",
+   "mill",
+   "cellar",
+   "orchard"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "mill",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Gravy",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Gravy",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Bento",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Bento",
+    0,
+    "with",
+    "Iris"
+   ],
+   [
+    "Iris",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Iris",
+    0,
+    "with",
+    "Bento"
+   ],
+   [
+    "Juno",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Finch"
+   ],
+   [
+    "Finch",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Finch",
+    0,
+    "with",
+    "Juno"
+   ]
+  ],
+  "order": [
+   "Gravy",
+   "Bento",
+   "Iris",
+   "Juno",
+   "Finch"
+  ],
+  "mole": "Gravy",
+  "reason": {
+   "kind": "alone",
+   "claimed": "orchard",
+   "witness": "Iris",
+   "other": "Bento",
+   "say": "Gravy says nobody else was at the orchard. But Iris and Bento were there together."
+  },
+  "trick": "Gravy",
+  "clashes": {
+   "Finch": 0,
+   "Iris": 1,
+   "Bento": 1,
+   "Juno": 0,
+   "Gravy": 2
+  }
+ }
+}

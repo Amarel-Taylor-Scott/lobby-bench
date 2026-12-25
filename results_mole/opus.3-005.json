@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "3-005",
+ "level": 3,
+ "right": true,
+ "said": "Juno",
+ "mole": "Juno",
+ "because": "Juno's claim that Rook was with her at the bridge at the end contradicts Rook's claim that he was alone, and Rook cannot be the mole because a truthful Juno would place him at the bridge instead of the barn.",
+ "seconds": 12.6,
+ "tokens": 676
+}

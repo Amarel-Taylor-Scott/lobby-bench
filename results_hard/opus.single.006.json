@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "006",
+ "seconds": 15.8,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "barn",
+   "truth": "barn"
+  },
+  "code": {
+   "right": true,
+   "said": "three four eight one",
+   "truth": "three four eight one"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Moss",
+   "truth": "Moss"
+  },
+  "belief place": {
+   "right": true,
+   "said": "well",
+   "truth": "well"
+  },
+  "belief code": {
+   "right": true,
+   "said": "four nine three five",
+   "truth": "four nine three five"
+  },
+  "heard": {
+   "right": true,
+   "said": "6",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Iris",
+   "truth": "Iris"
+  },
+  "changes": {
+   "right": true,
+   "said": "2",
+   "truth": "2"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "well",
+   "truth": "well"
+  }
+ }
+}

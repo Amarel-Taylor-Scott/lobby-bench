@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-014",
+ "level": 1,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "Pickle's beginning claim (bridge with Dot) contradicts Dot's truthful account (bridge, alone), while Dot's account fits the mole being at the well alone, and Pickle's other statements remain consistent with the mole telling the truth at the end.",
+ "seconds": 9.4,
+ "tokens": 1514
+}

@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "2-000",
+ "level": 2,
+ "right": true,
+ "said": "Juno",
+ "mole": "Juno",
+ "because": "Juno claims Tank was with her at the barn at the beginning while Tank says he was alone, and Tank cannot be the mole because then Juno's truthful statement would put him at the barn instead of alone at the well.",
+ "seconds": 15.5,
+ "tokens": 676
+}

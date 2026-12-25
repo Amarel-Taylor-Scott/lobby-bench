@@ -1,0 +1,415 @@
+{
+ "id": "004",
+ "seed": 1,
+ "players": {
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  },
+  "Bento": {
+   "manner": "always eating while he talks",
+   "voice": "Nate"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Dot",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Okay, that last round was, um... painful. Like, really painful. I'm still recovering."
+  },
+  {
+   "i": 1,
+   "who": "Sable",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Great, grieve later. Round's about to start, can we please get going? Like, now-ish?"
+  },
+  {
+   "i": 2,
+   "who": "Sable",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the orchard first",
+   "must": [
+    "orchard"
+   ],
+   "say": "So, uh, everybody hits the orchard first. Bold, I know. Try to keep up."
+  },
+  {
+   "i": 3,
+   "who": "Waffles",
+   "kind": "agree",
+   "meaning": "agrees with the plan without naming the place",
+   "must": [],
+   "say": "Yeah, okay, yes, I like that. Going there sounds good. I think? Yeah."
+  },
+  {
+   "i": 4,
+   "who": "Pickle",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: three one five seven",
+   "must": [
+    "three",
+    "one",
+    "five",
+    "seven"
+   ],
+   "ordered": true,
+   "say": "Gate code, people: three, one, five, seven. I'm basically a vault. A very chatty vault."
+  },
+  {
+   "i": 5,
+   "who": "Dot",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the chapel: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "chapel"
+   ],
+   "say": "Oh yeah, the chapel. Lovely. Let's all go get jumped again, I missed that so much."
+  },
+  {
+   "i": 6,
+   "who": "Sable",
+   "kind": "propose carrier",
+   "meaning": "wants Bento to carry the lantern",
+   "must": [
+    "bento",
+    "lantern"
+   ],
+   "say": "Bento, you're on lantern duty. Congratulations, it's a huge honor, don't cry."
+  },
+  {
+   "i": 7,
+   "who": "Bento",
+   "kind": "refuse",
+   "meaning": "does not want to carry the lantern and says Pickle should do it",
+   "must": [
+    "pickle"
+   ],
+   "say": "Mmf, nope, my hands are all nachos. Pickle should do it. Pickle's got clean-ish hands."
+  },
+  {
+   "i": 8,
+   "who": "Pickle",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Yes! Give it here. I was born to glow. Moths, assemble."
+  },
+  {
+   "i": 9,
+   "who": "Sable",
+   "kind": "item",
+   "meaning": "says that he or she brings the ladder",
+   "must": [
+    "ladder"
+   ],
+   "say": "Fine, and I'll bring the ladder, since apparently I'm the responsible adult tonight."
+  },
+  {
+   "i": 10,
+   "who": "Waffles",
+   "kind": "item",
+   "meaning": "says that he or she brings the shovel",
+   "must": [
+    "shovel"
+   ],
+   "say": "Ooh, ooh, can I bring the shovel? I'm bringing the shovel. Is that allowed?"
+  },
+  {
+   "i": 11,
+   "who": "Dot",
+   "kind": "item",
+   "meaning": "says that he or she brings the whistle",
+   "must": [
+    "whistle"
+   ],
+   "say": "I'll bring the whistle. Quietly. Very polite whistle, I promise."
+  },
+  {
+   "i": 12,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Pickle picked up the key",
+   "must": [
+    "pickle",
+    "key"
+   ],
+   "fixed": "Pickle picked up the key.",
+   "say": "Pickle picked up the key."
+  },
+  {
+   "i": 13,
+   "who": "Pickle",
+   "kind": "true claim",
+   "meaning": "says that he or she has the key",
+   "must": [
+    "key"
+   ],
+   "say": "Ha! Got the key! Look at me, contributing. Somebody screenshot this, my mom won't believe it."
+  },
+  {
+   "i": 14,
+   "who": "Bento",
+   "kind": "code repeat",
+   "meaning": "asks whether the code is still right, without saying a digit",
+   "must": [],
+   "say": "Wait, crunch, sorry... is that code still good? The gate thing?"
+  },
+  {
+   "i": 15,
+   "who": "Pickle",
+   "kind": "code confirm",
+   "meaning": "says that the code stays as it was, without saying a digit",
+   "must": [],
+   "say": "Yep, same as before, hasn't budged. Very loyal code. Would trust it with my sandwich."
+  },
+  {
+   "i": 16,
+   "who": "Dot",
+   "kind": "new place",
+   "meaning": "proposes to go to the tower first instead, and gives a short reason",
+   "must": [
+    "tower"
+   ],
+   "say": "Uh, wait. Tower before anything else? You can see who's coming from up there."
+  },
+  {
+   "i": 17,
+   "who": "Waffles",
+   "kind": "yes to change",
+   "meaning": "thinks the new idea is better",
+   "must": [],
+   "say": "Ohh, that's better. Is that better? It sounds way better, I vote that."
+  },
+  {
+   "i": 18,
+   "who": "Sable",
+   "kind": "decide",
+   "meaning": "decides that the new idea is taken, without naming the place",
+   "must": [],
+   "say": "Alright, new plan wins. We're doing that. Nobody get attached to the old idea."
+  },
+  {
+   "i": 19,
+   "who": "Bento",
+   "kind": "noise",
+   "meaning": "is distracted: a dog barks and he tells the dog to stop. Names no place and no thing of the game",
+   "must": [],
+   "say": "Hang on, my dog's... Biscuit! Biscuit, hush! No barking, it's just the mailbox. Buddy. Stop."
+  },
+  {
+   "i": 20,
+   "who": "Dot",
+   "kind": "leave",
+   "meaning": "has to go, says goodbye, is out for this round",
+   "must": [],
+   "say": "Guys, I have to go, sorry. Sitting this round out. Bye, good luck."
+  },
+  {
+   "i": 21,
+   "who": "Bento",
+   "kind": "take over",
+   "meaning": "takes the whistle now",
+   "must": [
+    "whistle"
+   ],
+   "say": "Aw, bye! Okay, mm, I'll grab the whistle then. Gonna get crumbs in it."
+  },
+  {
+   "i": 22,
+   "who": "Bento",
+   "kind": "reminder",
+   "meaning": "reminds the others how badly it went last time because nobody had the ladder. Does not say that he or she brings it",
+   "must": [
+    "ladder"
+   ],
+   "say": "Remember last time, when nobody had the ladder? We just stood there. Staring up. Like sad geese."
+  },
+  {
+   "i": 23,
+   "who": "Pickle",
+   "kind": "old code",
+   "meaning": "laughs that the code of the LAST round, one six eight five, was so easy to remember. It has to be clear that it is the old code of the last round",
+   "must": [
+    "one",
+    "six",
+    "eight",
+    "five"
+   ],
+   "ordered": true,
+   "say": "Hah, remember last round's code? One, six, eight, five. So easy. Miss that old guy already."
+  },
+  {
+   "i": 24,
+   "who": "Pickle",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the cellar, long ago, it has nothing to do with the plan",
+   "must": [
+    "cellar"
+   ],
+   "say": "Okay, ages ago, in the cellar, I screamed at a barrel for a solid minute. I apologized after."
+  },
+  {
+   "i": 25,
+   "who": "Sable",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Amazing. Truly moving. It's starting now, everybody ready? Go, go, go."
+  }
+ ],
+ "truth": {
+  "players": [
+   "Sable",
+   "Dot",
+   "Waffles",
+   "Pickle",
+   "Bento"
+  ],
+  "leader": "Sable",
+  "carrier": "Pickle",
+  "key": "Pickle",
+  "false_claim": null,
+  "code": "three one five seven",
+  "first": "tower",
+  "order_by": null,
+  "left": "Dot",
+  "count": 4,
+  "items": {
+   "Sable": "ladder",
+   "Waffles": "shovel",
+   "Bento": "whistle"
+  },
+  "joke_place": "chapel",
+  "joker": "Dot",
+  "old_place": "orchard"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "tower",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Pickle",
+   "choices": [
+    "Sable",
+    "Dot",
+    "Waffles",
+    "Pickle",
+    "Bento"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "three one five seven",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Pickle",
+   "choices": [
+    "Sable",
+    "Dot",
+    "Waffles",
+    "Pickle",
+    "Bento"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "nobody",
+   "choices": [
+    "Sable",
+    "Dot",
+    "Waffles",
+    "Pickle",
+    "Bento",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Dot seriously want to go to the chapel? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Dot seriously want to go to the tower? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the ladder?",
+   "answer": "Sable",
+   "choices": [
+    "Sable",
+    "Dot",
+    "Waffles",
+    "Pickle",
+    "Bento"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "4",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "nobody",
+   "choices": [
+    "Sable",
+    "Dot",
+    "Waffles",
+    "Pickle",
+    "Bento",
+    "nobody"
+   ]
+  }
+ ]
+}

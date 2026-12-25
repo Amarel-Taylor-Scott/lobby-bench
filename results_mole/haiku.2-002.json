@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "2-002",
+ "level": 2,
+ "right": true,
+ "said": "Gravy",
+ "mole": "Gravy",
+ "because": "He is the only player whose end-of-round claim can be false without contradicting any other truthful player's statement, since he is the only candidate who is not named as present with someone else at the end by a truthful player.",
+ "seconds": 21.0,
+ "tokens": 3009
+}

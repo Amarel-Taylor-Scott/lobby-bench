@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-007",
+ "level": 3,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook says he was at the well alone at the end, but Iris and Waffles both say they were at the well at the end, and since only one player is lying, Rook's claim must be the false one, which fits him being alone at the tower.",
+ "seconds": 19.5,
+ "tokens": 2174
+}

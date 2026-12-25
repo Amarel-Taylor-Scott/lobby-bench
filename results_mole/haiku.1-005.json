@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "1-005",
+ "level": 1,
+ "right": true,
+ "said": "Rook",
+ "mole": "Rook",
+ "because": "Rook says he was at the well with Waffles at the end, but Waffles (who must be truthful, since he can't be the mole) says he was alone at the end, so Rook's claim is false and he must be the one who was alone at the mill when the lantern went out.",
+ "seconds": 16.5,
+ "tokens": 1940
+}

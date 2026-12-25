@@ -1,0 +1,11 @@
+{
+ "brain": "haiku",
+ "case": "3-001",
+ "level": 3,
+ "right": true,
+ "said": "Juno",
+ "mole": "Juno",
+ "because": "Juno claims she was at the well with Iris at the beginning while Iris says nobody else was with her, and Iris cannot be the mole since a truthful Juno would then place Iris at the well rather than alone at the chapel, so Juno must be the one lying about the lantern moment.",
+ "seconds": 18.4,
+ "tokens": 2993
+}

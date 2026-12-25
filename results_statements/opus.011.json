@@ -1,0 +1,19 @@
+{
+ "brain": "opus",
+ "case": "011",
+ "real": 2,
+ "found": 2,
+ "false": 0,
+ "said": [
+  {
+   "a": "A7",
+   "b": "C6",
+   "about": "Time the store room was opened: not quite eleven versus ten past eight"
+  },
+  {
+   "a": "B7",
+   "b": "C8",
+   "about": "Food that evening: they had pizza versus nothing eaten at all"
+  }
+ ]
+}

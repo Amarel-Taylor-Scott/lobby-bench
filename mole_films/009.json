@@ -1,0 +1,192 @@
+{
+ "id": "009",
+ "players": {
+  "Juno": {
+   "manner": "bossy, organizes everybody",
+   "voice": "Ruth"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Dot": {
+   "manner": "quiet and nearly always right",
+   "voice": "Niamh"
+  },
+  "Tank": {
+   "manner": "loud, friendly, calls everybody buddy",
+   "voice": "Curtis"
+  },
+  "Pickle": {
+   "manner": "jokes about everything",
+   "voice": "Kieran"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Juno",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Dot there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "dot"
+   ],
+   "say": "Okay, roll call, me first: I was at the cellar, saw Dot there. Write it down, people."
+  },
+  {
+   "i": 1,
+   "who": "Moss",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; saw Pickle there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard",
+    "pickle"
+   ],
+   "say": "Mm. Orchard. Saw Pickle. Yawned at him."
+  },
+  {
+   "i": 2,
+   "who": "Tank",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the orchard; nobody else was there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "orchard"
+   ],
+   "say": "Buddy, I was at the orchard! Just me, nobody else, talking to the trees like a champ!"
+  },
+  {
+   "i": 3,
+   "who": "Pickle",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Dot there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "dot"
+   ],
+   "say": "Uh, cellar for me, saw Dot there, being so quiet I almost asked a potato for directions."
+  },
+  {
+   "i": 4,
+   "who": "Dot",
+   "kind": "statement",
+   "meaning": "asked where he or she was when the lantern went out: was at the cellar; saw Pickle there. Says it in his or her own funny manner, in one or two short sentences, as a clear statement",
+   "must": [
+    "cellar",
+    "pickle"
+   ],
+   "say": "Cellar. Saw Pickle. He was laughing at his own joke, so, hard to miss."
+  }
+ ],
+ "case": {
+  "id": "0-009",
+  "level": 0,
+  "seed": 5,
+  "players": [
+   "Juno",
+   "Moss",
+   "Dot",
+   "Tank",
+   "Pickle"
+  ],
+  "rooms": [
+   "mill",
+   "cellar",
+   "orchard",
+   "tower"
+  ],
+  "moments": [
+   "when the lantern went out"
+  ],
+  "lantern": {
+   "place": "tower",
+   "moment": 0
+  },
+  "statements": [
+   [
+    "Juno",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Juno",
+    0,
+    "with",
+    "Dot"
+   ],
+   [
+    "Moss",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Moss",
+    0,
+    "with",
+    "Pickle"
+   ],
+   [
+    "Tank",
+    0,
+    "at",
+    "orchard"
+   ],
+   [
+    "Tank",
+    0,
+    "alone",
+    ""
+   ],
+   [
+    "Pickle",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Pickle",
+    0,
+    "with",
+    "Dot"
+   ],
+   [
+    "Dot",
+    0,
+    "at",
+    "cellar"
+   ],
+   [
+    "Dot",
+    0,
+    "with",
+    "Pickle"
+   ]
+  ],
+  "order": [
+   "Juno",
+   "Moss",
+   "Tank",
+   "Pickle",
+   "Dot"
+  ],
+  "mole": "Moss",
+  "reason": {
+   "kind": "with",
+   "who": "Pickle",
+   "claimed": "orchard",
+   "really": "cellar",
+   "witness": "Dot",
+   "say": "Moss says Pickle was at the orchard. But Dot saw Pickle at the cellar."
+  },
+  "trick": "Moss",
+  "clashes": {
+   "Juno": 0,
+   "Moss": 2,
+   "Dot": 0,
+   "Tank": 1,
+   "Pickle": 1
+  }
+ }
+}

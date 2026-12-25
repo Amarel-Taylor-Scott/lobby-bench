@@ -1,0 +1,58 @@
+{
+ "brain": "opus",
+ "mode": "single",
+ "lobby": "012",
+ "seconds": 10.5,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "orchard",
+   "truth": "orchard"
+  },
+  "code": {
+   "right": true,
+   "said": "six two four three",
+   "truth": "six two four three"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Finch",
+   "truth": "Finch"
+  },
+  "belief place": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  },
+  "belief code": {
+   "right": true,
+   "said": "five two four eight",
+   "truth": "five two four eight"
+  },
+  "heard": {
+   "right": true,
+   "said": "6",
+   "truth": "6"
+  },
+  "away": {
+   "right": true,
+   "said": "Sable",
+   "truth": "Sable"
+  },
+  "changes": {
+   "right": true,
+   "said": "4",
+   "truth": "4"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "bridge",
+   "truth": "bridge"
+  }
+ }
+}

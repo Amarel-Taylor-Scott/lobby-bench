@@ -1,0 +1,167 @@
+{
+ "id": "3-005",
+ "level": 3,
+ "seed": 1,
+ "players": [
+  "Moss",
+  "Bento",
+  "Rook",
+  "Iris",
+  "Waffles",
+  "Juno",
+  "Tank",
+  "Gravy",
+  "Sable"
+ ],
+ "rooms": [
+  "bridge",
+  "tower",
+  "cellar",
+  "orchard",
+  "barn",
+  "mill"
+ ],
+ "moments": [
+  "at the beginning",
+  "in the middle",
+  "at the end"
+ ],
+ "lantern": {
+  "place": "barn",
+  "moment": 2
+ },
+ "statements": [
+  [
+   "Moss",
+   0,
+   "at",
+   "tower"
+  ],
+  [
+   "Moss",
+   0,
+   "with",
+   "Gravy"
+  ],
+  [
+   "Iris",
+   1,
+   "with",
+   "Bento"
+  ],
+  [
+   "Iris",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Iris",
+   2,
+   "with",
+   "Sable"
+  ],
+  [
+   "Sable",
+   1,
+   "alone",
+   ""
+  ],
+  [
+   "Sable",
+   2,
+   "at",
+   "orchard"
+  ],
+  [
+   "Bento",
+   2,
+   "at",
+   "cellar"
+  ],
+  [
+   "Rook",
+   2,
+   "alone",
+   ""
+  ],
+  [
+   "Waffles",
+   1,
+   "at",
+   "cellar"
+  ],
+  [
+   "Waffles",
+   1,
+   "with",
+   "Moss"
+  ],
+  [
+   "Gravy",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Gravy",
+   1,
+   "with",
+   "Juno"
+  ],
+  [
+   "Gravy",
+   2,
+   "at",
+   "mill"
+  ],
+  [
+   "Juno",
+   0,
+   "with",
+   "Waffles"
+  ],
+  [
+   "Juno",
+   1,
+   "at",
+   "orchard"
+  ],
+  [
+   "Juno",
+   2,
+   "at",
+   "bridge"
+  ],
+  [
+   "Juno",
+   2,
+   "with",
+   "Rook"
+  ]
+ ],
+ "order": [
+  "Moss",
+  "Iris",
+  "Sable",
+  "Bento",
+  "Tank",
+  "Rook",
+  "Waffles",
+  "Gravy",
+  "Juno"
+ ],
+ "mole": "Juno",
+ "trick": null,
+ "clashes": {
+  "Moss": 0,
+  "Bento": 0,
+  "Rook": 0,
+  "Iris": 0,
+  "Waffles": 0,
+  "Juno": 0,
+  "Tank": 0,
+  "Gravy": 0,
+  "Sable": 0
+ }
+}

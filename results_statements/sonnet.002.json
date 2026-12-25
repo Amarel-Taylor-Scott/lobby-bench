@@ -1,0 +1,24 @@
+{
+ "brain": "sonnet",
+ "case": "002",
+ "real": 4,
+ "found": 3,
+ "false": 0,
+ "said": [
+  {
+   "a": "A3",
+   "b": "A7",
+   "about": "Corridor light: A first says it was not burning, then says it was on (B9 and C2 also say it was off)."
+  },
+  {
+   "a": "B2",
+   "b": "C8",
+   "about": "Who opened the store room: B says Selma, C says the shift leader Marta."
+  },
+  {
+   "a": "A6",
+   "b": "C6",
+   "about": "Colour of the van in the yard: A says a light, whitish colour, C says bright red."
+  }
+ ]
+}

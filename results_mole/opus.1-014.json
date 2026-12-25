@@ -1,0 +1,11 @@
+{
+ "brain": "opus",
+ "case": "1-014",
+ "level": 1,
+ "right": true,
+ "said": "Pickle",
+ "mole": "Pickle",
+ "because": "Pickle and Dot contradict each other about the bridge at the beginning, and if Dot were the mole, Pickle's true statement would put her at the bridge instead of alone at the well, so Pickle must be the liar.",
+ "seconds": 13.8,
+ "tokens": 645
+}

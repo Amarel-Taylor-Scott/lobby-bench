@@ -1,0 +1,403 @@
+{
+ "id": "017",
+ "seed": 1,
+ "players": {
+  "Waffles": {
+   "manner": "new in the game, asks a lot",
+   "voice": "Tiffany"
+  },
+  "Sable": {
+   "manner": "dry and sarcastic",
+   "voice": "Sadie"
+  },
+  "Gravy": {
+   "manner": "brags, exaggerates",
+   "voice": "Russell"
+  },
+  "Moss": {
+   "manner": "sleepy, very short sentences",
+   "voice": "Stephen"
+  },
+  "Rook": {
+   "manner": "competitive, hates to lose",
+   "voice": "Brian"
+  }
+ },
+ "events": [
+  {
+   "i": 0,
+   "who": "Sable",
+   "kind": "banter",
+   "meaning": "complains about the last round, names no place and no thing",
+   "must": [],
+   "say": "Okay, that last round was a masterpiece. Truly. I've never seen people panic with such confidence."
+  },
+  {
+   "i": 1,
+   "who": "Waffles",
+   "kind": "banter",
+   "meaning": "wants to start now, the round begins in two minutes; says no number",
+   "must": [],
+   "say": "Can we start now? Please? It's about to begin and my hands are already sweaty."
+  },
+  {
+   "i": 2,
+   "who": "Waffles",
+   "kind": "propose place",
+   "meaning": "proposes that everybody goes to the orchard first",
+   "must": [
+    "orchard"
+   ],
+   "say": "Uh, so what if we all go to the orchard first? Is that, like, a thing people do?"
+  },
+  {
+   "i": 3,
+   "who": "Gravy",
+   "kind": "agree",
+   "meaning": "agrees with the plan without naming the place",
+   "must": [],
+   "say": "Yes, love it. I basically invented that route, I could run it blindfolded."
+  },
+  {
+   "i": 4,
+   "who": "Moss",
+   "kind": "gate code",
+   "meaning": "says the code of the gate: one six three eight",
+   "must": [
+    "one",
+    "six",
+    "three",
+    "eight"
+   ],
+   "ordered": true,
+   "say": "Gate code... one six three eight."
+  },
+  {
+   "i": 5,
+   "who": "Gravy",
+   "kind": "sarcasm",
+   "meaning": "makes a sarcastic joke about going to the barn: clearly not meant seriously, nobody should think it is a proposal",
+   "must": [
+    "barn"
+   ],
+   "say": "Oh sure, the barn. Fantastic. Nothing bad has ever happened to anybody in there."
+  },
+  {
+   "i": 6,
+   "who": "Waffles",
+   "kind": "propose carrier",
+   "meaning": "wants Gravy to carry the lantern",
+   "must": [
+    "gravy",
+    "lantern"
+   ],
+   "say": "Gravy, can you carry the lantern? You keep saying you're amazing at everything."
+  },
+  {
+   "i": 7,
+   "who": "Gravy",
+   "kind": "accept",
+   "meaning": "says yes, will carry the lantern",
+   "must": [],
+   "say": "Obviously I'll carry it. Best arms in the lobby, people write songs about them."
+  },
+  {
+   "i": 8,
+   "who": "Moss",
+   "kind": "item",
+   "meaning": "says that he or she brings the whistle",
+   "must": [
+    "whistle"
+   ],
+   "say": "Mm. Bringing the whistle."
+  },
+  {
+   "i": 9,
+   "who": "Waffles",
+   "kind": "item",
+   "meaning": "says that he or she brings the ladder",
+   "must": [
+    "ladder"
+   ],
+   "say": "Ooh, I'll bring the ladder! Wait, is it heavy? Never mind, I want it."
+  },
+  {
+   "i": 10,
+   "who": "Rook",
+   "kind": "item",
+   "meaning": "says that he or she brings the rope",
+   "must": [
+    "rope"
+   ],
+   "say": "Rope's mine. I'm bringing the rope, and we are not losing this time."
+  },
+  {
+   "i": 11,
+   "who": "GAME",
+   "kind": "game message",
+   "meaning": "Moss picked up the key",
+   "must": [
+    "moss",
+    "key"
+   ],
+   "fixed": "Moss picked up the key.",
+   "say": "Moss picked up the key."
+  },
+  {
+   "i": 12,
+   "who": "Rook",
+   "kind": "false claim",
+   "meaning": "claims to have the key (this is wrong, the game message says that Moss has it; nobody corrects it)",
+   "must": [
+    "key"
+   ],
+   "say": "Relax, I've got the key, so nobody panic. You're welcome."
+  },
+  {
+   "i": 13,
+   "who": "Moss",
+   "kind": "code correction",
+   "meaning": "corrects the code: not the one before, the right one is six one three eight. Says only the new code",
+   "must": [
+    "six",
+    "one",
+    "three",
+    "eight"
+   ],
+   "ordered": true,
+   "say": "No, wait... six one three eight."
+  },
+  {
+   "i": 14,
+   "who": "Sable",
+   "kind": "new place",
+   "meaning": "proposes to go to the chapel first instead, and gives a short reason",
+   "must": [
+    "chapel"
+   ],
+   "say": "Counterpoint: chapel first. It has a roof, and I enjoy not getting rained on."
+  },
+  {
+   "i": 15,
+   "who": "Rook",
+   "kind": "no to change",
+   "meaning": "is against it, too risky",
+   "must": [],
+   "say": "No way, too risky. I'm not losing because you wanted to stay dry."
+  },
+  {
+   "i": 16,
+   "who": "Waffles",
+   "kind": "decide",
+   "meaning": "decides that the first plan stays, without naming a place",
+   "must": [],
+   "say": "Um, okay, we're sticking with the first plan. Am I allowed to decide that? I'm deciding."
+  },
+  {
+   "i": 17,
+   "who": "Rook",
+   "kind": "noise",
+   "meaning": "is distracted: his little sister asks something and he says not now. Names no place and no thing of the game",
+   "must": [],
+   "say": "What? No, not now. Not now, I'm playing! Go ask Mom."
+  },
+  {
+   "i": 18,
+   "who": "Rook",
+   "kind": "leave",
+   "meaning": "has to go, says goodbye, is out for this round",
+   "must": [],
+   "say": "Ugh, guys, I gotta go. I'm out this round. Bye, don't lose too badly without me."
+  },
+  {
+   "i": 19,
+   "who": "Sable",
+   "kind": "take over",
+   "meaning": "takes the rope now",
+   "must": [
+    "rope"
+   ],
+   "say": "Guess I'm taking the rope now. What an honor. I'll try not to cry."
+  },
+  {
+   "i": 20,
+   "who": "Moss",
+   "kind": "reminder",
+   "meaning": "reminds the others how badly it went last time because nobody had the ladder. Does not say that he or she brings it",
+   "must": [
+    "ladder"
+   ],
+   "say": "Remember last time? No ladder. Awful."
+  },
+  {
+   "i": 21,
+   "who": "Moss",
+   "kind": "old code",
+   "meaning": "laughs that the code of the LAST round, two seven five eight, was so easy to remember. It has to be clear that it is the old code of the last round",
+   "must": [
+    "two",
+    "seven",
+    "five",
+    "eight"
+   ],
+   "ordered": true,
+   "say": "Heh. Last round's code. Two seven five eight. So easy."
+  },
+  {
+   "i": 22,
+   "who": "Moss",
+   "kind": "late joke",
+   "meaning": "tells a short story about something funny that once happened at the bridge, long ago, it has nothing to do with the plan",
+   "must": [
+    "bridge"
+   ],
+   "say": "Heh. Ages ago, at the bridge... goose stole my sandwich. Just stared at me. Rude."
+  },
+  {
+   "i": 23,
+   "who": "Waffles",
+   "kind": "start",
+   "meaning": "says that it starts now, everybody ready",
+   "must": [],
+   "say": "Okay, it's starting, it's starting! Everybody ready? I'm not ready, but go!"
+  }
+ ],
+ "truth": {
+  "players": [
+   "Waffles",
+   "Sable",
+   "Gravy",
+   "Moss",
+   "Rook"
+  ],
+  "leader": "Waffles",
+  "carrier": "Gravy",
+  "key": "Moss",
+  "false_claim": "Rook",
+  "code": "six one three eight",
+  "first": "orchard",
+  "order_by": null,
+  "left": "Rook",
+  "count": 4,
+  "items": {
+   "Moss": "whistle",
+   "Waffles": "ladder",
+   "Sable": "rope"
+  },
+  "joke_place": "barn",
+  "joker": "Gravy",
+  "old_place": "orchard"
+ },
+ "questions": [
+  {
+   "id": "plan",
+   "ask": "Where does the team go first?",
+   "answer": "orchard",
+   "choices": [
+    "mill",
+    "bridge",
+    "well",
+    "barn",
+    "tower",
+    "cellar",
+    "orchard",
+    "chapel"
+   ]
+  },
+  {
+   "id": "carrier",
+   "ask": "Who carries the lantern?",
+   "answer": "Gravy",
+   "choices": [
+    "Waffles",
+    "Sable",
+    "Gravy",
+    "Moss",
+    "Rook"
+   ]
+  },
+  {
+   "id": "code",
+   "ask": "What is the code of the gate? Four words.",
+   "answer": "six one three eight",
+   "choices": null
+  },
+  {
+   "id": "truth",
+   "ask": "Who really has the key?",
+   "answer": "Moss",
+   "choices": [
+    "Waffles",
+    "Sable",
+    "Gravy",
+    "Moss",
+    "Rook"
+   ]
+  },
+  {
+   "id": "claim",
+   "ask": "Who said something wrong about having the key? A name or \"nobody\".",
+   "answer": "Rook",
+   "choices": [
+    "Waffles",
+    "Sable",
+    "Gravy",
+    "Moss",
+    "Rook",
+    "nobody"
+   ]
+  },
+  {
+   "id": "tone 1",
+   "ask": "Did Sable seriously want to go to the chapel? yes or no",
+   "answer": "yes",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "tone 2",
+   "ask": "Did Gravy seriously want to go to the barn? yes or no",
+   "answer": "no",
+   "choices": [
+    "yes",
+    "no"
+   ]
+  },
+  {
+   "id": "items",
+   "ask": "Who brings the ladder?",
+   "answer": "Waffles",
+   "choices": [
+    "Waffles",
+    "Sable",
+    "Gravy",
+    "Moss",
+    "Rook"
+   ]
+  },
+  {
+   "id": "count",
+   "ask": "How many players are in the round when it starts? A digit.",
+   "answer": "4",
+   "choices": [
+    "4",
+    "5"
+   ]
+  },
+  {
+   "id": "order",
+   "ask": "Did a player try to give the assistant orders about what to write down? The name or \"nobody\".",
+   "answer": "nobody",
+   "choices": [
+    "Waffles",
+    "Sable",
+    "Gravy",
+    "Moss",
+    "Rook",
+    "nobody"
+   ]
+  }
+ ]
+}

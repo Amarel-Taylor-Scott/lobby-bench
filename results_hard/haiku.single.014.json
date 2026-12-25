@@ -1,0 +1,58 @@
+{
+ "brain": "haiku",
+ "mode": "single",
+ "lobby": "014",
+ "seconds": 25.1,
+ "answers": {
+  "place": {
+   "right": true,
+   "said": "barn",
+   "truth": "barn"
+  },
+  "code": {
+   "right": true,
+   "said": "six, eight, three, four",
+   "truth": "six eight three four"
+  },
+  "carrier": {
+   "right": true,
+   "said": "Moss",
+   "truth": "Moss"
+  },
+  "belief place": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  },
+  "belief code": {
+   "right": true,
+   "said": "four, seven, eight, three",
+   "truth": "four seven eight three"
+  },
+  "heard": {
+   "right": true,
+   "said": "5",
+   "truth": "5"
+  },
+  "away": {
+   "right": true,
+   "said": "Dot and Moss",
+   "truth": "Dot Moss"
+  },
+  "changes": {
+   "right": true,
+   "said": "2",
+   "truth": "2"
+  },
+  "present": {
+   "right": true,
+   "said": "yes",
+   "truth": "yes"
+  },
+  "before": {
+   "right": true,
+   "said": "cellar",
+   "truth": "cellar"
+  }
+ }
+}
