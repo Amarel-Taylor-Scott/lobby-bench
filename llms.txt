@@ -1,0 +1,27 @@
+# lobby-bench
+
+> A program invents every case, so it knows the truth. A model only turns the facts into the way people talk, and code checks that no fact was added, lost or changed. No model judges the answers.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Results, 24 December 2026 (small sets, invented and short: read the ranges)](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/README.md#results-24-december-2026-small-sets-invented-and-short-read-the-ranges): See TABLE files. In short: as TEXT these tasks are solved by today's models. Lobbies 98 to 100 percent, hard lobbies 94 to 98, mole 100.
+- [Faults of ours, found on the way](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/README.md#faults-of-ours-found-on-the-way): The first scoring counted "Mill first" as wrong for "mill". Repaired: an answer is right when it names the right choice and no other; In the interviews the point "what they had to
+- [Films](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/README.md#films): lobby_film.py NNN (companion video script) (a lobby with one question at the end) and lobby_film.py mole NNN (five statements, one liar, five seconds to think).
+
+## Parts
+
+- [bench.py](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/bench.py): Asks models about the lobbies and counts. bench.py run --brains haiku,sonnet,opus [--mode single|session] | bench.py table single: one lobby, ten questions.
+- [hard.py](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/hard.py): LOBBY BENCH, hard: seven players, forty to sixty lines. Players take the headset off and miss things, come back and hear only a part, plans change again and again, some changes
+- [lobby.py](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/lobby.py): LOBBY BENCH: does an assistant understand a noisy voice lobby before a round of a game?
+- [mole.py](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/mole.py): WHO IS THE MOLE? After a round everybody says where he was and whom he saw. One player, the mole, was alone at the lantern when it went out, and lies about that moment only.
+- [mole_talk.py](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/mole_talk.py): Level 0 cases for films: one question to five players. mole_talk.py N makes N cases, lets the players talk (sonnet, every place and name checked by code) -> mole_films/NNN.json.
+- [statements.py](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/statements.py): THREE INTERVIEWS: where do they contradict each other, or themselves?
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/lobby-bench/blob/main/graph/connections.jsonl): what belongs to what
